@@ -26,6 +26,27 @@ class Dict:
         return cursor.fetchall()
 
     @staticmethod
+    def getDictValueIdByLabelAndCode(dico_name, label, code):
+        """
+        Find a value of a dictionary with the same label and code.
+
+        Returns:
+            int: id_data of the first match, 0 if none.
+        """
+        cursor = DB.cursor()
+
+        req = ('select id_data '
+               'from sigl_dico_data '
+               'where dico_name=%s and label=%s and code=%s '
+               'order by id_data limit 1')
+
+        cursor.execute(req, (dico_name, label, code))
+
+        row = cursor.fetchone()
+
+        return row['id_data'] if row else 0
+
+    @staticmethod
     def deleteDictValue(id_value):
         """
         Delete one value of sigl_dico_data.

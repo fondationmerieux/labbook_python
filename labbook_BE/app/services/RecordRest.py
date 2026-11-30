@@ -43,6 +43,7 @@ __all__ = [
     'RecordValid',
     'RecordNumInt',
     'RecordListUpdatedFromExt',
+    'RecordAnaRefFromExt',
     'RecordAnaCancelFromExt',
 ]
 
@@ -1675,6 +1676,68 @@ class RecordListUpdatedFromExt(Resource):
         except Exception as err:
             self.log.error(Logs.fileline() + ' : RecordListUpdatedFromExt ERROR audit success err=' + str(err))
         return compose_ret(l_res, Constants.cst_content_type_json, 200)
+
+
+class RecordAnaRefFromExt(Resource):
+    log = logging.getLogger('log_services')
+
+    @require_oauth('external/record')
+    def get(self, system, ref):
+        """
+        Read the record holding one requested analysis, named by the reference the calling system
+        gave at creation (scope external/record). A calling system that only keeps its own
+        reference needs this to learn the number the laboratory gave to the request.
+
+        Args:
+            system (str): short name of the calling system.
+            ref (str): reference of the analysis in that system.
+
+        Returns:
+            200: the record as the read of a record returns it, plus analysis with the one asked.
+            404: no analysis of this system carries this reference, or it is no longer in a record.
+        """
+        audit_user = request.oauth_user
+
+        self.log.info(Logs.fileline() + ' : RecordAnaRefFromExt API access authorized')
+
+        id_req = External.getIdByRef(system, 'ANALYSIS', ref)
+
+        if id_req <= 0:
+            self.log.error(Logs.alert() + ' : RecordAnaRefFromExt ERROR reference not found : ' +
+                           Logs.clean(str(ref)))
+            err = {"error": "analysis not found with reference = " + str(ref)}
+            return compose_ret(err, Constants.cst_content_type_json, 404)
+
+        ana = Analysis.getAnalysisReqForExchange(id_req)
+
+        if not ana:
+            self.log.error(Logs.fileline() + ' : RecordAnaRefFromExt ERROR analysis gone id_req=' + str(id_req))
+            err = {"error": "analysis no longer in a record"}
+            return compose_ret(err, Constants.cst_content_type_json, 404)
+
+        record = Record.getRecordForExchange(ana['id_rec'])
+
+        if not record:
+            self.log.error(Logs.fileline() + ' : RecordAnaRefFromExt ERROR record not found id_rec=' +
+                           str(ana['id_rec']))
+            err = {"error": "record not found"}
+            return compose_ret(err, Constants.cst_content_type_json, 404)
+
+        l_res = record_for_exchange(record)
+
+        # Only the analysis that carries this reference, the caller asked for that one
+        for row in Record.getReqAnalysisForExchange(ana['id_rec']):
+            if row['id_req'] == id_req:
+                l_res['analysis'] = analysis_for_exchange(row)
+                break
+
+        try:
+            details = {"result": "OK", "system": str(system), "ref": str(ref), "id_req": int(id_req)}
+            Audit.insertAudit(audit_user, "RecordAnaRefFromExt", "RECORD", int(ana['id_rec']), "OK", details, "R")
+        except Exception as err2:
+            self.log.error(Logs.fileline() + ' : RecordAnaRefFromExt ERROR audit err=' + str(err2))
+
+        return compose_ret(l_res, Constants.cst_content_type_json)
 
 
 class RecordAnaCancelFromExt(Resource):

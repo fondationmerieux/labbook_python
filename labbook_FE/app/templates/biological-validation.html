@@ -62,9 +62,9 @@
                         <input type="text" name="validator" id="validator" class="form-control form-lbk bg-readonly ms-1 w-auto" value="" readonly />
                         <input type="hidden" id="id_validator" class="form-control form-lbk ms-1" value="0" />
                     </div>
-                    <div class="form-group d-lg-flex align-items-start mt-3">
-                        <label for="comm_valid" class="align-top mt-2 me-1">{{ _("Commentaire") }}</label>
-                        <textarea id="comm_valid" name="comm_valid" cols="60" rows="5" class="form-control form-lbk col-5 ms-1">{% if args['record']['valid'] %}{{ args['record']['valid']['rev_comm'] }}{% endif %}</textarea>
+                    <div class="form-group d-lg-flex align-items-start mt-3 w-100">
+                        <label for="comm_valid" class="form-label mt-2 me-1">{{ _("Commentaire") }}</label>
+                        <textarea id="comm_valid" name="comm_valid" rows="5" class="form-control form-lbk flex-grow-1 ms-1" style="max-width: 40rem;">{% if args['record']['valid'] %}{{ args['record']['valid']['rev_comm'] }}{% endif %}</textarea>
                     </div>
                     <div class="col-lg-12 my-2">
                         <div class="d-lg-flex justify-content-between ms-0 me-3">

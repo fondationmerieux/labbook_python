@@ -86,8 +86,8 @@ class Result:
     def getResultRecord(id_rec, empty=True, link_fam=None, validated=False):
         """
         Read the results of a record with analysis, variable and sample, ordered for display.
-        empty=False leaves out the results without value. link_fam is joined into the SQL text
-        without parameters. validated=True keeps only the biologically validated results, not
+        empty=False leaves out the results without value. link_fam is converted to integers
+        before being joined into the SQL text. validated=True keeps only the biologically validated results, not
         cancelled, and brings back their validation date.
         """
         cursor = DB.cursor()
@@ -116,7 +116,7 @@ class Result:
                 if not cond_link_fam:
                     cond_link_fam = '('
 
-                cond_link_fam = cond_link_fam + str(id_fam) + ','
+                cond_link_fam = cond_link_fam + str(int(id_fam)) + ','
 
             if cond_link_fam:
                 cond_link_fam = cond_link_fam[:-1] + ')'

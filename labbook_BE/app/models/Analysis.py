@@ -43,18 +43,20 @@ class Analysis:
         elif type == "P":
             cond += ' AND ana.cote_unite = "PB"'
 
-        # Search conditions
+        # Search conditions, words passed as SQL parameters
         conditions = []
+        params = []
 
         lang = get_lang_db_default()
         if lang == 'fr_FR':
             for word in l_words:
                 conditions.append(
-                    f'(ana.code LIKE "{word}%" OR '
-                    f'ana.nom LIKE "%{word}%" OR '
-                    f'ana.abbr LIKE "%{word}%" OR '
-                    f'ana.ana_loinc LIKE "%{word}%")'
+                    '(ana.code LIKE %s OR '
+                    'ana.nom LIKE %s OR '
+                    'ana.abbr LIKE %s OR '
+                    'ana.ana_loinc LIKE %s)'
                 )
+                params.extend([word + '%', '%' + word + '%', '%' + word + '%', '%' + word + '%'])
         else:
             trans = (
                 f'LEFT JOIN translations AS tr ON tr.tra_lang="{lang}" '
@@ -63,11 +65,12 @@ class Analysis:
 
             for word in l_words:
                 conditions.append(
-                    f'(ana.code LIKE "{word}%" OR '
-                    f'tr.tra_text LIKE "%{word}%" OR '
-                    f'ana.abbr LIKE "%{word}%" OR '
-                    f'ana.ana_loinc LIKE "%{word}%")'
+                    '(ana.code LIKE %s OR '
+                    'tr.tra_text LIKE %s OR '
+                    'ana.abbr LIKE %s OR '
+                    'ana.ana_loinc LIKE %s)'
                 )
+                params.extend([word + '%', '%' + word + '%', '%' + word + '%', '%' + word + '%'])
 
         # Ajouter la condition de recherche si elle existe
         if conditions:
@@ -75,7 +78,7 @@ class Analysis:
 
         # Filter on the functional families when needed
         if link_fam:
-            link_fam_str = ", ".join(map(str, link_fam))
+            link_fam_str = ", ".join(str(int(fam)) for fam in link_fam)
             cond += f' AND ana.famille IN ({link_fam_str})'
 
         # Optimised SQL query
@@ -94,7 +97,7 @@ class Analysis:
 
         # Analysis.log.info(Logs.fileline() + ' : DEBUG-TRACE req = ' + str(req))
 
-        cursor.execute(req)
+        cursor.execute(req, params)
 
         return cursor.fetchall()
 

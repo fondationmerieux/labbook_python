@@ -7,6 +7,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Use `code_var` instead of `id_data` for `sigl_07_data` (variable of analysis)
 - clean async process for import analysis repository
 
+## [3.6.33] - 2026-11-30
+### Added
+- LOINC analyses translated in English and Portuguese
+- Waiting page shown at login while LabBook is updating (e.g. translations added to the database)
+
+### Security
+- Only the logo and the equipment photos are public in /resource
+- SQL injection fixed in the analysis search and the family filters
+- Analyzer services no longer open to web pages of other sites
+- Flask DEBUG off, unless LABBOOK_DEBUG is set
+- All users logged out after an update
+
+### Fixed
+- Download of the equipment and user attached files
+- Dictionary import from another LabBook: values no longer skipped or overwritten
+
 ## [3.6.32] - 2026-11-16
 ### Added
 - LOINC analyses from the French official list of the ANS

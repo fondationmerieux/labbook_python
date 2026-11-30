@@ -48,7 +48,7 @@
                     </div>
                     <div class="form-group row">
                         <div class="col text-center">
-                            <input type="button" onclick="send_login();" id="btn_cnx" value="Connexion" class="btn btn-lbk btn-success cnx_trigger">	
+                            <input type="button" onclick="send_login();" id="btn_cnx" value="Connexion" class="btn btn-lbk btn-success">	
                         </div>
                     </div>
                 </div>
@@ -67,10 +67,16 @@ sessionStorage.setItem("backup-alert", "") ;
 
 function send_login()
 {
+// Login already on its way: a second click or Enter is ignored
+if ($("#btn_cnx").prop("disabled"))
+    return ;
+
+$("#btn_cnx").prop("disabled", true) ;
+
 const login = $("#login").val() ;
 const pwd   = $("#password").val() ;
 
-var param = '{ "login":"' + login + '", "pwd":"' + pwd + '"}' ;
+var param = JSON.stringify( { "login": login, "pwd": pwd } ) ;
 
     $.ajax( 
     {
@@ -110,12 +116,14 @@ var param = '{ "login":"' + login + '", "pwd":"' + pwd + '"}' ;
                         error: function(xhr, status, error) 
                         {
                             console.error("Error confirm-access FE:", status, error);
+                            $("#btn_cnx").prop("disabled", false) ;
                         }
                     } ) ;
                 },
                 error: function(xhr, status, error) 
                 {
                     console.error("BE confirm-access error:", status, error);
+                    $("#btn_cnx").prop("disabled", false) ;
                 }
             });
         },
@@ -123,6 +131,7 @@ var param = '{ "login":"' + login + '", "pwd":"' + pwd + '"}' ;
         {
         console.error("User access error login=" + login + ":", status, error);
         $("#auth_msg").removeClass("d-none");
+        $("#btn_cnx").prop("disabled", false) ;
         }
     } ) ;
 }

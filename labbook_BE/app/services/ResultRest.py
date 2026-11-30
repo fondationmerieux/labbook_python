@@ -1103,6 +1103,8 @@ class ResultFromExt(Resource):
         l_res = {}
 
         self.log.info(Logs.fileline() + ' : ResultFromExt API access authorized')
+        # Labels leave in the language of the reference data, not in French whatever the laboratory
+        Various.useLangDB()
         # the caller asks for the validated results only, every result otherwise, as before
         validated = request.args.get('validated', 'N') == 'Y'
         l_results = Result.getResultRecord(id_rec, True, None, validated)
@@ -1132,7 +1134,7 @@ class ResultFromExt(Resource):
                     "ref_ana": res['ref_ana'],
                     "id_ana": id_ana,
                     "ana_code": res['ana_code'] if res.get('ana_code') else '',
-                    "name": res['nom'],
+                    "name": _(res['nom']) if res['nom'] else '',
                     "loinc": res['ana_loinc'] if res.get('ana_loinc') else '',
                     "variables": []
                 }
@@ -1155,7 +1157,7 @@ class ResultFromExt(Resource):
                     # replace value by its label
                     val_dico = Various.getDicoById(value)
                     if val_dico and "label" in val_dico:
-                        value = val_dico["label"]
+                        value = _(val_dico["label"])
 
                     # Get dictionary entries using class Dict
                     short_label = dico_type.get("short_label", "")
@@ -1193,7 +1195,7 @@ class ResultFromExt(Resource):
                 "id_var": res["id_data"],
                 "code_var": res["code_var"],
                 "loinc": res["var_loinc"] if res.get("var_loinc") else '',
-                "label": res["libelle"],
+                "label": _(res["libelle"]) if res["libelle"] else '',
                 "value": value,
                 "unit": unit_label,
                 "validated_on": res["date_valid"].strftime(Constants.cst_dt_HMS) if res.get("date_valid") else '',

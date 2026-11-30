@@ -18,7 +18,7 @@ class Record:
         4000 otherwise. id_pres above 0 keeps the records of one prescriber.
         args: num_rec (record numbers or an external reference), stat_work (list of statuses), type_rec
         ('C' custody, 'E' external, 'I' internal), stat_rec, lastname, firstname, code, code_pat,
-        date_beg, date_end, emer, type_ana, link_fam (joined into the SQL text without parameters).
+        date_beg, date_end, emer, type_ana, link_fam (converted to integers before being joined into the SQL text).
         """
         cursor = DB.cursor()
 
@@ -116,7 +116,7 @@ class Record:
                     if not cond_link_fam:
                         cond_link_fam = '('
 
-                    cond_link_fam = cond_link_fam + str(id_fam) + ','
+                    cond_link_fam = cond_link_fam + str(int(id_fam)) + ','
 
                 if cond_link_fam:
                     cond_link_fam = cond_link_fam[:-1] + ')'

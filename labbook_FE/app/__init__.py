@@ -184,6 +184,12 @@ def before_request_func():
             # unreadable date: the session is left alone, but it must be traceable
             log.warning(Logs.fileline() + ' : unusable last activity date, err=' + str(err))
 
+        # Session opened under another version: force a new login after an update
+        if session.get('app_version') != app.config['APP_VERSION'] and request.endpoint != 'disconnect':
+            return redirect(url_for('disconnect'))
+
+    session['app_version'] = app.config['APP_VERSION']
+
     nonce = uuid.uuid1()
 
     session['nonce'] = str(nonce)
@@ -1128,6 +1134,9 @@ def ajax_forward_to_be(be_path):
 def index():
     if 'login_ok' not in session:
         check_init_version()
+        # BE still starting (update in progress): waiting page instead of a login that would fail
+        if not session.get('labbook_BE_OK'):
+            return render_template('initialization.html', rand=secrets.randbelow(1000))
         return render_template('login.html', rand=secrets.randbelow(1000))
     elif 'current_page' not in session:
         log.info(Logs.fileline() + ' : TRACE Labbook_FE get_init_var()')
@@ -8297,8 +8306,8 @@ def download_file(type='', filename='', type_ref='', ref=''):
 
     allowed_types_ref = {
         'GEN', 'MEET', 'PROC', 'MSG', 'CTRL', 'REC', 'FORM', 'MANU', 'LABO', 'TPL',
-        'EQBD', 'EQCC', 'DHIS2', 'EPIDEMIO', 'INDICATOR', 'AUDIT', 'ACTU', 'BILU',
-        'DHU', 'STAFF'
+        'EQBD', 'EQCC', 'EQPH', 'EQBI', 'EQMC', 'EQPM', 'DHIS2', 'EPIDEMIO', 'INDICATOR', 'AUDIT', 'ACTU', 'BILU',
+        'DHU', 'STAFF', 'USCV', 'USDI', 'USTR', 'USEV', 'SIGN'
     }
 
     validated_type = allowed_types.get(type)

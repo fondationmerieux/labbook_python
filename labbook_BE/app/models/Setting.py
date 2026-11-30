@@ -21,6 +21,7 @@ from app.models.Constants import Constants
 from app.models.DB import DB
 from app.models.Logs import Logs
 from app.models.Patient import Patient
+from app.models.Various import Various
 
 
 class Setting:
@@ -2281,6 +2282,9 @@ class Setting:
         Returns:
             tuple: (ok, message), message explaining a failure.
         """
+        # Messages of this send are translated, and nothing else sets the language of _() here
+        Various.useLangDB()
+
         cursor = DB.cursor()
 
         rec_num  = params.get('rec_num')
@@ -2944,6 +2948,9 @@ class Setting:
         - send via method-specific helpers
         - update the same sde_ser to S/F
         """
+        # Same reason as sendReport, the labels of this re-send are translated
+        Various.useLangDB()
+
         try:
             row = Setting.getSendingEvent(sde_ser)
             if not row:

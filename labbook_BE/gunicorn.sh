@@ -123,6 +123,13 @@ if [ ! -f "$LOCAL_SETTINGS" ]; then
     sed -i "/^SECRET_KEY/c\\$(cat $SHARED_SECRET)" "$LOCAL_SETTINGS"
 fi
 
+# Flask DEBUG follows LABBOOK_DEBUG (templates reloaded without restart)
+if [ "$LABBOOK_DEBUG" = "1" ]; then
+    sed -i "s|^DEBUG[[:space:]]*=.*|DEBUG                      = True|" "$LOCAL_SETTINGS"
+else
+    sed -i "s|^DEBUG[[:space:]]*=.*|DEBUG                      = False|" "$LOCAL_SETTINGS"
+fi
+
 cd ${APP_DIR} || exit 1
 
 # --- FE OAuth client secret for Alembic (export to env) ---

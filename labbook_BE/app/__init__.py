@@ -99,10 +99,10 @@ app = Flask(__name__)
 app.config.from_object('default_settings')
 app.register_blueprint(bp_oauth)
 
-# Limits CORS to the subdomain beginning with /services/external/
+# Limits CORS to /services/external/, except the analyzer routes never called by a browser
 CORS(
     app,
-    resources={r"/services/external/*": {
+    resources={r"/services/external/(?!device/).*": {
         "origins": "*",
         "methods": ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
         "allow_headers": ["*"]
@@ -411,6 +411,7 @@ api.add_resource(RecordLast,            '/services/record/last')
 api.add_resource(RecordList,            '/services/record/list/<int:id_pres>')
 api.add_resource(RecordListFromExt,     '/services/external/record/list/<int:id_pres>')
 api.add_resource(RecordListUpdatedFromExt, '/services/external/record/updated')
+api.add_resource(RecordAnaRefFromExt,   '/services/external/record/analysis/ref/<string:system>/<string:ref>')
 api.add_resource(RecordAnaCancelFromExt, '/services/external/record/analysis/cancel')
 api.add_resource(RecordListAna,         '/services/record/list/analysis/<int:id_rec>')
 api.add_resource(RecordNext,            '/services/record/next/<int:id_rec>')

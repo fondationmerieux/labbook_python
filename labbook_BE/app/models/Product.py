@@ -100,7 +100,7 @@ class Product:
         """
         Read the samples with their record and patient. With an empty args, only samples of records
         not yet biologically validated, limited to 1000, otherwise limited to 15000.
-        args: link_fam, family ids joined into the SQL text without parameters.
+        args: link_fam, family ids converted to integers before being joined into the SQL text.
         """
         cursor = DB.cursor()
 
@@ -116,7 +116,7 @@ class Product:
             limit = 'LIMIT 15000'
 
             if 'link_fam' in args and args['link_fam']:
-                cond_link_fam = ','.join(str(id_fam) for id_fam in args['link_fam'])
+                cond_link_fam = ','.join(str(int(id_fam)) for id_fam in args['link_fam'])
                 if cond_link_fam:
                     filter_cond += f' and ref.famille in ({cond_link_fam}) '
 

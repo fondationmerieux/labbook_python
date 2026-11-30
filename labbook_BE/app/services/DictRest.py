@@ -645,14 +645,25 @@ class DictImport(Resource):
                 id_data            = row[1]
                 id_owner           = row[2]
                 dico_name          = row[3]
-                label              = row[4]
+                label              = row[4][:255]  # size of sigl_dico_data.label
                 short_label        = row[5]
                 position           = row[6]
                 code               = row[7]
                 dico_descr         = row[8]
                 dict_formatting    = row[9]
 
-                # inser dictt
+                # id from another base: keep it only for the same value here, same dictionary and same label or code
+                if id_data and int(id_data) > 0:
+                    l_value = Dict.getDictValue(id_data)
+                    if (not l_value or l_value[0]['dico_name'] != dico_name or
+                            (l_value[0]['label'] != label and l_value[0]['code'] != code)):
+                        id_data = 0
+
+                # reuse an existing value with the same label and code to avoid duplicates
+                if not id_data or int(id_data) == 0:
+                    id_data = Dict.getDictValueIdByLabelAndCode(dico_name, label, code)
+
+                # insert dict
                 if not id_data or int(id_data) == 0:
                     self.log.info(Logs.fileline() + ' : DEBUG-TRACE IMPORT insert dict dico_name=' + dico_name)
                     ret = Dict.insertDict(id_owner=id_owner,
