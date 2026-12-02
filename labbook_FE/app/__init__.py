@@ -951,6 +951,142 @@ def safe_build_download_path(base_dir: str, user_name: str) -> str | None:
         return None
 
 
+def connect_fhir_callers():
+    """
+    Short names of the software allowed to call the FHIR facade, read from the connect.toml
+    in place. They are what a mapping file has to be named after.
+
+    @return Those names, empty when the file is missing or unreadable.
+    """
+    path = os.path.join(Constants.cst_connect_root, 'connect.toml')
+
+    try:
+        with open(path, 'rb') as file:
+            setting = tomllib.load(file)
+    except (OSError, tomllib.TOMLDecodeError):
+        log.info(Logs.fileline() + ' : connect.toml not readable, no caller known, path=%s', path)
+        return []
+
+    return [caller.get('name', '') for caller in setting.get('caller', []) if caller.get('name')]
+
+
+def connect_fhir_software(filename, callers):
+    """
+    The software a mapping file holds the mapping of. The name may carry what comes after the
+    caller, so that a file shipped for one language of the reference data works unrenamed.
+
+    @param filename Name of that file.
+    @param callers Short names of the declared callers.
+    @return The one that names it, empty when none does.
+    """
+    return next((caller for caller in callers if filename.startswith('mapping_' + caller)), '')
+
+
+def connect_fhir_files():
+    """
+    Files the FHIR facade reads, connect.toml and the mapping of every calling software, as the
+    Connect page lists them. A mapping naming no declared caller is listed too, with no software,
+    because it is the mistake to catch.
+
+    @return One dict per file, its name, its software and the date it was dropped.
+    """
+    root  = Constants.cst_connect_root
+    files = []
+
+    try:
+        names = sorted(os.listdir(root))
+    except OSError:
+        log.info(Logs.fileline() + ' : connect directory not readable, path=%s', root)
+        return files
+
+    callers = connect_fhir_callers()
+
+    for name in names:
+        path = os.path.join(root, name)
+
+        if not os.path.isfile(path):
+            continue
+
+        if name == 'connect.toml':
+            software = ''
+        elif name.startswith('mapping_') and name.endswith('.toml'):
+            software = connect_fhir_software(name, callers)
+        else:
+            continue
+
+        files.append({'name':     name,
+                      'software': software,
+                      'date':     datetime.fromtimestamp(os.path.getmtime(path)).strftime('%d/%m/%Y %H:%M')})
+
+    return files
+
+
+def upload_connect_fhir(type, file, filename):
+    """
+    Saves a file the FHIR facade reads, beside connect.toml. The setting file always lands under
+    that name whatever it was called, a mapping file keeps its own, which has to name a declared
+    caller. Both are read at the facade startup only, so a drop takes effect on reload.
+
+    The error is named in the answer so that the page says why, the texts being in the template.
+
+    @param type fhir_setting or fhir_mapping.
+    @param file The file of the request.
+    @param filename Its name as it was sent.
+    @return The answer of the upload route.
+    """
+    if not filename.lower().endswith('.toml'):
+        log.info(Logs.fileline() + ' : upload-connect not a toml file, name=%s', filename)
+        return json.dumps({'success': False, 'error': 'extension'}), 415, {'ContentType': 'application/json'}
+
+    try:
+        content = file.read()
+        tomllib.loads(content.decode('utf-8'))
+    except (UnicodeDecodeError, tomllib.TOMLDecodeError):
+        log.info(Logs.fileline() + ' : upload-connect unreadable toml, name=%s', filename)
+        return json.dumps({'success': False, 'error': 'toml'}), 415, {'ContentType': 'application/json'}
+    except Exception:
+        log.exception(Logs.fileline() + ' : upload-connect failed to read file, name=%s', filename)
+        return json.dumps({'success': False}), 500, {'ContentType': 'application/json'}
+
+    if type == 'fhir_setting':
+        safe_name = 'connect.toml'
+    else:
+        safe_name = secure_filename(filename)
+        software  = connect_fhir_software(safe_name, connect_fhir_callers())
+
+        if not software:
+            log.info(Logs.fileline() + ' : upload-connect mapping names no caller, name=%s', safe_name)
+            return json.dumps({'success': False, 'error': 'caller'}), 400, {'ContentType': 'application/json'}
+
+        # Connect refuses to translate anything when it finds two files for the same software
+        already = [place['name'] for place in connect_fhir_files()
+                   if place['software'] == software and place['name'] != safe_name]
+
+        if already:
+            log.info(Logs.fileline() + ' : upload-connect mapping already there, name=%s', already[0])
+            return json.dumps({'success': False, 'error': 'exists'}), 409, {'ContentType': 'application/json'}
+
+    path = safe_build_download_path(Constants.cst_connect_root, safe_name)
+
+    if not path:
+        log.error(Logs.fileline() + ' : upload-connect invalid path, name=%s', safe_name)
+        return json.dumps({'success': False}), 400, {'ContentType': 'application/json'}
+
+    try:
+        with open(path, 'wb') as target:
+            target.write(content)
+
+        # It holds the secret of the OAuth client and the password digests of the callers
+        if type == 'fhir_setting':
+            os.chmod(path, 0o600)
+
+    except Exception:
+        log.exception(Logs.fileline() + ' : upload-connect failed to save file, path=%s', path)
+        return json.dumps({'success': False}), 500, {'ContentType': 'application/json'}
+
+    return json.dumps({'success': True}), 200, {'ContentType': 'application/json'}
+
+
 # ######################################
 # Routes Flask pages
 # ######################################
@@ -2193,6 +2329,9 @@ def connect_management():
             log.exception(Logs.fileline() + ' : requests get FHIR facade state in Connect failed, url=%s', url)
     else:
         json_data['fhir_state'] = ''
+
+    # Files the facade reads, listed from the directory they are dropped in
+    json_data['fhir_files'] = connect_fhir_files()
 
     return render_template('connect-management.html', ihm=json_ihm, args=json_data, rand=secrets.randbelow(1000))
 
@@ -8997,6 +9136,10 @@ def upload_connect(type=''):
         log.exception(Logs.fileline() + ' : upload-connect failed to get file from request')
         return json.dumps({'success': False}), 500, {'ContentType': 'application/json'}
 
+    # Files of the FHIR facade do not land in the analyzer directories and carry their own checks
+    if type in ('fhir_setting', 'fhir_mapping'):
+        return upload_connect_fhir(type, f, filename)
+
     if type == 'plugin':
         filepath = Constants.cst_connect_plugin
         if not filename.lower().endswith('.jar'):
@@ -9092,8 +9235,12 @@ def delete_file(type='', filename=''):
     # FPH => Form Patient Hist
     # TP  => template odt
     # PR  => printer script
+    # CF  => Connect, file of the FHIR facade
 
-    if type == 'DH':
+    if type == 'CF':
+        base_dir = Constants.cst_connect_root
+        right = 'SETTING_48'
+    elif type == 'DH':
         base_dir = Constants.cst_dhis2
         right = 'SETTING_71'
     elif type in ('FP', 'FPH'):

@@ -45,7 +45,79 @@
                 </div>
             </div>
 
+            <!-- Files read by the FHIR facade -->
+            <div class="card p-3 mb-4">
+                <h4>{{ _("Façade FHIR") }}</h4>
+
+                <div class="row">
+                    <!-- Upload connect.toml -->
+                    <div class="col-md-6">
+                        <h5>{{ _("Importer un fichier de configuration") }}</h5>
+                        <div class="form-group">
+                            <label for="upload-fhir-setting">{{ _("Fichier") }}</label>
+                            <input id="upload-fhir-setting" type="file" class="form-control mb-2" accept=".toml"/>
+                        </div>
+                        <button type="button" class="btn btn-lbk btn-{{ session['user_role']|safe }}" onclick="uploadFile('fhir_setting')">{{ _("Envoyer") }}</button>
+                    </div>
+
+                    <!-- Upload mapping_<software>.toml -->
+                    <div class="col-md-6">
+                        <h5>{{ _("Importer un fichier de mapping") }}</h5>
+                        <div class="form-group">
+                            <label for="upload-fhir-mapping">{{ _("Fichier") }}</label>
+                            <input id="upload-fhir-mapping" type="file" class="form-control mb-2" accept=".toml"/>
+                        </div>
+                        <button type="button" class="btn btn-lbk btn-{{ session['user_role']|safe }}" onclick="uploadFile('fhir_mapping')">{{ _("Envoyer") }}</button>
+                    </div>
+                </div>
+
+                <h5 class="mt-4">{{ _("Fichiers en place") }}</h5>
+                <table class="table table-sm align-middle">
+                    <thead>
+                        <tr>
+                            <th>{{ _("Fichier") }}</th>
+                            <th>{{ _("Logiciel") }}</th>
+                            <th>{{ _("Déposé le") }}</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for file in args['fhir_files'] %}
+                        <tr>
+                            <td>{{ file['name'] }}</td>
+                            <td>
+                                {% if file['name'] != 'connect.toml' %}
+                                    {% if file['software'] %}
+                                        {{ file['software'] }}
+                                    {% else %}
+                                        <i class="bi bi-exclamation-triangle-fill text-danger"></i>
+                                    {% endif %}
+                                {% endif %}
+                            </td>
+                            <td>{{ file['date'] }}</td>
+                            <td class="text-end">
+                                <button type="button" class="btn btn-link p-0" onclick='deleteConnectFile({{ file["name"]|tojson }})'><i class="bi bi-trash"></i></button>
+                            </td>
+                        </tr>
+                        {% else %}
+                        <tr><td colspan="4">{{ _("Aucun fichier") }}</td></tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+
+                <div class="d-flex justify-content-between align-items-end mt-3">
+                    <div>
+                        <small class="text-muted d-block">{{ _("Le dépôt du connect.toml ne prend effet qu'au redémarrage de Connect.") }}</small>
+                        <small class="text-muted d-block">{{ _("Le fichier de mapping dépend de la langue de votre référentiel.") }}</small>
+                    </div>
+                    <button type="button" class="btn btn-lbk btn-{{ session['user_role']|safe }}" onclick="reloadMappings()">{{ _("Recharger les mappings") }}</button>
+                </div>
+            </div>
+
             <form>
+                <!-- Files of the analyzer plugins -->
+                <div class="card p-3 mb-4">
+                <h4>{{ _("Plugins analyseurs") }}</h4>
                 <div class="row">
                     <!-- Upload plugin .jar -->
                     <div class="col-md-4">
@@ -78,12 +150,14 @@
                     </div>
                 </div>
 
+                <div class="d-flex justify-content-end mt-3">
+                    <button type="button" class="btn btn-lbk btn-{{ session['user_role']|safe }}" onclick="reloadPlugins()">{{ _("Recharger les plugins") }}</button>
+                </div>
+                </div>
+
                 <div class="col-12 clearfix mt-3">
                     <div class="float-start ms-0">
                         <input type="button" onclick="return_back();" id="btn_return" value="{{ _("Retour") }}" class="btn btn-lbk btn-{{ session['user_role']|safe }}">
-                    </div>
-                    <div class="float-end me-0">
-                        <button type="button" class="btn btn-lbk btn-{{ session['user_role']|safe }} ms-3" onclick="reloadPlugins()">{{ _("Recharger les plugins") }}</button>
                     </div>
                 </div>
             </form>
@@ -109,13 +183,78 @@
 
 {% block add_script %}
 <script type="text/javascript" nonce="{{ session['nonce'] }}">
+/** Why a file of the FHIR facade was turned down, by the name the route gives */
+const uploadErrors = {
+    extension: {{ _("Le fichier doit porter l'extension .toml")|tojson }},
+    toml:      {{ _("Fichier TOML illisible")|tojson }},
+    caller:    {{ _("Le nom du fichier ne désigne aucun logiciel déclaré dans connect.toml")|tojson }},
+    exists:    {{ _("Un fichier de mapping est déjà en place pour ce logiciel")|tojson }}
+};
+
+/**
+ * Removes a file of the FHIR facade.
+ * @param {string} name - Name of that file.
+ */
+function deleteConnectFile(name)
+{
+    if (!confirm({{ _("Supprimer ce fichier ?")|tojson }})) {
+        return;
+    }
+
+    fetch("{{ session['server_ext'] }}/delete-file/CF/" + encodeURIComponent(name))
+    .then(response => response.json())
+    .then(data => {
+        if (data.success) {
+            location.reload();
+        } else {
+            showToast({{ _("Erreur lors de la suppression.")|tojson }}, "error");
+        }
+    })
+    .catch(error => {
+        console.error("Error during delete:", error);
+        showToast({{ _("Erreur lors de la suppression.")|tojson }}, "error");
+    });
+}
+
+/**
+ * Makes the FHIR facade read its mapping files again.
+ */
+function reloadMappings()
+{
+    let baseUrl = document.getElementById("labbook-url").value.trim();
+
+    if (!baseUrl) {
+        alert("{{ _("Veuillez saisir une URL.") }}");
+        return;
+    }
+
+    fetch(baseUrl + "/connect/reload_fhir_mapping", { method: 'GET' })
+    .then(response => {
+        if (response.ok) {
+            showToast({{ _("Mappings rechargés avec succès")|tojson }}, "success");
+        } else {
+            throw new Error("HTTP error " + response.status);
+        }
+    })
+    .catch(error => {
+        console.error("Error while reloading mappings:", error);
+        showToast({{ _("Erreur lors du rechargement des mappings")|tojson }}, "danger");
+    });
+}
+
 /**
  * Uploads a file based on the specified type.
- * @param {string} type - The type of file to upload (plugin, setting, mapping).
+ * @param {string} type - The type of file to upload (plugin, setting, mapping, fhir_setting,
+ *                          fhir_mapping).
  */
 function uploadFile(type) {
-let inputId = type === 'plugin' ? 'upload-plugin' : type === 'setting' ? 'upload-setting' : 'upload-mapping';
-let fileInput = document.getElementById(inputId);
+const inputs = { plugin:       'upload-plugin',
+                 setting:      'upload-setting',
+                 mapping:      'upload-mapping',
+                 fhir_setting: 'upload-fhir-setting',
+                 fhir_mapping: 'upload-fhir-mapping' };
+
+let fileInput = document.getElementById(inputs[type]);
 
     if (!fileInput.files.length) {
         alert("{{ _('Veuillez sélectionner un fichier') }}");
@@ -144,7 +283,7 @@ let url = "{{ session['server_ext'] }}/upload-connect/" + type;
         }
         else 
         {
-            showToast("Erreur lors de l'upload : " + (data.error || "Erreur inconnue"), "error");
+            showToast("Erreur lors de l'upload : " + (uploadErrors[data.error] || data.error || "Erreur inconnue"), "error");
             console.error("Upload error:", data);
         }
     })

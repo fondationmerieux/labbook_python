@@ -9,15 +9,15 @@ msgstr ""
 
 #: templates/administrative-record.html:2
 #: templates/administrative-record.html:13 templates/det-hist-analysis.html:108
-#: templates/det-hist-patient.html:144 templates/list-aliquot.html:190
-#: templates/list-records.html:299 templates/list-works.html:270
-#: templates/report-tat.html:251 templates/report-today.html:209
+#: templates/det-hist-patient.html:144 templates/list-aliquot.html:187
+#: templates/list-records.html:298 templates/list-works.html:269
+#: templates/report-tat.html:250 templates/report-today.html:208
 msgid "Dossier administratif"
 msgstr "Administrative record"
 
 #: templates/administrative-record.html:20
 #: templates/biological-validation.html:27
-#: templates/biological-validation.html:592 templates/det-job.html:204
+#: templates/biological-validation.html:593 templates/det-job.html:204
 #: templates/det-req.html:27 templates/det-sample.html:18
 #: templates/enter-result.html:21 templates/list-aliquot.html:30
 #: templates/list-sending.html:25 templates/pivot-table.html:31
@@ -25,111 +25,111 @@ msgstr "Administrative record"
 msgid "Dossier"
 msgstr "Record"
 
-#: templates/administrative-record.html:26
-#: templates/biological-validation.html:32 templates/det-req.html:34
-#: templates/enter-result.html:25 templates/technical-validation.html:26
+#: templates/administrative-record.html:27
+#: templates/biological-validation.html:33 templates/det-req.html:34
+#: templates/enter-result.html:26 templates/technical-validation.html:27
 msgid "Numéro de dossier interne au laboratoire"
 msgstr "Internal laboratory file number"
 
-#: templates/administrative-record.html:34 templates/det-req.html:41
-#: templates/det-sample.html:22 templates/patient-header.html:8
+#: templates/administrative-record.html:35 templates/det-req.html:41
+#: templates/det-sample.html:23 templates/patient-header.html:8
 #: templates/setting-det-user.html:97 translations/messages_pybabel.py:8
 msgid "Identité"
 msgstr "Identity"
 
-#: templates/det-req.html:65 templates/det-sample.html:33
+#: templates/det-req.html:65 templates/det-sample.html:34
 #: templates/patient-identity.html:15
 msgid "Patient anonyme"
 msgstr "Anonymous patient"
 
-#: templates/administrative-record.html:923
+#: templates/administrative-record.html:918
 #: templates/biological-validation.html:702 templates/det-req.html:69
-#: templates/det-sample.html:37 templates/enter-result.html:963
+#: templates/det-sample.html:38 templates/enter-result.html:963
 #: templates/patient-identity.html:19 templates/technical-validation.html:540
 msgid "Né(e) le"
 msgstr "Date of birth"
 
-#: templates/administrative-record.html:925
-#: templates/biological-validation.html:704 templates/det-sample.html:41
+#: templates/administrative-record.html:920
+#: templates/biological-validation.html:704 templates/det-sample.html:42
 #: templates/enter-result.html:965 templates/patient-identity.html:23
 #: templates/technical-validation.html:542
 msgid "années"
 msgstr "years"
 
-#: templates/administrative-record.html:926
-#: templates/biological-validation.html:705 templates/det-sample.html:42
+#: templates/administrative-record.html:921
+#: templates/biological-validation.html:705 templates/det-sample.html:43
 #: templates/enter-result.html:966 templates/patient-identity.html:24
 #: templates/technical-validation.html:543
 msgid "mois"
 msgstr "months"
 
-#: templates/administrative-record.html:927
-#: templates/biological-validation.html:706 templates/det-sample.html:43
+#: templates/administrative-record.html:922
+#: templates/biological-validation.html:706 templates/det-sample.html:44
 #: templates/enter-result.html:967 templates/patient-identity.html:25
 #: templates/technical-validation.html:544
 msgid "semaines"
 msgstr "weeks"
 
-#: templates/administrative-record.html:928
-#: templates/biological-validation.html:707 templates/det-sample.html:44
+#: templates/administrative-record.html:923
+#: templates/biological-validation.html:707 templates/det-sample.html:45
 #: templates/enter-result.html:968 templates/patient-identity.html:26
 #: templates/technical-validation.html:545
 msgid "jours"
 msgstr "days"
 
 #: templates/det-hist-patient.html:39 templates/det-req.html:78
-#: templates/det-sample.html:46 templates/elem/pat_sex.html:3
-#: templates/hist-analyzes.html:235 templates/hist-patients.html:247
-#: templates/patient-identity.html:28 templates/report-statistic.html:316
+#: templates/det-sample.html:47 templates/elem/pat_sex.html:3
+#: templates/hist-analyzes.html:234 templates/hist-patients.html:246
+#: templates/patient-identity.html:28 templates/report-statistic.html:315
 msgid "Masculin"
 msgstr "Male"
 
 #: templates/det-hist-patient.html:40 templates/det-req.html:79
-#: templates/det-sample.html:47 templates/elem/pat_sex.html:6
-#: templates/hist-analyzes.html:237 templates/hist-patients.html:249
-#: templates/patient-identity.html:29 templates/report-statistic.html:317
+#: templates/det-sample.html:48 templates/elem/pat_sex.html:6
+#: templates/hist-analyzes.html:236 templates/hist-patients.html:248
+#: templates/patient-identity.html:29 templates/report-statistic.html:316
 msgid "Féminin"
 msgstr "Female"
 
 #: templates/det-hist-patient.html:41 templates/det-job.html:41
-#: templates/det-req.html:80 templates/det-sample.html:48
-#: templates/elem/pat_sex.html:9 templates/hist-analyzes.html:232
-#: templates/hist-patients.html:244 templates/histo-jobs.html:58
-#: templates/list-jobs.html:78 templates/list-jobs.html:239
-#: templates/list-messages.html:127 templates/list-msg-analyzer.html:121
+#: templates/det-req.html:80 templates/det-sample.html:49
+#: templates/elem/pat_sex.html:9 templates/hist-analyzes.html:231
+#: templates/hist-patients.html:243 templates/histo-jobs.html:58
+#: templates/list-jobs.html:78 templates/list-jobs.html:237
+#: templates/list-messages.html:127 templates/list-msg-analyzer.html:118
 #: templates/macros.html:51 templates/macros.html:58 templates/macros.html:65
-#: templates/patient-identity.html:30 templates/report-statistic.html:318
+#: templates/patient-identity.html:30 templates/report-statistic.html:317
 msgid "Inconnu"
 msgstr "Unknown"
 
-#: templates/administrative-record.html:55 templates/det-req.html:44
+#: templates/administrative-record.html:56 templates/det-req.html:44
 #: templates/non-conformity.html:56
 msgid "Prescription"
 msgstr "Prescription"
 
-#: templates/administrative-record.html:59 templates/det-req.html:123
+#: templates/administrative-record.html:60 templates/det-req.html:123
 msgid "Date de réception du dossier"
 msgstr "Date of receipt of the record"
 
-#: templates/administrative-record.html:64 templates/det-req.html:131
+#: templates/administrative-record.html:65 templates/det-req.html:131
 #: templates/js/display_histo.js:10
 msgid "Date de prescription"
 msgstr "Prescription date"
 
-#: templates/administrative-record.html:69 templates/det-req.html:139
+#: templates/administrative-record.html:70 templates/det-req.html:139
 msgid "Demande de garde"
 msgstr "Custody application"
 
-#: templates/administrative-record.html:71
-#: templates/administrative-record.html:91 templates/det-dhis2-api.html:49
+#: templates/administrative-record.html:72
+#: templates/administrative-record.html:92 templates/det-dhis2-api.html:49
 #: templates/det-new-product.html:81 templates/det-req.html:142
 #: templates/det-req.html:148 templates/det-req.html:171
-#: templates/det-req.html:463 templates/det-req.html:744
-#: templates/det-req.html:749 templates/det-req.html:754
-#: templates/det-req.html:862 templates/det-template.html:38
+#: templates/det-req.html:463 templates/det-req.html:739
+#: templates/det-req.html:744 templates/det-req.html:749
+#: templates/det-req.html:857 templates/det-template.html:38
 #: templates/elem/pat_ano.html:3 templates/elem/pat_birth_approx.html:3
 #: templates/elem/pat_resident.html:3 templates/histo-jobs.html:56
-#: templates/list-nonconformities.html:214 templates/list-storage-box.html:123
+#: templates/list-nonconformities.html:213 templates/list-storage-box.html:120
 #: templates/non-conformity.html:633 templates/non-conformity.html:718
 #: templates/setting-analyzes.html:49 templates/setting-det-analysis.html:84
 #: templates/setting-det-analysis.html:95
@@ -142,17 +142,17 @@ msgstr "Custody application"
 msgid "Oui"
 msgstr "Yes"
 
-#: templates/administrative-record.html:73
-#: templates/administrative-record.html:97 templates/det-dhis2-api.html:52
+#: templates/administrative-record.html:74
+#: templates/administrative-record.html:98 templates/det-dhis2-api.html:52
 #: templates/det-new-product.html:84 templates/det-req.html:145
 #: templates/det-req.html:148 templates/det-req.html:174
 #: templates/det-req.html:182 templates/det-req.html:463
-#: templates/det-req.html:746 templates/det-req.html:751
-#: templates/det-req.html:756 templates/det-req.html:864
+#: templates/det-req.html:741 templates/det-req.html:746
+#: templates/det-req.html:751 templates/det-req.html:859
 #: templates/det-template.html:41 templates/elem/pat_ano.html:6
 #: templates/elem/pat_birth_approx.html:6 templates/elem/pat_resident.html:6
-#: templates/histo-jobs.html:57 templates/list-nonconformities.html:216
-#: templates/list-storage-box.html:123 templates/non-conformity.html:636
+#: templates/histo-jobs.html:57 templates/list-nonconformities.html:215
+#: templates/list-storage-box.html:120 templates/non-conformity.html:636
 #: templates/non-conformity.html:721 templates/setting-analyzes.html:50
 #: templates/setting-det-analysis.html:87
 #: templates/setting-det-analysis.html:98
@@ -165,60 +165,60 @@ msgstr "Yes"
 msgid "Non"
 msgstr "No"
 
-#: templates/administrative-record.html:78 templates/det-doctor.html:2
+#: templates/administrative-record.html:79 templates/det-doctor.html:2
 #: templates/det-doctor.html:14 templates/det-req.html:152
 #: templates/patient-header.html:16 templates/report-statistic.html:69
 msgid "Prescripteur"
 msgstr "Prescriber"
 
-#: templates/administrative-record.html:89 templates/det-req.html:168
+#: templates/administrative-record.html:90 templates/det-req.html:168
 msgid "Colis"
 msgstr "Package"
 
-#: templates/administrative-record.html:92 templates/det-req.html:188
+#: templates/administrative-record.html:93 templates/det-req.html:188
 msgid "Identification du colis"
 msgstr "Package identification number"
 
-#: templates/administrative-record.html:94 templates/det-req.html:194
+#: templates/administrative-record.html:95 templates/det-req.html:194
 msgid "Date de réception du colis"
 msgstr "Package reception date"
 
-#: templates/administrative-record.html:118 templates/det-req.html:49
+#: templates/administrative-record.html:119 templates/det-req.html:49
 msgid "Hospitalisation"
 msgstr "Hospitalization"
 
-#: templates/administrative-record.html:122 templates/det-req.html:207
+#: templates/administrative-record.html:123 templates/det-req.html:207
 msgid "Date d'admission"
 msgstr "Date of admission"
 
-#: templates/administrative-record.html:126 templates/det-req.html:215
+#: templates/administrative-record.html:127 templates/det-req.html:215
 #: templates/report-statistic.html:30 templates/report-today.html:30
 msgid "Service demandeur"
 msgstr "Requesting department"
 
-#: templates/administrative-record.html:130 templates/det-req.html:230
+#: templates/administrative-record.html:131 templates/det-req.html:230
 msgid "Numéro de lit"
 msgstr "Bed number"
 
-#: templates/administrative-record.html:134 templates/det-req.html:238
+#: templates/administrative-record.html:135 templates/det-req.html:238
 msgid "Identification hôpital"
 msgstr "Hospital identification"
 
-#: templates/administrative-record.html:142 templates/det-req.html:254
+#: templates/administrative-record.html:143 templates/det-req.html:254
 msgid "Analyses et actes de prélèvement"
 msgstr "Analyses and sampling"
 
-#: templates/administrative-record.html:146 templates/det-req.html:269
+#: templates/administrative-record.html:147 templates/det-req.html:269
 #: templates/report-activity.html:53 templates/report-activity.html:64
-#: templates/report-activity.html:108 templates/report-activity.html:174
-#: templates/report-activity.html:188 templates/report-activity.html:426
-#: templates/report-activity.html:625
+#: templates/report-activity.html:108 templates/report-activity.html:173
+#: templates/report-activity.html:187 templates/report-activity.html:425
+#: templates/report-activity.html:624
 msgid "Analyses"
 msgstr "Analyses"
 
-#: templates/administrative-record.html:155
-#: templates/administrative-record.html:175
-#: templates/biological-validation.html:795 templates/det-doctor.html:21
+#: templates/administrative-record.html:156
+#: templates/administrative-record.html:176
+#: templates/biological-validation.html:794 templates/det-doctor.html:21
 #: templates/det-hist-patient.html:17 templates/det-req.html:279
 #: templates/det-req.html:304 templates/det-req.html:396
 #: templates/enter-result.html:1051 templates/hist-analyzes.html:27
@@ -232,8 +232,8 @@ msgstr "Analyses"
 msgid "Code"
 msgstr "Code"
 
-#: templates/administrative-record.html:156
-#: templates/administrative-record.html:176 templates/det-analyzer.html:16
+#: templates/administrative-record.html:157
+#: templates/administrative-record.html:177 templates/det-analyzer.html:16
 #: templates/det-dhis2-api.html:16 templates/det-doctor.html:36
 #: templates/det-hist-patient.html:25 templates/det-list-stock.html:27
 #: templates/det-lite.html:16 templates/det-oauth-client.html:16
@@ -266,49 +266,49 @@ msgstr "Code"
 msgid "Nom"
 msgstr "Name"
 
-#: templates/administrative-record.html:157 templates/det-req.html:281
+#: templates/administrative-record.html:158 templates/det-req.html:281
 #: templates/list-records.html:141 templates/list-works.html:105
 msgid "Urgent"
 msgstr "Urgent"
 
-#: templates/administrative-record.html:158
-#: templates/administrative-record.html:177 templates/det-req.html:282
+#: templates/administrative-record.html:159
+#: templates/administrative-record.html:178 templates/det-req.html:282
 #: templates/det-req.html:306
 msgid "Demandée"
 msgstr "Requested"
 
-#: templates/administrative-record.html:159
-#: templates/administrative-record.html:178 templates/det-req.html:283
+#: templates/administrative-record.html:160
+#: templates/administrative-record.html:179 templates/det-req.html:283
 #: templates/det-req.html:307
 msgid "Cote"
 msgstr "Rate"
 
-#: templates/administrative-record.html:160
-#: templates/administrative-record.html:179 templates/det-req.html:284
+#: templates/administrative-record.html:161
+#: templates/administrative-record.html:180 templates/det-req.html:284
 #: templates/det-req.html:308 templates/report-billing.html:74
 msgid "Prix"
 msgstr "Price"
 
-#: templates/administrative-record.html:161
-#: templates/biological-validation.html:491 templates/det-req.html:285
-#: templates/enter-result.html:600 templates/list-results.html:621
-#: templates/technical-validation.html:365
+#: templates/administrative-record.html:162
+#: templates/biological-validation.html:492 templates/det-req.html:285
+#: templates/enter-result.html:601 templates/list-results.html:624
+#: templates/technical-validation.html:366
 msgid "Sous-traitée"
 msgstr "Subcontract"
 
-#: templates/administrative-record.html:168 templates/det-req.html:294
+#: templates/administrative-record.html:169 templates/det-req.html:294
 msgid "Actes de prélèvement"
 msgstr "Sampling"
 
-#: templates/administrative-record.html:199
-#: templates/biological-validation.html:87 templates/det-control.html:78
+#: templates/administrative-record.html:200
+#: templates/biological-validation.html:88 templates/det-control.html:78
 #: templates/det-meeting.html:44 templates/list-meeting.html:30
 #: templates/res-control-ext.html:56
 msgid "Compte rendu"
 msgstr "Report"
 
-#: models/Form.py:422 templates/administrative-record.html:206
-#: templates/administrative-record.html:280 templates/det-audit.html:50
+#: models/Form.py:422 templates/administrative-record.html:207
+#: templates/administrative-record.html:281 templates/det-audit.html:50
 #: templates/det-control.html:72 templates/det-equipment.html:44
 #: templates/det-equipment.html:117 templates/det-hist-analysis.html:33
 #: templates/det-hist-patient.html:68 templates/det-list-stock.html:26
@@ -344,10 +344,12 @@ msgstr "Report"
 #: templates/report-today.html:69 templates/res-control-ext.html:64
 #: templates/setting-age-interval.html:29 templates/setting-analyzes.html:78
 #: templates/setting-det-analysis.html:285 templates/setting-det-dict.html:46
-#: templates/setting-dhis2.html:21 templates/setting-dhis2.html:55
-#: templates/setting-dicts.html:63 templates/setting-epidemio.html:27
-#: templates/setting-form.html:30 templates/setting-form.html:58
-#: templates/setting-functionnal-units.html:29
+#: templates/setting-det-user.html:198 templates/setting-det-user.html:224
+#: templates/setting-det-user.html:250 templates/setting-det-user.html:285
+#: templates/setting-det-user.html:307 templates/setting-dhis2.html:21
+#: templates/setting-dhis2.html:55 templates/setting-dicts.html:63
+#: templates/setting-epidemio.html:27 templates/setting-form.html:30
+#: templates/setting-form.html:58 templates/setting-functionnal-units.html:29
 #: templates/setting-indicator.html:27 templates/setting-lite.html:18
 #: templates/setting-oauth-list.html:18
 #: templates/setting-roles-and-rights.html:32
@@ -357,8 +359,8 @@ msgstr "Report"
 msgid "Action"
 msgstr "Action"
 
-#: templates/administrative-record.html:207
-#: templates/biological-validation.html:799 templates/det-control.html:73
+#: templates/administrative-record.html:208
+#: templates/biological-validation.html:798 templates/det-control.html:73
 #: templates/det-meeting.html:18 templates/enter-result.html:1055
 #: templates/eqp-operation.html:67 templates/list-eqp-failure.html:27
 #: templates/list-eqp-maintenance.html:34
@@ -370,49 +372,49 @@ msgstr "Action"
 msgid "Date"
 msgstr "Date"
 
-#: templates/administrative-record.html:208
-#: templates/biological-validation.html:592 templates/list-equipment.html:30
+#: templates/administrative-record.html:209
+#: templates/biological-validation.html:593 templates/list-equipment.html:30
 msgid "Modèle"
 msgstr "Model"
 
-#: templates/administrative-record.html:218 templates/det-req.html:320
+#: templates/administrative-record.html:219 templates/det-req.html:320
 msgid "Facturation"
 msgstr "Invoicing"
 
-#: templates/administrative-record.html:222 templates/det-req.html:324
+#: templates/administrative-record.html:223 templates/det-req.html:324
 msgid "Prix total"
 msgstr "Total price"
 
-#: templates/administrative-record.html:226 templates/det-req.html:332
+#: templates/administrative-record.html:227 templates/det-req.html:332
 msgid "Remise sur la facturation"
 msgstr "Discount on invoicing"
 
-#: templates/administrative-record.html:230 templates/det-req.html:341
+#: templates/administrative-record.html:231 templates/det-req.html:341
 msgid "Pourcentage de la remise"
 msgstr "Percentage of discount"
 
-#: templates/administrative-record.html:234 templates/det-req.html:349
+#: templates/administrative-record.html:235 templates/det-req.html:349
 msgid "Pourcentage assurance maladie / mutuelle"
 msgstr "Health insurance coverage"
 
-#: templates/administrative-record.html:238 templates/det-req.html:357
+#: templates/administrative-record.html:239 templates/det-req.html:357
 #: templates/report-billing.html:95
 msgid "Reste à payer"
 msgstr "Left to pay"
 
-#: templates/administrative-record.html:242 templates/det-req.html:366
+#: templates/administrative-record.html:243 templates/det-req.html:366
 #: templates/det-req.html:369
 msgid "Numéro de quittance"
 msgstr "Receipt number"
 
-#: templates/administrative-record.html:250
-#: templates/administrative-record.html:254 templates/det-req.html:412
+#: templates/administrative-record.html:251
+#: templates/administrative-record.html:255 templates/det-req.html:412
 #: templates/det-req.html:417
 msgid "Renseignements / Informations complémentaires"
 msgstr "Information"
 
-#: models/Form.py:447 templates/administrative-record.html:256
-#: templates/block_cancel_save.html:6 templates/connect-management.html:41
+#: models/Form.py:447 templates/administrative-record.html:257
+#: templates/block_cancel_save.html:6 templates/connect-management.html:43
 #: templates/det-aliquot.html:110 templates/det-analyzer.html:72
 #: templates/det-control.html:57 templates/det-dhis2-api.html:63
 #: templates/det-doctor.html:145 templates/det-equipment.html:177
@@ -420,20 +422,20 @@ msgstr "Information"
 #: templates/det-manual.html:108 templates/det-meeting.html:71
 #: templates/det-new-product.html:95 templates/det-oauth-client.html:88
 #: templates/det-patient.html:67 templates/det-procedure.html:100
-#: templates/det-sample.html:145 templates/det-sending-method.html:160
+#: templates/det-sample.html:146 templates/det-sending-method.html:160
 #: templates/det-sending-model.html:202 templates/det-staff.html:228
 #: templates/det-stock-product.html:96 templates/det-storage-box.html:73
 #: templates/det-storage-chamber.html:51
 #: templates/det-storage-compartment.html:72 templates/det-storage-room.html:41
 #: templates/det-supplier.html:92 templates/det-template.html:77
-#: templates/enter-result.html:448 templates/enter-result.html:795
+#: templates/enter-result.html:449 templates/enter-result.html:796
 #: templates/eqp-document.html:77 templates/eqp-operation.html:137
-#: templates/list-results.html:477 templates/list-results.html:815
+#: templates/list-results.html:477 templates/list-results.html:818
 #: templates/move-stock-product.html:73 templates/non-conformity.html:776
 #: templates/popup/popup_aliquot.html:52 templates/res-control-ext.html:79
 #: templates/res-control-int.html:65 templates/setting-det-analysis.html:344
 #: templates/setting-det-dict.html:65 templates/setting-det-role.html:80
-#: templates/setting-det-user.html:224 templates/setting-link-unit-fam.html:33
+#: templates/setting-det-user.html:327 templates/setting-link-unit-fam.html:33
 #: templates/setting-link-unit-user.html:36 templates/setting-logo.html:31
 #: templates/setting-pref.html:177 templates/setting-pwd-user.html:47
 #: templates/setting-rec-num.html:75 templates/setting-report.html:54
@@ -441,48 +443,55 @@ msgstr "Information"
 msgid "Enregistrer"
 msgstr "Save"
 
-#: templates/administrative-record.html:262
+#: templates/administrative-record.html:263
 msgid "Pièces jointes au dossier"
 msgstr "File attachements"
 
-#: templates/administrative-record.html:272
-#: templates/administrative-record.html:280 templates/analysis-import.html:26
-#: templates/connect-management.html:52 templates/connect-management.html:62
-#: templates/connect-management.html:72 templates/det-equipment.html:44
-#: templates/det-equipment.html:117 templates/det-manual.html:89
-#: templates/det-manual.html:94 templates/det-meeting.html:52
-#: templates/det-meeting.html:57 templates/det-message.html:46
-#: templates/det-message.html:52 templates/det-procedure.html:81
-#: templates/det-procedure.html:86 templates/det-staff.html:89
-#: templates/det-staff.html:98 templates/det-staff.html:115
-#: templates/det-staff.html:124 templates/det-staff.html:141
-#: templates/det-staff.html:150 templates/det-staff.html:176
-#: templates/det-staff.html:185 templates/det-staff.html:198
-#: templates/det-staff.html:207 templates/det-template.html:48
-#: templates/det-template.html:53 templates/dict-import.html:26
-#: templates/eqp-operation.html:102 templates/eqp-operation.html:107
-#: templates/histo-jobs.html:27 templates/list-audit-archives.html:20
-#: templates/list-audit-archives.html:27 templates/list-laboratory.html:42
-#: templates/list-laboratory.html:50 templates/list-printer.html:18
-#: templates/list-printer.html:34 templates/list-template.html:30
-#: templates/res-control-ext.html:59 templates/res-control-ext.html:64
-#: templates/setting-dhis2.html:48 templates/setting-dhis2.html:55
-#: templates/setting-epidemio.html:20 templates/setting-epidemio.html:27
-#: templates/setting-form.html:23 templates/setting-form.html:30
-#: templates/setting-form.html:51 templates/setting-form.html:58
-#: templates/setting-indicator.html:20 templates/setting-indicator.html:27
-#: templates/setting-logo.html:25 templates/user-import.html:23
+#: templates/administrative-record.html:273
+#: templates/administrative-record.html:281 templates/analysis-import.html:26
+#: templates/connect-management.html:57 templates/connect-management.html:67
+#: templates/connect-management.html:78 templates/connect-management.html:126
+#: templates/connect-management.html:136 templates/connect-management.html:146
+#: templates/det-equipment.html:44 templates/det-equipment.html:117
+#: templates/det-manual.html:89 templates/det-manual.html:94
+#: templates/det-meeting.html:52 templates/det-meeting.html:57
+#: templates/det-message.html:46 templates/det-message.html:52
+#: templates/det-procedure.html:81 templates/det-procedure.html:86
+#: templates/det-staff.html:89 templates/det-staff.html:98
+#: templates/det-staff.html:115 templates/det-staff.html:124
+#: templates/det-staff.html:141 templates/det-staff.html:150
+#: templates/det-staff.html:176 templates/det-staff.html:185
+#: templates/det-staff.html:198 templates/det-staff.html:207
+#: templates/det-template.html:48 templates/det-template.html:53
+#: templates/dict-import.html:26 templates/eqp-operation.html:102
+#: templates/eqp-operation.html:107 templates/histo-jobs.html:27
+#: templates/list-audit-archives.html:20 templates/list-audit-archives.html:27
+#: templates/list-laboratory.html:42 templates/list-laboratory.html:50
+#: templates/list-printer.html:18 templates/list-printer.html:34
+#: templates/list-template.html:30 templates/res-control-ext.html:59
+#: templates/res-control-ext.html:64 templates/setting-det-user.html:189
+#: templates/setting-det-user.html:198 templates/setting-det-user.html:215
+#: templates/setting-det-user.html:224 templates/setting-det-user.html:241
+#: templates/setting-det-user.html:250 templates/setting-det-user.html:276
+#: templates/setting-det-user.html:285 templates/setting-det-user.html:298
+#: templates/setting-det-user.html:307 templates/setting-dhis2.html:48
+#: templates/setting-dhis2.html:55 templates/setting-epidemio.html:20
+#: templates/setting-epidemio.html:27 templates/setting-form.html:23
+#: templates/setting-form.html:30 templates/setting-form.html:51
+#: templates/setting-form.html:58 templates/setting-indicator.html:20
+#: templates/setting-indicator.html:27 templates/setting-logo.html:25
+#: templates/user-import.html:23
 msgid "Fichier"
 msgstr "File"
 
-#: templates/administrative-record.html:287 templates/analysis-import.html:33
+#: templates/administrative-record.html:288 templates/analysis-import.html:33
 #: templates/dict-import.html:35 templates/list-laboratory.html:58
 #: templates/user-import.html:32
 msgid "Enregistrer le document"
 msgstr "Save the document"
 
-#: templates/administrative-record.html:295
-#: templates/biological-validation.html:70 templates/det-req.html:427
+#: templates/administrative-record.html:296
+#: templates/biological-validation.html:71 templates/det-req.html:427
 #: templates/hist-analyzes.html:91 templates/hist-patients.html:114
 #: templates/manage-pat-records.html:72 templates/new-req.html:38
 #: templates/no-rights.html:3 templates/report-today.html:104
@@ -490,214 +499,216 @@ msgstr "Save the document"
 msgid "Quitter"
 msgstr "Exit"
 
-#: templates/administrative-record.html:307
+#: templates/administrative-record.html:308
 msgid "Bon de transfert"
 msgstr "Transfer voucher"
 
-#: templates/administrative-record.html:318
+#: templates/administrative-record.html:319
 msgid "Imprimer la facture"
 msgstr "Print the bill"
 
-#: templates/administrative-record.html:327
+#: templates/administrative-record.html:328
 msgid "Code barre"
 msgstr "Barcode"
 
-#: templates/administrative-record.html:402 templates/det-aliquot.html:95
-#: templates/det-equipment.html:408 templates/det-manual.html:342
-#: templates/det-meeting.html:212 templates/det-message.html:203
-#: templates/det-procedure.html:332 templates/det-req.html:726
-#: templates/det-req.html:848 templates/det-req.html:933
-#: templates/det-staff.html:375 templates/eqp-document.html:134
-#: templates/eqp-document.html:180 templates/eqp-document.html:290
-#: templates/eqp-operation.html:320 templates/js/aliquot.js:103
-#: templates/list-aliquot.html:209 templates/list-analyzers.html:121
-#: templates/list-doctors.html:225 templates/list-eqp-failure.html:110
+#: templates/administrative-record.html:403 templates/det-aliquot.html:95
+#: templates/det-equipment.html:405 templates/det-manual.html:338
+#: templates/det-meeting.html:210 templates/det-message.html:201
+#: templates/det-procedure.html:328 templates/det-req.html:721
+#: templates/det-req.html:843 templates/det-req.html:928
+#: templates/det-staff.html:374 templates/eqp-document.html:133
+#: templates/eqp-document.html:178 templates/eqp-document.html:286
+#: templates/eqp-operation.html:317 templates/js/aliquot.js:103
+#: templates/list-aliquot.html:206 templates/list-analyzers.html:121
+#: templates/list-doctors.html:224 templates/list-eqp-failure.html:110
 #: templates/list-eqp-maintenance.html:177
 #: templates/list-eqp-maintenance.html:243
 #: templates/list-eqp-metrology.html:108 templates/list-equipment.html:132
-#: templates/list-jobs.html:200 templates/list-laboratory.html:132
-#: templates/list-laboratory.html:328 templates/list-manuals.html:184
+#: templates/list-jobs.html:198 templates/list-laboratory.html:132
+#: templates/list-laboratory.html:327 templates/list-manuals.html:183
 #: templates/list-meeting.html:112 templates/list-messages.html:99
-#: templates/list-msg-analyzer.html:67 templates/list-nonconformities.html:181
-#: templates/list-printer.html:52 templates/list-printer.html:147
-#: templates/list-procedure.html:121 templates/list-records.html:314
-#: templates/list-storage-box.html:73 templates/list-storage-chamber.html:72
-#: templates/list-storage-compartment.html:73
-#: templates/list-storage-room.html:70 templates/list-suppliers.html:116
-#: templates/list-template.html:114 templates/list-works.html:286
-#: templates/res-control-ext.html:229 templates/setting-age-interval.html:73
-#: templates/setting-analyzes.html:221 templates/setting-det-analysis.html:327
+#: templates/list-msg-analyzer.html:64 templates/list-nonconformities.html:180
+#: templates/list-printer.html:52 templates/list-printer.html:144
+#: templates/list-procedure.html:121 templates/list-records.html:313
+#: templates/list-storage-box.html:70 templates/list-storage-chamber.html:69
+#: templates/list-storage-compartment.html:70
+#: templates/list-storage-room.html:67 templates/list-suppliers.html:116
+#: templates/list-template.html:114 templates/list-works.html:285
+#: templates/res-control-ext.html:227 templates/setting-age-interval.html:73
+#: templates/setting-analyzes.html:220 templates/setting-det-analysis.html:327
 #: templates/setting-det-analysis.html:333
-#: templates/setting-det-analysis.html:660 templates/setting-det-dict.html:103
-#: templates/setting-dhis2.html:107 templates/setting-dhis2.html:226
-#: templates/setting-dicts.html:184 templates/setting-form.html:279
-#: templates/setting-form.html:299 templates/setting-functionnal-units.html:86
-#: templates/setting-lite.html:79 templates/setting-manual.html:60
-#: templates/setting-oauth-list.html:87
+#: templates/setting-det-analysis.html:656 templates/setting-det-dict.html:103
+#: templates/setting-det-user.html:630 templates/setting-dhis2.html:107
+#: templates/setting-dhis2.html:224 templates/setting-dicts.html:183
+#: templates/setting-form.html:276 templates/setting-form.html:296
+#: templates/setting-functionnal-units.html:86 templates/setting-lite.html:76
+#: templates/setting-manual.html:60 templates/setting-oauth-list.html:84
 #: templates/setting-requesting-services.html:60
 #: templates/setting-roles-and-rights.html:125
-#: templates/setting-sending-method.html:139
-#: templates/setting-sending-method.html:259 templates/setting-stock.html:90
+#: templates/setting-sending-method.html:136
+#: templates/setting-sending-method.html:255 templates/setting-stock.html:90
 msgid "Supprimer"
 msgstr "Delete"
 
-#: templates/administrative-record.html:430 templates/list-records.html:360
-#: templates/list-works.html:320
+#: templates/administrative-record.html:431 templates/list-records.html:362
+#: templates/list-works.html:322
 msgid "Veuillez confirmer la suppression"
 msgstr "Please confirm the deletion"
 
-#: templates/administrative-record.html:454 templates/js/delete_item.js:30
-#: templates/list-analyzers.html:185 templates/list-doctors.html:286
-#: templates/list-eqp-maintenance.html:301
-#: templates/list-eqp-maintenance.html:338 templates/list-equipment.html:191
-#: templates/list-manuals.html:245 templates/list-meeting.html:167
-#: templates/list-messages.html:173 templates/list-nonconformities.html:323
-#: templates/list-procedure.html:182 templates/list-products.html:161
-#: templates/list-stock.html:306 templates/list-stock.html:343
-#: templates/list-suppliers.html:176 templates/list-template.html:174
-#: templates/setting-analyzes.html:293 templates/setting-dhis2.html:159
-#: templates/setting-dicts.html:227
-#: templates/setting-functionnal-units.html:137
-#: templates/setting-roles-and-rights.html:175
-#: templates/setting-zipcity.html:135
+#: templates/administrative-record.html:455 templates/js/delete_item.js:29
+#: templates/list-analyzers.html:184 templates/list-doctors.html:284
+#: templates/list-eqp-maintenance.html:300
+#: templates/list-eqp-maintenance.html:336 templates/list-equipment.html:190
+#: templates/list-manuals.html:243 templates/list-meeting.html:166
+#: templates/list-messages.html:172 templates/list-nonconformities.html:320
+#: templates/list-procedure.html:181 templates/list-products.html:160
+#: templates/list-stock.html:304 templates/list-stock.html:340
+#: templates/list-suppliers.html:175 templates/list-template.html:173
+#: templates/setting-analyzes.html:291 templates/setting-dhis2.html:158
+#: templates/setting-dicts.html:225
+#: templates/setting-functionnal-units.html:136
+#: templates/setting-roles-and-rights.html:174
+#: templates/setting-zipcity.html:134
 msgid "Erreur lors de la suppression des données"
 msgstr "Error when deleting data"
 
-#: templates/administrative-record.html:510
-#: templates/administrative-record.html:516
-#: templates/administrative-record.html:521
-#: templates/administrative-record.html:599 templates/det-equipment.html:406
-#: templates/det-manual.html:340 templates/det-meeting.html:210
-#: templates/det-message.html:202 templates/det-procedure.html:330
-#: templates/det-staff.html:372 templates/det-template.html:61
-#: templates/eqp-operation.html:318 templates/list-audit-archives.html:71
-#: templates/list-laboratory.html:326 templates/list-printer.html:48
-#: templates/res-control-ext.html:227 templates/setting-dhis2.html:225
-#: templates/setting-epidemio.html:106 templates/setting-form.html:278
-#: templates/setting-form.html:298 templates/setting-indicator.html:106
+#: templates/administrative-record.html:511
+#: templates/administrative-record.html:517
+#: templates/administrative-record.html:522
+#: templates/administrative-record.html:600 templates/det-equipment.html:403
+#: templates/det-manual.html:336 templates/det-meeting.html:208
+#: templates/det-message.html:200 templates/det-procedure.html:326
+#: templates/det-staff.html:371 templates/det-template.html:61
+#: templates/eqp-operation.html:315 templates/list-audit-archives.html:71
+#: templates/list-laboratory.html:325 templates/list-printer.html:48
+#: templates/res-control-ext.html:225 templates/setting-det-user.html:627
+#: templates/setting-dhis2.html:223 templates/setting-epidemio.html:105
+#: templates/setting-form.html:275 templates/setting-form.html:295
+#: templates/setting-indicator.html:105
 msgid "Télécharger"
 msgstr "Download"
 
-#: templates/administrative-record.html:523
-#: templates/administrative-record.html:528
+#: templates/administrative-record.html:524
+#: templates/administrative-record.html:529
 msgid "Duplicata"
 msgstr "Duplicate"
 
-#: templates/administrative-record.html:541
+#: templates/administrative-record.html:542
 msgid "Ré-éditer"
 msgstr "Re-edit"
 
-#: templates/administrative-record.html:626
-#: templates/administrative-record.html:639
-#: templates/administrative-record.html:647 templates/det-control.html:141
+#: templates/administrative-record.html:627
+#: templates/administrative-record.html:640
+#: templates/administrative-record.html:648 templates/det-control.html:141
 #: templates/det-hist-analysis.html:92 templates/det-hist-patient.html:128
-#: templates/det-list-stock.html:113 templates/hist-analyzes.html:195
-#: templates/hist-patients.html:205 templates/hist-stock-product.html:154
-#: templates/list-analyzers.html:79 templates/list-ctrl-ext.html:90
-#: templates/list-ctrl-int.html:90 templates/list-doctors.html:205
-#: templates/list-eqp-failure.html:93 templates/list-eqp-maintenance.html:160
+#: templates/det-list-stock.html:113 templates/hist-analyzes.html:194
+#: templates/hist-patients.html:204 templates/hist-stock-product.html:153
+#: templates/js/datatables_lang.js:7 templates/list-analyzers.html:79
+#: templates/list-ctrl-ext.html:90 templates/list-ctrl-int.html:90
+#: templates/list-doctors.html:204 templates/list-eqp-failure.html:93
+#: templates/list-eqp-maintenance.html:160
 #: templates/list-eqp-maintenance.html:226 templates/list-eqp-metrology.html:91
-#: templates/list-equipment.html:95 templates/list-manuals.html:163
+#: templates/list-equipment.html:95 templates/list-manuals.html:162
 #: templates/list-meeting.html:91 templates/list-messages.html:82
-#: templates/list-nonconformities.html:160 templates/list-procedure.html:100
+#: templates/list-nonconformities.html:159 templates/list-procedure.html:100
 #: templates/list-products.html:86 templates/list-samples.html:104
-#: templates/list-staff.html:104 templates/list-stock.html:205
+#: templates/list-staff.html:104 templates/list-stock.html:204
 #: templates/list-suppliers.html:95 templates/list-template.html:88
-#: templates/list-trace-download.html:144 templates/list-vars.html:79
-#: templates/move-stock-product.html:151 templates/pivot-table.html:158
-#: templates/report-billing.html:241 templates/report-tat.html:239
-#: templates/report-today.html:193 templates/setting-analyzes.html:254
-#: templates/setting-dhis2.html:94 templates/setting-dicts.html:167
-#: templates/setting-roles-and-rights.html:98 templates/setting-users.html:213
+#: templates/list-trace-download.html:143 templates/list-vars.html:79
+#: templates/move-stock-product.html:150 templates/pivot-table.html:157
+#: templates/report-billing.html:239 templates/report-tat.html:238
+#: templates/report-today.html:192 templates/setting-analyzes.html:253
+#: templates/setting-dhis2.html:94 templates/setting-dicts.html:166
+#: templates/setting-roles-and-rights.html:98 templates/setting-users.html:212
 #: templates/setting-zipcity.html:82
 msgid "Aucune donnée à afficher"
 msgstr "No data to display"
 
-#: templates/administrative-record.html:663 templates/setting-dhis2.html:210
-#: templates/setting-epidemio.html:91 templates/setting-form.html:251
-#: templates/setting-form.html:263 templates/setting-indicator.html:91
+#: templates/administrative-record.html:664 templates/setting-dhis2.html:208
+#: templates/setting-epidemio.html:90 templates/setting-form.html:248
+#: templates/setting-form.html:260 templates/setting-indicator.html:90
 msgid "Aucun fichier déposé"
 msgstr "No file uploaded"
 
-#: templates/administrative-record.html:689
+#: templates/administrative-record.html:690
 msgid "Souhaitez-vous ré-éditer le compte rendu ? (la mention Annule et remplace y figurera)"
 msgstr "Would you like to re-edit the report? (Cancel and replace will appear)"
 
-#: templates/administrative-record.html:711 templates/pivot-table.html:162
+#: templates/administrative-record.html:712 templates/pivot-table.html:161
 msgid "Une erreur est survenue lors du traitement"
 msgstr "An error occurred during processing"
 
-#: templates/administrative-record.html:746 templates/det-aliquot.html:373
-#: templates/det-aliquot.html:376 templates/det-analyzer.html:182
-#: templates/det-control.html:246 templates/det-dhis2-api.html:129
-#: templates/det-doctor.html:225 templates/det-equipment.html:371
-#: templates/det-list-stock.html:211 templates/det-lite.html:182
-#: templates/det-manual.html:315 templates/det-meeting.html:185
-#: templates/det-message.html:177 templates/det-new-product.html:216
-#: templates/det-oauth-client.html:164 templates/det-patient.html:187
-#: templates/det-printer.html:117 templates/det-procedure.html:305
+#: templates/administrative-record.html:746 templates/det-aliquot.html:372
+#: templates/det-aliquot.html:375 templates/det-analyzer.html:180
+#: templates/det-control.html:245 templates/det-dhis2-api.html:128
+#: templates/det-doctor.html:224 templates/det-equipment.html:368
+#: templates/det-list-stock.html:210 templates/det-lite.html:181
+#: templates/det-manual.html:311 templates/det-meeting.html:183
+#: templates/det-message.html:175 templates/det-new-product.html:214
+#: templates/det-oauth-client.html:163 templates/det-patient.html:187
+#: templates/det-printer.html:116 templates/det-procedure.html:301
 #: templates/det-sample.html:216 templates/det-sending-method.html:246
 #: templates/det-sending-method.html:249 templates/det-sending-model.html:283
-#: templates/det-sending-model.html:286 templates/det-staff.html:324
-#: templates/det-stock-product.html:255 templates/det-storage-box.html:131
+#: templates/det-sending-model.html:286 templates/det-staff.html:323
+#: templates/det-stock-product.html:252 templates/det-storage-box.html:131
 #: templates/det-storage-chamber.html:96
 #: templates/det-storage-compartment.html:129
-#: templates/det-storage-room.html:77 templates/det-supplier.html:161
-#: templates/det-template.html:166 templates/eqp-document.html:251
-#: templates/eqp-document.html:261 templates/eqp-operation.html:302
+#: templates/det-storage-room.html:77 templates/det-supplier.html:160
+#: templates/det-template.html:164 templates/eqp-document.html:247
+#: templates/eqp-document.html:257 templates/eqp-operation.html:299
 #: templates/js/aliquot.js:77 templates/js/aliquot.js:90
-#: templates/list-laboratory.html:311 templates/manage-pat-records.html:218
-#: templates/move-stock-product.html:266 templates/non-conformity.html:1390
-#: templates/res-control-ext.html:147 templates/res-control-int.html:126
-#: templates/setting-age-interval.html:216 templates/setting-analyzes.html:400
-#: templates/setting-analyzes.html:440 templates/setting-backup.html:335
-#: templates/setting-backup.html:344 templates/setting-det-analysis.html:1145
-#: templates/setting-det-dict.html:307 templates/setting-det-dict.html:317
-#: templates/setting-det-role.html:189 templates/setting-det-user.html:397
-#: templates/setting-form.html:143 templates/setting-functionnal-units.html:252
-#: templates/setting-link-unit-fam.html:157
-#: templates/setting-link-unit-user.html:163 templates/setting-manual.html:201
-#: templates/setting-pref.html:260 templates/setting-pwd-user.html:101
-#: templates/setting-rec-num.html:123 templates/setting-report.html:91
-#: templates/setting-requesting-services.html:199
-#: templates/setting-stock.html:238 templates/setting-user-rights.html:83
+#: templates/list-laboratory.html:310 templates/manage-pat-records.html:215
+#: templates/move-stock-product.html:264 templates/non-conformity.html:1383
+#: templates/res-control-ext.html:146 templates/res-control-int.html:125
+#: templates/setting-age-interval.html:215 templates/setting-analyzes.html:396
+#: templates/setting-analyzes.html:435 templates/setting-backup.html:334
+#: templates/setting-backup.html:343 templates/setting-det-analysis.html:1139
+#: templates/setting-det-dict.html:305 templates/setting-det-dict.html:315
+#: templates/setting-det-role.html:187 templates/setting-det-user.html:524
+#: templates/setting-form.html:142 templates/setting-functionnal-units.html:250
+#: templates/setting-link-unit-fam.html:156
+#: templates/setting-link-unit-user.html:162 templates/setting-manual.html:200
+#: templates/setting-pref.html:259 templates/setting-pwd-user.html:100
+#: templates/setting-rec-num.html:122 templates/setting-report.html:90
+#: templates/setting-requesting-services.html:198
+#: templates/setting-stock.html:237 templates/setting-user-rights.html:82
 msgid "Une erreur est survenue lors de l'enregistrement"
 msgstr "An error occurred while saving"
 
-#: templates/administrative-record.html:780 templates/analysis-import.html:99
-#: templates/connect-management.html:152 templates/det-equipment.html:461
-#: templates/det-manual.html:392 templates/det-meeting.html:262
-#: templates/det-message.html:252 templates/det-procedure.html:382
-#: templates/det-staff.html:420 templates/dict-import.html:89
-#: templates/js/upload_file.js:42 templates/list-laboratory.html:360
-#: templates/res-control-ext.html:190 templates/setting-zipcity.html:214
-#: templates/user-import.html:84
+#: templates/administrative-record.html:779 templates/analysis-import.html:98
+#: templates/connect-management.html:292 templates/det-equipment.html:457
+#: templates/det-manual.html:387 templates/det-meeting.html:259
+#: templates/det-message.html:249 templates/det-procedure.html:377
+#: templates/det-staff.html:418 templates/dict-import.html:88
+#: templates/js/upload_file.js:41 templates/list-laboratory.html:358
+#: templates/res-control-ext.html:188 templates/setting-det-user.html:674
+#: templates/setting-zipcity.html:211 templates/user-import.html:83
 msgid "Une erreur est survenue lors du dépot d'un fichier"
 msgstr "An error occurred while uploading a file"
 
-#: templates/administrative-record.html:787 templates/det-manual.html:414
-#: templates/det-message.html:266 templates/det-procedure.html:396
-#: templates/js/delete_file.js:6 templates/list-laboratory.html:367
-#: templates/setting-dhis2.html:237 templates/setting-form.html:321
-#: templates/setting-form.html:351
+#: templates/administrative-record.html:786 templates/det-manual.html:409
+#: templates/det-message.html:263 templates/det-procedure.html:391
+#: templates/js/delete_file.js:6 templates/list-laboratory.html:365
+#: templates/setting-dhis2.html:235 templates/setting-form.html:318
+#: templates/setting-form.html:347
 msgid "Le fichier sera définitivement supprimé"
 msgstr "The file will be permanently deleted"
 
-#: templates/administrative-record.html:807 templates/det-manual.html:434
-#: templates/det-message.html:286 templates/det-procedure.html:416
-#: templates/js/delete_file.js:26 templates/list-laboratory.html:387
-#: templates/setting-dhis2.html:257 templates/setting-form.html:341
-#: templates/setting-form.html:371
+#: templates/administrative-record.html:805 templates/det-manual.html:428
+#: templates/det-message.html:282 templates/det-procedure.html:410
+#: templates/js/delete_file.js:25 templates/list-laboratory.html:384
+#: templates/setting-dhis2.html:254 templates/setting-form.html:337
+#: templates/setting-form.html:366
 msgid "Erreur lors de la suppression d'un fichier"
 msgstr "Error while deleting a file"
 
-#: templates/administrative-record.html:839
-#: templates/administrative-record.html:864
-#: templates/administrative-record.html:871
-#: templates/administrative-record.html:901
-#: templates/administrative-record.html:908
-#: templates/biological-validation.html:758 templates/list-template.html:200
-#: templates/list-template.html:207
+#: templates/administrative-record.html:836
+#: templates/administrative-record.html:860
+#: templates/administrative-record.html:867
+#: templates/administrative-record.html:896
+#: templates/administrative-record.html:903
+#: templates/biological-validation.html:757 templates/list-template.html:198
+#: templates/list-template.html:205
 msgid "Erreur lors de la génération du PDF"
 msgstr "Error while generating PDF"
 
@@ -722,10 +733,10 @@ msgid "Ajoute les nouvelles analyses (code non existant en base)"
 msgstr "Adds new analyses (code not existing in database)"
 
 #: templates/analysis-import.html:50 templates/block_cancel_save.html:3
-#: templates/connect-management.html:81 templates/det-audit.html:93
+#: templates/connect-management.html:160 templates/det-audit.html:93
 #: templates/det-control.html:91 templates/det-list-stock.html:46
 #: templates/det-message.html:62 templates/det-pat-hist.html:32
-#: templates/det-patient.html:29 templates/det-sample.html:142
+#: templates/det-patient.html:29 templates/det-sample.html:143
 #: templates/dict-import.html:42 templates/global-report.html:33
 #: templates/hist-stock-product.html:69 templates/histo-jobs.html:37
 #: templates/list-aliquot.html:39 templates/list-analyzers.html:42
@@ -770,39 +781,39 @@ msgstr "Test import of analyses"
 msgid "Importer des analyses"
 msgstr "Import analyses"
 
-#: templates/analysis-import.html:92 templates/connect-management.html:99
-#: templates/det-template.html:148 templates/det-template.html:188
-#: templates/dict-import.html:82 templates/report-dhis2.html:252
-#: templates/setting-dhis2.html:189 templates/setting-epidemio.html:69
-#: templates/setting-form.html:197 templates/setting-form.html:231
-#: templates/setting-indicator.html:69 templates/setting-zipcity.html:183
-#: templates/user-import.html:77
+#: templates/analysis-import.html:91 templates/connect-management.html:175
+#: templates/det-template.html:146 templates/det-template.html:185
+#: templates/dict-import.html:81 templates/report-dhis2.html:250
+#: templates/setting-dhis2.html:187 templates/setting-epidemio.html:68
+#: templates/setting-form.html:195 templates/setting-form.html:228
+#: templates/setting-indicator.html:68 templates/setting-zipcity.html:181
+#: templates/user-import.html:76
 msgid "Dépôt réussi"
 msgstr "Successful submission"
 
-#: templates/analysis-import.html:104 templates/dict-import.html:94
-#: templates/setting-zipcity.html:219 templates/user-import.html:89
+#: templates/analysis-import.html:103 templates/dict-import.html:93
+#: templates/setting-zipcity.html:216 templates/user-import.html:88
 msgid "Le fichier doit être un csv"
 msgstr "The file must be a csv"
 
-#: templates/analysis-import.html:116
+#: templates/analysis-import.html:115
 msgid "Lancer l'import du référentiel d'analyses ?"
 msgstr "Launch the import of analysis repository ?"
 
-#: templates/analysis-import.html:136 templates/dict-import.html:118
-#: templates/user-import.html:103
+#: templates/analysis-import.html:134 templates/dict-import.html:116
+#: templates/user-import.html:101
 msgid "Traitement réussi"
 msgstr "Successful processing"
 
-#: templates/analysis-import.html:153 templates/dict-import.html:126
+#: templates/analysis-import.html:151 templates/dict-import.html:124
 msgid "Erreur lors du traitement des données, rafraîchissez la page jusqu'à connaître le statut"
 msgstr "Error while processing data, refresh the page until you know the status"
 
-#: templates/analysis-import.html:191 templates/dict-import.html:159
+#: templates/analysis-import.html:188 templates/dict-import.html:156
 msgid "Aucun statut"
 msgstr "No status"
 
-#: templates/analysis-import.html:197 templates/dict-import.html:165
+#: templates/analysis-import.html:194 templates/dict-import.html:162
 msgid "Une erreur est survenue lors de la vérification du statut de la base de données"
 msgstr "An error occurred while checking the status of the database"
 
@@ -810,90 +821,90 @@ msgstr "An error occurred while checking the status of the database"
 msgid "LabBook API"
 msgstr "LabBook API"
 
-#: templates/api.html:66 templates/report-dhis2.html:269
+#: templates/api.html:58 templates/report-dhis2.html:267
 msgid "Accès non autorisé"
 msgstr "Unauthorized access"
 
 #: templates/biological-validation.html:2
 #: templates/biological-validation.html:22
-#: templates/biological-validation.html:314
-#: templates/biological-validation.html:327 templates/enter-result.html:47
-#: templates/list-records.html:310 templates/list-works.html:282
-#: templates/technical-validation.html:41
+#: templates/biological-validation.html:315
+#: templates/biological-validation.html:328 templates/enter-result.html:48
+#: templates/list-records.html:309 templates/list-works.html:281
+#: templates/technical-validation.html:42
 msgid "Validation biologique"
 msgstr "Biological validation"
 
-#: templates/biological-validation.html:43
+#: templates/biological-validation.html:44
 msgid "Renseignements cliniques"
 msgstr "Clinical information"
 
-#: templates/biological-validation.html:49 templates/enter-result.html:31
-#: templates/list-results.html:71 templates/technical-validation.html:34
+#: templates/biological-validation.html:50 templates/enter-result.html:32
+#: templates/list-results.html:71 templates/technical-validation.html:35
 msgid "Aucune analyse"
 msgstr "No analyses"
 
-#: templates/biological-validation.html:54
+#: templates/biological-validation.html:55
 msgid "Validation des résultats cochés"
 msgstr "Validation of the checked results"
 
-#: templates/biological-validation.html:56 templates/enter-result.html:453
-#: templates/enter-result.html:800 templates/list-results.html:482
-#: templates/list-results.html:820 templates/technical-validation.html:244
-#: templates/technical-validation.html:443
+#: templates/biological-validation.html:57 templates/enter-result.html:454
+#: templates/enter-result.html:801 templates/list-results.html:482
+#: templates/list-results.html:823 templates/technical-validation.html:245
+#: templates/technical-validation.html:444
 msgid "Date de validation"
 msgstr "Validation date"
 
-#: templates/biological-validation.html:60
+#: templates/biological-validation.html:61
 msgid "Biologiste"
 msgstr "Biologist"
 
-#: templates/biological-validation.html:65
-#: templates/biological-validation.html:110 templates/det-control.html:76
-#: templates/det-req.html:402 templates/det-sample.html:131
-#: templates/det-sample.html:133 templates/det-supplier.html:73
-#: templates/js/display_histo.js:40 templates/list-eqp-failure.html:31
+#: templates/biological-validation.html:66
+#: templates/biological-validation.html:111 templates/det-control.html:76
+#: templates/det-req.html:402 templates/det-sample.html:132
+#: templates/det-sample.html:134 templates/det-supplier.html:73
+#: templates/js/display_histo.js:39 templates/list-eqp-failure.html:31
 #: templates/list-eqp-maintenance.html:36
 #: templates/list-eqp-maintenance.html:88 templates/list-eqp-metrology.html:29
 #: templates/non-conformity.html:750 templates/res-control-ext.html:49
-#: templates/res-control-int.html:52 templates/technical-validation.html:64
+#: templates/res-control-int.html:52 templates/technical-validation.html:65
 msgid "Commentaire"
 msgstr "Comment"
 
-#: templates/biological-validation.html:78 templates/det-list-stock.html:72
+#: templates/biological-validation.html:79 templates/det-list-stock.html:72
 #: templates/det-req.html:431 templates/det-req.html:433
-#: templates/enter-result.html:488 templates/enter-result.html:837
-#: templates/list-results.html:517 templates/list-results.html:857
+#: templates/enter-result.html:489 templates/enter-result.html:838
+#: templates/list-results.html:517 templates/list-results.html:860
 #: templates/setting-backup.html:66 templates/setting-backup.html:96
 #: templates/setting-backup.html:121 templates/setting-backup.html:146
-#: templates/technical-validation.html:272
-#: templates/technical-validation.html:471
+#: templates/technical-validation.html:273
+#: templates/technical-validation.html:472
 msgid "Valider"
 msgstr "Validation"
 
-#: templates/biological-validation.html:97
-#: templates/technical-validation.html:51
+#: templates/biological-validation.html:98
+#: templates/technical-validation.html:52
 msgid "Commentaire et motif annulation"
 msgstr "Reason for cancellation and comments"
 
-#: templates/biological-validation.html:102
-#: templates/technical-validation.html:56
+#: templates/biological-validation.html:103
+#: templates/technical-validation.html:57
 msgid "Motif"
 msgstr "Reason"
 
-#: templates/biological-validation.html:115
-#: templates/biological-validation.html:148 templates/det-control.html:98
-#: templates/enter-result.html:65 templates/list-analyzers.html:48
+#: templates/biological-validation.html:116
+#: templates/biological-validation.html:149 templates/det-control.html:98
+#: templates/enter-result.html:66 templates/list-analyzers.html:48
 #: templates/list-ctrl-ext.html:48 templates/list-ctrl-int.html:48
 #: templates/list-eqp-failure.html:51 templates/list-eqp-maintenance.html:59
 #: templates/list-eqp-maintenance.html:114 templates/list-eqp-metrology.html:49
 #: templates/setting-dhis2.html:36 templates/setting-sending-method.html:33
 #: templates/setting-sending-method.html:66
-#: templates/technical-validation.html:69
-#: templates/technical-validation.html:102
+#: templates/technical-validation.html:70
+#: templates/technical-validation.html:103
 msgid "Ajouter"
 msgstr "Add"
 
-#: templates/biological-validation.html:116 templates/det-aliquot.html:101
+#: templates/biological-validation.html:117 templates/det-aliquot.html:101
 #: templates/det-analyzer.html:68 templates/det-dhis2-api.html:59
 #: templates/det-doctor.html:141 templates/det-equipment.html:173
 #: templates/det-job.html:423 templates/det-list-stock.html:73
@@ -907,35 +918,35 @@ msgstr "Add"
 #: templates/det-storage-compartment.html:69 templates/det-storage-room.html:38
 #: templates/det-supplier.html:88 templates/det-template.html:74
 #: templates/eqp-document.html:73 templates/eqp-operation.html:133
-#: templates/hist-stock-product.html:183 templates/list-aliquot.html:95
+#: templates/hist-stock-product.html:182 templates/list-aliquot.html:95
 #: templates/list-aliquot.html:121 templates/non-conformity.html:773
 #: templates/popup/popup_aliquot.html:49 templates/res-control-ext.html:75
 #: templates/res-control-int.html:61 templates/setting-backup.html:67
 #: templates/setting-backup.html:97 templates/setting-backup.html:122
 #: templates/setting-backup.html:147 templates/setting-det-analysis.html:343
-#: templates/setting-det-role.html:76 templates/setting-det-user.html:221
-#: templates/setting-user-rights.html:32 templates/technical-validation.html:70
+#: templates/setting-det-role.html:76 templates/setting-det-user.html:324
+#: templates/setting-user-rights.html:32 templates/technical-validation.html:71
 msgid "Annuler"
 msgstr "Cancel"
 
-#: templates/biological-validation.html:141 templates/enter-result.html:58
-#: templates/technical-validation.html:95
+#: templates/biological-validation.html:142 templates/enter-result.html:59
+#: templates/technical-validation.html:96
 msgid "Ajouter de nouvelles analyses"
 msgstr "Add new analyses"
 
-#: templates/biological-validation.html:158
+#: templates/biological-validation.html:159
 msgid "Compte rendu groupé"
 msgstr "Grouped report"
 
-#: templates/biological-validation.html:163
+#: templates/biological-validation.html:164
 msgid "Dossier suivant"
 msgstr "Next record"
 
-#: templates/biological-validation.html:167
+#: templates/biological-validation.html:168
 msgid "Fin de la liste des dossiers"
 msgstr "End of the list of records"
 
-#: templates/det-req.html:1711 templates/js/add_analysis.js:117
+#: templates/det-req.html:1705 templates/js/add_analysis.js:117
 msgid "Une erreur est survenue lors de l'enregistrement des analyses"
 msgstr "An error has occurred while recording analyses"
 
@@ -955,40 +966,40 @@ msgstr "Are you sure you want to cancel this result?\\nThis action is irreversib
 msgid "Une erreur est survenue lors de l'annulation d'une valeur saisie"
 msgstr "An error occurred while cancelling an entered value"
 
-#: templates/biological-validation.html:368
-#: templates/biological-validation.html:377
+#: templates/biological-validation.html:369
+#: templates/biological-validation.html:378
 msgid "Une erreur est survenue lors de validation biologique des valeurs saisies"
 msgstr "An error occurred while validating the entered values biologically"
 
-#: templates/biological-validation.html:503
-#: templates/technical-validation.html:386
+#: templates/biological-validation.html:504
+#: templates/technical-validation.html:387
 msgid "Réinitialiser la valeur"
 msgstr "Reset value"
 
-#: templates/det-aliquot.html:130 templates/det-control.html:308
-#: templates/det-equipment.html:197 templates/det-equipment.html:241
-#: templates/det-job.html:784 templates/det-manual.html:123
-#: templates/det-manual.html:167 templates/det-manual.html:205
+#: templates/det-aliquot.html:130 templates/det-control.html:306
+#: templates/det-equipment.html:197 templates/det-equipment.html:240
+#: templates/det-job.html:792 templates/det-manual.html:123
+#: templates/det-manual.html:166 templates/det-manual.html:203
 #: templates/det-meeting.html:86 templates/det-message.html:81
 #: templates/det-new-product.html:109 templates/det-procedure.html:115
-#: templates/det-procedure.html:159 templates/det-procedure.html:197
-#: templates/det-req.html:485 templates/det-req.html:518
+#: templates/det-procedure.html:158 templates/det-procedure.html:195
+#: templates/det-req.html:485 templates/det-req.html:517
 #: templates/det-stock-product.html:110 templates/eqp-document.html:99
-#: templates/eqp-document.html:145 templates/eqp-operation.html:150
-#: templates/eqp-operation.html:189 templates/js/search_analysis.js:7
-#: templates/manage-pat-records.html:96 templates/manage-pat-records.html:125
+#: templates/eqp-document.html:144 templates/eqp-operation.html:150
+#: templates/eqp-operation.html:188 templates/js/search_analysis.js:7
+#: templates/manage-pat-records.html:96 templates/manage-pat-records.html:124
 #: templates/new-req.html:56 templates/non-conformity.html:790
-#: templates/non-conformity.html:834 templates/non-conformity.html:872
-#: templates/non-conformity.html:910 templates/non-conformity.html:948
-#: templates/non-conformity.html:986 templates/report-billing.html:126
+#: templates/non-conformity.html:833 templates/non-conformity.html:870
+#: templates/non-conformity.html:907 templates/non-conformity.html:944
+#: templates/non-conformity.html:981 templates/report-billing.html:126
 #: templates/setting-det-analysis.html:362
-#: templates/setting-det-analysis.html:479
-#: templates/setting-det-analysis.html:548 templates/setting-det-user.html:240
+#: templates/setting-det-analysis.html:477
+#: templates/setting-det-analysis.html:545 templates/setting-det-user.html:349
 msgid "Cliquer pour commencer une recherche"
 msgstr "Click to start a search"
 
-#: templates/biological-validation.html:655 templates/enter-result.html:864
-#: templates/technical-validation.html:493
+#: templates/biological-validation.html:656 templates/enter-result.html:865
+#: templates/technical-validation.html:494
 msgid "Analyse déjà présente !"
 msgstr "Analysis already present!"
 
@@ -997,12 +1008,12 @@ msgstr "Analysis already present!"
 msgid "Erreur lors de la récupération d'une analyse"
 msgstr "Error when retrieving an analysis"
 
-#: templates/biological-validation.html:765 templates/setting-backup.html:701
-#: templates/setting-backup.html:805 templates/skeleton.html:125
+#: templates/biological-validation.html:764 templates/setting-backup.html:692
+#: templates/setting-backup.html:795 templates/skeleton.html:123
 msgid "Une erreur est survenue"
 msgstr "An error has occurred"
 
-#: templates/biological-validation.html:773
+#: templates/biological-validation.html:772
 msgid "Attention vous allez quitter ce dossier sans l'avoir validé."
 msgstr "Attention you are going to leave this record without having validated it."
 
@@ -1098,7 +1109,7 @@ msgstr "Total number of lines"
 #: templates/det-hist-patient.html:56 templates/det-hist-patient.html:82
 #: templates/hist-analyzes.html:57 templates/hist-analyzes.html:82
 #: templates/hist-patients.html:78 templates/hist-patients.html:105
-#: templates/js/datatables_lang.js:13 templates/list-doctors.html:68
+#: templates/js/datatables_lang.js:14 templates/list-doctors.html:68
 #: templates/list-doctors.html:102 templates/list-eqp-maintenance.html:21
 #: templates/list-eqp-maintenance.html:46
 #: templates/list-eqp-maintenance.html:72
@@ -1120,7 +1131,7 @@ msgstr "First"
 #: templates/det-hist-patient.html:57 templates/det-hist-patient.html:83
 #: templates/hist-analyzes.html:58 templates/hist-analyzes.html:83
 #: templates/hist-patients.html:79 templates/hist-patients.html:106
-#: templates/js/datatables_lang.js:16 templates/list-doctors.html:69
+#: templates/js/datatables_lang.js:17 templates/list-doctors.html:69
 #: templates/list-doctors.html:103 templates/list-eqp-maintenance.html:22
 #: templates/list-eqp-maintenance.html:47
 #: templates/list-eqp-maintenance.html:73
@@ -1142,7 +1153,7 @@ msgstr "Previous"
 #: templates/det-hist-patient.html:59 templates/det-hist-patient.html:85
 #: templates/hist-analyzes.html:60 templates/hist-analyzes.html:85
 #: templates/hist-patients.html:81 templates/hist-patients.html:108
-#: templates/js/datatables_lang.js:15 templates/list-doctors.html:71
+#: templates/js/datatables_lang.js:16 templates/list-doctors.html:71
 #: templates/list-doctors.html:105 templates/list-eqp-maintenance.html:24
 #: templates/list-eqp-maintenance.html:49
 #: templates/list-eqp-maintenance.html:75
@@ -1164,7 +1175,7 @@ msgstr "Next"
 #: templates/det-hist-patient.html:60 templates/det-hist-patient.html:86
 #: templates/hist-analyzes.html:61 templates/hist-analyzes.html:86
 #: templates/hist-patients.html:82 templates/hist-patients.html:109
-#: templates/js/datatables_lang.js:14 templates/list-doctors.html:72
+#: templates/js/datatables_lang.js:15 templates/list-doctors.html:72
 #: templates/list-doctors.html:106 templates/list-eqp-maintenance.html:25
 #: templates/list-eqp-maintenance.html:50
 #: templates/list-eqp-maintenance.html:76
@@ -1241,12 +1252,12 @@ msgstr "Export data"
 
 #: templates/det-control.html:157 templates/list-analyzers.html:117
 #: templates/list-ctrl-ext.html:106 templates/list-ctrl-int.html:106
-#: templates/list-doctors.html:221 templates/list-equipment.html:112
-#: templates/list-manuals.html:180 templates/list-meeting.html:108
-#: templates/list-nonconformities.html:177 templates/list-procedure.html:117
+#: templates/list-doctors.html:220 templates/list-equipment.html:112
+#: templates/list-manuals.html:179 templates/list-meeting.html:108
+#: templates/list-nonconformities.html:176 templates/list-procedure.html:117
 #: templates/list-staff.html:120 templates/list-suppliers.html:112
-#: templates/list-template.html:105 templates/setting-analyzes.html:212
-#: templates/setting-dhis2.html:104 templates/setting-dicts.html:182
+#: templates/list-template.html:105 templates/setting-analyzes.html:211
+#: templates/setting-dhis2.html:104 templates/setting-dicts.html:181
 #: templates/setting-roles-and-rights.html:121
 msgid "Editer"
 msgstr "Edit"
@@ -1271,58 +1282,58 @@ msgstr "Please enter a parameter name."
 msgid "Veuillez sélectionner un équipement."
 msgstr "Please select an equipment."
 
-#: templates/det-control.html:237 templates/enter-result.html:94
-#: templates/list-laboratory.html:306 templates/list-results.html:86
-#: templates/manage-pat-records.html:214 templates/res-control-ext.html:177
-#: templates/res-control-ext.html:198 templates/res-control-int.html:119
-#: templates/setting-age-interval.html:211 templates/setting-backup.html:331
-#: templates/setting-det-analysis.html:1137 templates/setting-det-dict.html:302
-#: templates/setting-det-dict.html:312 templates/setting-form.html:138
-#: templates/setting-functionnal-units.html:246
-#: templates/setting-link-unit-fam.html:143
-#: templates/setting-link-unit-user.html:149 templates/setting-manual.html:193
-#: templates/setting-pref.html:255 templates/setting-rec-num.html:118
-#: templates/setting-report.html:86
-#: templates/setting-requesting-services.html:193
-#: templates/setting-stock.html:230
+#: templates/det-control.html:236 templates/enter-result.html:95
+#: templates/list-laboratory.html:305 templates/list-results.html:86
+#: templates/manage-pat-records.html:211 templates/res-control-ext.html:175
+#: templates/res-control-ext.html:196 templates/res-control-int.html:118
+#: templates/setting-age-interval.html:210 templates/setting-backup.html:330
+#: templates/setting-det-analysis.html:1131 templates/setting-det-dict.html:300
+#: templates/setting-det-dict.html:310 templates/setting-form.html:137
+#: templates/setting-functionnal-units.html:244
+#: templates/setting-link-unit-fam.html:142
+#: templates/setting-link-unit-user.html:148 templates/setting-manual.html:192
+#: templates/setting-pref.html:254 templates/setting-rec-num.html:117
+#: templates/setting-report.html:85
+#: templates/setting-requesting-services.html:192
+#: templates/setting-stock.html:229
 msgid "Enregistrement réussi"
 msgstr "Registration successful"
 
-#: templates/det-control.html:299 templates/hist-analyzes.html:293
-#: templates/hist-patients.html:307 templates/list-ctrl-ext.html:174
-#: templates/list-ctrl-int.html:174 templates/list-eqp-failure.html:206
-#: templates/list-eqp-maintenance.html:412
-#: templates/list-eqp-maintenance.html:460
-#: templates/list-eqp-metrology.html:199 templates/list-equipment.html:245
-#: templates/list-manuals.html:303 templates/list-meeting.html:221
-#: templates/list-nonconformities.html:287 templates/list-procedure.html:241
-#: templates/list-staff.html:199 templates/list-suppliers.html:230
-#: templates/report-today.html:281 templates/report-today.html:342
-#: templates/user-conn-export.html:80
+#: templates/det-control.html:297 templates/hist-analyzes.html:291
+#: templates/hist-patients.html:305 templates/list-ctrl-ext.html:173
+#: templates/list-ctrl-int.html:173 templates/list-eqp-failure.html:205
+#: templates/list-eqp-maintenance.html:409
+#: templates/list-eqp-maintenance.html:456
+#: templates/list-eqp-metrology.html:198 templates/list-equipment.html:243
+#: templates/list-manuals.html:300 templates/list-meeting.html:219
+#: templates/list-nonconformities.html:285 templates/list-procedure.html:239
+#: templates/list-staff.html:198 templates/list-suppliers.html:228
+#: templates/report-today.html:282 templates/report-today.html:342
+#: templates/user-conn-export.html:79
 msgid "Aucun résultats à exporter !"
 msgstr "No results to export!"
 
-#: templates/det-control.html:301 templates/enter-result.html:948
-#: templates/global-report.html:98 templates/hist-analyzes.html:295
-#: templates/hist-patients.html:309 templates/list-ctrl-ext.html:176
-#: templates/list-ctrl-int.html:176 templates/list-doctors.html:352
-#: templates/list-eqp-failure.html:208 templates/list-eqp-maintenance.html:414
-#: templates/list-eqp-maintenance.html:462
-#: templates/list-eqp-metrology.html:201 templates/list-equipment.html:247
-#: templates/list-manuals.html:305 templates/list-meeting.html:223
-#: templates/list-nonconformities.html:289 templates/list-procedure.html:243
-#: templates/list-results.html:996 templates/list-staff.html:201
-#: templates/list-stock.html:424 templates/list-stock.html:467
-#: templates/list-stock.html:510 templates/list-stock.html:553
-#: templates/list-suppliers.html:232 templates/report-activity.html:668
-#: templates/report-activity.html:721 templates/report-activity.html:795
-#: templates/report-billing.html:304 templates/report-dhis2.html:185
-#: templates/report-epid-indi.html:166 templates/report-register.html:210
-#: templates/report-statistic.html:639 templates/report-tat.html:416
-#: templates/report-tat.html:476 templates/report-today.html:283
-#: templates/report-today.html:344 templates/setting-analyzes.html:356
-#: templates/setting-dicts.html:289 templates/setting-users.html:361
-#: templates/user-conn-export.html:82 templates/whonet-export.html:92
+#: templates/det-control.html:299 templates/enter-result.html:948
+#: templates/global-report.html:97 templates/hist-analyzes.html:293
+#: templates/hist-patients.html:307 templates/list-ctrl-ext.html:175
+#: templates/list-ctrl-int.html:175 templates/list-doctors.html:349
+#: templates/list-eqp-failure.html:207 templates/list-eqp-maintenance.html:411
+#: templates/list-eqp-maintenance.html:458
+#: templates/list-eqp-metrology.html:200 templates/list-equipment.html:245
+#: templates/list-manuals.html:302 templates/list-meeting.html:221
+#: templates/list-nonconformities.html:287 templates/list-procedure.html:241
+#: templates/list-results.html:998 templates/list-staff.html:200
+#: templates/list-stock.html:420 templates/list-stock.html:462
+#: templates/list-stock.html:504 templates/list-stock.html:546
+#: templates/list-suppliers.html:230 templates/report-activity.html:666
+#: templates/report-activity.html:718 templates/report-activity.html:791
+#: templates/report-billing.html:304 templates/report-dhis2.html:184
+#: templates/report-epid-indi.html:165 templates/report-register.html:209
+#: templates/report-statistic.html:637 templates/report-tat.html:416
+#: templates/report-tat.html:475 templates/report-today.html:284
+#: templates/report-today.html:344 templates/setting-analyzes.html:353
+#: templates/setting-dicts.html:286 templates/setting-users.html:358
+#: templates/user-conn-export.html:81 templates/whonet-export.html:91
 msgid "Erreur lors de la génération du fichier"
 msgstr "Error during file generation"
 
@@ -1498,8 +1509,8 @@ msgstr "Invoice"
 msgid "Date d'achat"
 msgstr "Purchase date"
 
-#: templates/det-equipment.html:131 templates/det-sample.html:125
-#: templates/det-sample.html:127 templates/det-stock-product.html:37
+#: templates/det-equipment.html:131 templates/det-sample.html:126
+#: templates/det-sample.html:128 templates/det-stock-product.html:37
 #: templates/move-stock-product.html:54
 msgid "Date de réception"
 msgstr "Receipt date"
@@ -1515,11 +1526,11 @@ msgstr "Withdrawal date from laboratory"
 #: templates/det-equipment.html:163 templates/det-staff.html:215
 #: templates/eqp-document.html:64 templates/eqp-operation.html:124
 #: templates/list-vars.html:29 templates/setting-det-analysis.html:106
-#: templates/setting-det-analysis.html:271 templates/setting-det-user.html:212
+#: templates/setting-det-analysis.html:271 templates/setting-det-user.html:315
 msgid "Commentaires"
 msgstr "Comments"
 
-#: templates/det-equipment.html:313
+#: templates/det-equipment.html:311
 msgid "Veuillez saisir un nom d'équipement."
 msgstr "Please enter an equipment name"
 
@@ -1554,7 +1565,7 @@ msgstr "to"
 #: templates/report-billing.html:68 templates/report-register.html:78
 #: templates/report-register.html:95 templates/report-tat.html:30
 #: templates/report-tat.html:32 templates/report-tat.html:77
-#: templates/report-tat.html:321 templates/report-today.html:75
+#: templates/report-tat.html:322 templates/report-today.html:75
 msgid "N° dossier"
 msgstr "Record number"
 
@@ -1570,7 +1581,7 @@ msgstr "Variable"
 msgid "Retour à la liste analyses"
 msgstr "Back to analyses list"
 
-#: templates/administrative-record.html:47 templates/det-hist-patient.html:2
+#: templates/administrative-record.html:48 templates/det-hist-patient.html:2
 #: templates/det-hist-patient.html:12 templates/det-pat-hist.html:2
 #: templates/det-pat-hist.html:19 templates/menu.html:119
 #: templates/menu.html:467
@@ -1598,15 +1609,15 @@ msgid "Liste des analyses"
 msgstr "Analyses list"
 
 #: templates/det-hist-patient.html:71 templates/det-req.html:399
-#: templates/enter-result.html:60 templates/list-aliquot.html:31
+#: templates/enter-result.html:61 templates/list-aliquot.html:31
 #: templates/list-results.html:48 templates/list-results.html:49
 #: templates/list-samples.html:49 templates/pivot-table.html:32
 #: templates/popup/popup_det_rec.html:15 templates/report-tat.html:52
 #: templates/report-tat.html:53 templates/report-tat.html:79
-#: templates/report-tat.html:321 templates/report-today.html:81
+#: templates/report-tat.html:322 templates/report-today.html:81
 #: templates/setting-det-analysis.html:2 templates/setting-det-analysis.html:14
 #: templates/setting-det-analysis.html:17
-#: templates/technical-validation.html:97
+#: templates/technical-validation.html:98
 msgid "Analyse"
 msgstr "Analysis"
 
@@ -1660,7 +1671,7 @@ msgstr "Number of packages"
 msgid "Indiquer la quantité utilisée"
 msgstr "Indicate the quantity used"
 
-#: templates/list-doctors.html:350
+#: templates/list-doctors.html:347
 msgid "Aucun prescripteur à exporter !"
 msgstr "No prescriber to export!"
 
@@ -1708,7 +1719,7 @@ msgstr "Update date"
 msgid "Section d'application"
 msgstr "Section"
 
-#: templates/det-manual.html:259 templates/det-procedure.html:250
+#: templates/det-manual.html:256 templates/det-procedure.html:247
 msgid "Veuillez saisir une référence ou un titre."
 msgstr "Please enter a reference or title."
 
@@ -1732,7 +1743,7 @@ msgstr "Executive meeting"
 msgid "Organisateur"
 msgstr "Host"
 
-#: templates/det-meeting.html:140
+#: templates/det-meeting.html:139
 msgid "Veuillez saisir une date de réunion."
 msgstr "Please enter a meeting date."
 
@@ -1769,11 +1780,11 @@ msgstr "Storage"
 msgid "Date d'expiration obligatoire"
 msgstr "Mandatory expiry date"
 
-#: templates/det-new-product.html:165
+#: templates/det-new-product.html:164
 msgid "Veuillez saisir un nom de produit."
 msgstr "Please enter a product name."
 
-#: templates/det-new-product.html:168
+#: templates/det-new-product.html:167
 msgid "Veuillez saisir un nombre de produits par paquet supérieur à 0."
 msgstr "Please enter a number of products per package greater than 0."
 
@@ -1870,8 +1881,8 @@ msgstr "City / Village"
 msgid "Recherche de code postal ou ville"
 msgstr "Search by Zip code or city"
 
-#: templates/det-stock-product.html:160 templates/elem/search_zipcity.html:55
-#: templates/setting-det-analysis.html:463
+#: templates/det-stock-product.html:158 templates/elem/search_zipcity.html:53
+#: templates/setting-det-analysis.html:461
 msgid "Erreur lors de la récupération des données"
 msgstr "Error during data recovery"
 
@@ -1917,8 +1928,8 @@ msgstr "Pathological products"
 msgid "Ajouter un prélèvement"
 msgstr "Add a sample"
 
-#: templates/det-req.html:401 templates/det-sample.html:56
-#: templates/det-sample.html:58 templates/histo-jobs.html:26
+#: templates/det-req.html:401 templates/det-sample.html:57
+#: templates/det-sample.html:59 templates/histo-jobs.html:26
 #: templates/list-jobs.html:25 templates/list-msg-analyzer.html:20
 #: templates/list-records.html:71 templates/list-records.html:138
 #: templates/list-sending.html:23 templates/list-works.html:102
@@ -1932,28 +1943,28 @@ msgstr "Status"
 msgid "Date réception"
 msgstr "Receipt date"
 
-#: templates/det-req.html:397 templates/det-sample.html:102
-#: templates/det-sample.html:104 templates/report-statistic.html:82
+#: templates/det-req.html:397 templates/det-sample.html:103
+#: templates/det-sample.html:105 templates/report-statistic.html:82
 msgid "Préleveur"
 msgstr "Sample collector"
 
-#: templates/det-req.html:698
+#: templates/det-req.html:693
 msgid "Erreur lors de la récupération des analyses"
 msgstr "Error when retrieving analyses"
 
-#: templates/det-req.html:788 templates/det-req.html:895
-#: templates/det-req.html:977 templates/js/delete_item.js:5
-#: templates/list-analyzers.html:160 templates/list-doctors.html:261
+#: templates/det-req.html:783 templates/det-req.html:890
+#: templates/det-req.html:972 templates/js/delete_item.js:5
+#: templates/list-analyzers.html:160 templates/list-doctors.html:260
 #: templates/list-eqp-maintenance.html:276
-#: templates/list-eqp-maintenance.html:313 templates/list-equipment.html:166
-#: templates/list-laboratory.html:154 templates/list-manuals.html:220
+#: templates/list-eqp-maintenance.html:312 templates/list-equipment.html:166
+#: templates/list-laboratory.html:154 templates/list-manuals.html:219
 #: templates/list-meeting.html:142 templates/list-messages.html:151
-#: templates/list-nonconformities.html:298 templates/list-procedure.html:157
+#: templates/list-nonconformities.html:296 templates/list-procedure.html:157
 #: templates/list-suppliers.html:151 templates/list-template.html:149
 #: templates/setting-age-interval.html:90
-#: templates/setting-det-analysis.html:622
-#: templates/setting-det-analysis.html:770 templates/setting-det-dict.html:125
-#: templates/setting-dhis2.html:134 templates/setting-dicts.html:208
+#: templates/setting-det-analysis.html:618
+#: templates/setting-det-analysis.html:766 templates/setting-det-dict.html:125
+#: templates/setting-dhis2.html:134 templates/setting-dicts.html:207
 #: templates/setting-functionnal-units.html:112
 #: templates/setting-manual.html:76
 #: templates/setting-requesting-services.html:76
@@ -1962,57 +1973,57 @@ msgstr "Error when retrieving analyses"
 msgid "Merci de confirmer la suppression"
 msgstr "Please confirm the deletion"
 
-#: templates/det-req.html:1368
+#: templates/det-req.html:1363
 msgid "Veuillez sélectionner au moins une analyse"
 msgstr "Please select at least one analysis"
 
-#: templates/det-req.html:1385
+#: templates/det-req.html:1380
 msgid "Veuillez sélectionner une date de réception du dossier"
 msgstr "Please select a date for receipt of the file"
 
-#: templates/det-req.html:1392
+#: templates/det-req.html:1387
 msgid "Veuillez sélectionner une date de prescription"
 msgstr "Please select a prescription date"
 
-#: templates/det-req.html:1404
+#: templates/det-req.html:1399
 msgid "Veuillez renseigner le type du produit"
 msgstr "Please enter the product type"
 
-#: templates/det-req.html:1410
+#: templates/det-req.html:1405
 msgid "Veuillez renseigner le statut du produit"
 msgstr "Please enter the status of the product"
 
-#: templates/det-req.html:1434
+#: templates/det-req.html:1429
 msgid "Veuillez renseigner toutes les dates de réception"
 msgstr "Please fill in all dates of reception"
 
-#: templates/det-req.html:1440
+#: templates/det-req.html:1435
 msgid "Veuillez renseigner toutes les identités des préleveurs"
 msgstr "Please fill in all sample collector identities"
 
-#: templates/det-req.html:1489
+#: templates/det-req.html:1483
 msgid "Avertissement : Ce dossier n'est associé à aucun prélèvement"
 msgstr "Warning: This record is not associated with any sample"
 
-#: templates/det-req.html:1493
+#: templates/det-req.html:1487
 msgid "Merci de confirmer la création et validation de ce dossier"
 msgstr "Please confirm the creation and validation of this record"
 
-#: templates/det-req.html:1684 templates/det-req.html:1773
+#: templates/det-req.html:1678 templates/det-req.html:1765
 #: templates/js/add_analysis.js:99
 msgid "Une erreur est survenue lors du changement de statut du dossier"
 msgstr "An error occurred when changing the status of the record"
 
-#: templates/det-req.html:1693 templates/det-req.html:1782
+#: templates/det-req.html:1687 templates/det-req.html:1774
 #: templates/js/add_analysis.js:108
 msgid "Une erreur est survenue lors de la création des résultats"
 msgstr "An error occurred while creating the results"
 
-#: templates/det-req.html:1702
+#: templates/det-req.html:1696
 msgid "Une erreur est survenue lors de l'enregistrement des prélèvements"
 msgstr "An error has occurred while recording the samples"
 
-#: templates/det-req.html:1720
+#: templates/det-req.html:1714
 msgid "Une erreur est survenue lors de l'enregistrement du dossier"
 msgstr "An error occurred while saving the record"
 
@@ -2020,35 +2031,35 @@ msgstr "An error occurred while saving the record"
 msgid "Demande d'analyses patient hospitalisé"
 msgstr "In-patient analysis request"
 
-#: templates/det-sample.html:67 templates/det-sample.html:69
+#: templates/det-sample.html:68 templates/det-sample.html:70
 msgid "Code prélèvement"
 msgstr "Sample code"
 
-#: templates/det-sample.html:79 templates/det-sample.html:81
+#: templates/det-sample.html:80 templates/det-sample.html:82
 msgid "Produit pathologique"
 msgstr "Pathological product"
 
-#: templates/det-sample.html:90 templates/det-sample.html:92
+#: templates/det-sample.html:91 templates/det-sample.html:93
 msgid "Localisation prélèvement"
 msgstr "Sample location"
 
-#: templates/det-sample.html:96 templates/det-sample.html:98
+#: templates/det-sample.html:97 templates/det-sample.html:99
 msgid "Date du prélèvement"
 msgstr "Date of sampling"
 
-#: templates/det-sample.html:108 templates/det-sample.html:110
+#: templates/det-sample.html:109 templates/det-sample.html:111
 msgid "Lieu de prélèvement"
 msgstr "Place of sampling"
 
-#: templates/det-sample.html:119 templates/det-sample.html:121
+#: templates/det-sample.html:120 templates/det-sample.html:122
 msgid "Précision lieu"
 msgstr "Location accuracy"
 
-#: templates/det-sample.html:177
+#: templates/det-sample.html:178
 msgid "Veuillez saisir un statut."
 msgstr "Please enter a status."
 
-#: templates/det-sample.html:180
+#: templates/det-sample.html:181
 msgid "Veuillez choisir un produit pathologique."
 msgstr "Please choose a pathological product."
 
@@ -2074,19 +2085,19 @@ msgid "CV"
 msgstr "Resume"
 
 #: templates/det-staff.html:105 templates/list-staff.html:41
-#: templates/setting-det-user.html:185
+#: templates/setting-det-user.html:205
 msgid "Diplômes"
 msgstr "Diploma"
 
-#: templates/det-staff.html:131 templates/setting-det-user.html:191
+#: templates/det-staff.html:131 templates/setting-det-user.html:231
 msgid "Formations continues"
 msgstr "Continuing education"
 
-#: templates/det-staff.html:157 templates/setting-det-user.html:197
+#: templates/det-staff.html:157 templates/setting-det-user.html:257
 msgid "Section de travail"
 msgstr "Work section"
 
-#: templates/det-staff.html:166 templates/setting-det-user.html:206
+#: templates/det-staff.html:166 templates/setting-det-user.html:266
 msgid "Dernière évaluation des compétences"
 msgstr "Last evaluation of competences"
 
@@ -2111,15 +2122,15 @@ msgstr "Lot number"
 msgid "Nom du bailleur"
 msgstr "Name of funder"
 
-#: templates/det-stock-product.html:204
+#: templates/det-stock-product.html:202
 msgid "Veuillez choisir un produit à approvisionner"
 msgstr "Please choose a product to supply"
 
-#: templates/det-stock-product.html:207
+#: templates/det-stock-product.html:205
 msgid "Veuillez saisir un nombre de paquets supérieur à 0."
 msgstr "Please enter a number of packages greater than 0."
 
-#: templates/det-stock-product.html:210
+#: templates/det-stock-product.html:208
 msgid "Veuillez saisir une date d'expiration."
 msgstr "Please enter an expiry date."
 
@@ -2127,7 +2138,7 @@ msgstr "Please enter an expiry date."
 msgid "Nom fournisseur"
 msgstr "Supplier name"
 
-#: templates/administrative-record.html:101 templates/det-message.html:23
+#: templates/administrative-record.html:102 templates/det-message.html:23
 #: templates/det-supplier.html:22 templates/list-messages.html:27
 msgid "Contact"
 msgstr "Contact"
@@ -2165,14 +2176,14 @@ msgstr "Subcontracting"
 msgid "Par défaut pour ce type"
 msgstr "Default for this type"
 
-#: templates/det-template.html:102 templates/setting-zipcity.html:152
+#: templates/det-template.html:102 templates/setting-zipcity.html:151
 msgid "Veuillez choisir un fichier."
 msgstr "Please choose a file."
 
-#: templates/det-template.html:154 templates/det-template.html:196
-#: templates/report-dhis2.html:271 templates/setting-dhis2.html:196
-#: templates/setting-epidemio.html:76 templates/setting-form.html:203
-#: templates/setting-form.html:237 templates/setting-indicator.html:76
+#: templates/det-template.html:152 templates/det-template.html:193
+#: templates/report-dhis2.html:269 templates/setting-dhis2.html:194
+#: templates/setting-epidemio.html:75 templates/setting-form.html:201
+#: templates/setting-form.html:234 templates/setting-indicator.html:75
 msgid "Une erreur est survenue lors du dépot du fichier"
 msgstr "An error occurred while uploading the file"
 
@@ -2181,43 +2192,43 @@ msgstr "An error occurred while uploading the file"
 msgid "Import de dictionnaire"
 msgstr "Dictionary import"
 
-#: templates/dict-import.html:101
+#: templates/dict-import.html:100
 msgid "Lancer l'import de dictionnaire ?"
 msgstr "Start dictionary import?"
 
-#: templates/administrative-record.html:191 templates/enter-result.html:2
-#: templates/enter-result.html:16 templates/list-records.html:302
+#: templates/administrative-record.html:192 templates/enter-result.html:2
+#: templates/enter-result.html:16 templates/list-records.html:301
 #: templates/list-results.html:2 templates/list-results.html:16
-#: templates/list-works.html:274
+#: templates/list-works.html:273
 msgid "Saisie de résultats"
 msgstr "Results entry"
 
-#: templates/enter-result.html:41 templates/list-results.html:76
+#: templates/enter-result.html:42 templates/list-results.html:76
 msgid "Feuille de paillasse"
 msgstr "Bench sheet"
 
-#: templates/enter-result.html:184 templates/list-results.html:220
+#: templates/enter-result.html:185 templates/list-results.html:220
 msgid "Certains résultats obligatoires ne sont pas saisis"
 msgstr "Some mandatory results are not entered"
 
-#: templates/enter-result.html:214 templates/list-results.html:248
+#: templates/enter-result.html:215 templates/list-results.html:248
 msgid "Une erreur est survenue lors de l'enregistrement des valeurs saisies"
 msgstr "An error occurred while saving the entered values."
 
-#: templates/enter-result.html:401 templates/list-results.html:430
-#: templates/technical-validation.html:205
+#: templates/enter-result.html:402 templates/list-results.html:430
+#: templates/technical-validation.html:206
 msgid "Une erreur est survenue lors de validation technique des valeurs saisies"
 msgstr "An error occurred during the technical validation of the values entered."
 
-#: templates/enter-result.html:457 templates/enter-result.html:804
-#: templates/list-results.html:486 templates/list-results.html:824
-#: templates/technical-validation.html:248
-#: templates/technical-validation.html:447
+#: templates/enter-result.html:458 templates/enter-result.html:805
+#: templates/list-results.html:486 templates/list-results.html:827
+#: templates/technical-validation.html:249
+#: templates/technical-validation.html:448
 msgid "Technicien"
 msgstr "Technician"
 
-#: templates/enter-result.html:618 templates/js/display_histo.js:37
-#: templates/list-results.html:638 templates/technical-validation.html:411
+#: templates/enter-result.html:619 templates/js/display_histo.js:36
+#: templates/list-results.html:641 templates/technical-validation.html:412
 msgid "ANNULE"
 msgstr "CANCELED"
 
@@ -2249,12 +2260,12 @@ msgstr "Exclude those already downloaded"
 msgid "Récupérer les données"
 msgstr "Retrieve data"
 
-#: templates/global-report.html:93
+#: templates/global-report.html:92
 msgid "Certains rapports sont manquants"
 msgstr "Some reports are missing"
 
-#: templates/global-report.html:96 templates/report-dhis2.html:183
-#: templates/report-dhis2.html:265 templates/whonet-export.html:90
+#: templates/global-report.html:95 templates/report-dhis2.html:182
+#: templates/report-dhis2.html:263 templates/whonet-export.html:89
 msgid "Aucun résultat à exporter !"
 msgstr "No results to export!"
 
@@ -2265,7 +2276,7 @@ msgstr "List of analyses"
 #: templates/hist-analyzes.html:16 templates/hist-analyzes.html:47
 #: templates/hist-patients.html:16 templates/hist-patients.html:67
 #: templates/hist-stock-product.html:17 templates/hist-stock-product.html:30
-#: templates/js/datatables_lang.js:11 templates/list-doctors.html:16
+#: templates/js/datatables_lang.js:12 templates/list-doctors.html:16
 #: templates/list-doctors.html:57 templates/list-manuals.html:16
 #: templates/list-manuals.html:35 templates/list-nonconformities.html:16
 #: templates/list-nonconformities.html:33 templates/list-records.html:18
@@ -2292,26 +2303,26 @@ msgstr "Search"
 msgid "Nb. sur la période"
 msgstr "Nb. over the period"
 
-#: templates/hist-analyzes.html:161 templates/hist-patients.html:179
-#: templates/hist-stock-product.html:128 templates/js/display_histo.js:58
-#: templates/js/stat_rec_with_det.js:52 templates/list-doctors.html:179
-#: templates/list-manuals.html:137 templates/list-nonconformities.html:134
-#: templates/list-stock.html:179 templates/list-trace-download.html:118
-#: templates/manage-pat-records.html:234 templates/manage-pat-records.html:252
-#: templates/move-stock-product.html:125 templates/report-activity.html:159
-#: templates/report-billing.html:213 templates/report-statistic.html:189
-#: templates/report-tat.html:223 templates/report-today.html:165
-#: templates/setting-analyzes.html:174 templates/setting-backup.html:668
-#: templates/setting-backup.html:680 templates/setting-det-role.html:234
-#: templates/setting-dicts.html:141 templates/setting-users.html:187
+#: templates/hist-analyzes.html:160 templates/hist-patients.html:178
+#: templates/hist-stock-product.html:127 templates/js/display_histo.js:57
+#: templates/js/stat_rec_with_det.js:51 templates/list-doctors.html:178
+#: templates/list-manuals.html:136 templates/list-nonconformities.html:133
+#: templates/list-stock.html:178 templates/list-trace-download.html:117
+#: templates/manage-pat-records.html:231 templates/manage-pat-records.html:249
+#: templates/move-stock-product.html:124 templates/report-activity.html:158
+#: templates/report-billing.html:211 templates/report-statistic.html:188
+#: templates/report-tat.html:222 templates/report-today.html:164
+#: templates/setting-analyzes.html:173 templates/setting-backup.html:659
+#: templates/setting-backup.html:671 templates/setting-det-role.html:231
+#: templates/setting-dicts.html:140 templates/setting-users.html:186
 msgid "Une erreur est survenue lors de la récupération des données"
 msgstr "An error occurred during data recovery"
 
-#: templates/biological-validation.html:183 templates/det-patient.html:62
-#: templates/enter-result.html:112 templates/hist-analyzes.html:210
-#: templates/hist-patients.html:220 templates/list-jobs.html:44
+#: templates/biological-validation.html:184 templates/det-patient.html:62
+#: templates/enter-result.html:113 templates/hist-analyzes.html:209
+#: templates/hist-patients.html:219 templates/list-jobs.html:44
 #: templates/list-results.html:104 templates/popup/popup_history.html:6
-#: templates/technical-validation.html:121
+#: templates/technical-validation.html:122
 msgid "Historique"
 msgstr "History"
 
@@ -2339,19 +2350,19 @@ msgstr "I/O"
 msgid "Date action"
 msgstr "Action date"
 
-#: templates/hist-stock-product.html:227
+#: templates/hist-stock-product.html:225
 msgid "Vous ne pouvez pas annuler un stock déjà partiellement consommé"
 msgstr "You cannot cancel a stock that is already partially consumed"
 
-#: templates/hist-stock-product.html:232 templates/hist-stock-product.html:270
+#: templates/hist-stock-product.html:230 templates/hist-stock-product.html:267
 msgid "Veuillez confirmer l'annulation"
 msgstr "Please confirm the cancellation"
 
-#: templates/hist-stock-product.html:253 templates/hist-stock-product.html:291
+#: templates/hist-stock-product.html:250 templates/hist-stock-product.html:287
 msgid "Erreur lors de l'annulation de stock"
 msgstr "Error when canceling stock"
 
-#: templates/hist-stock-product.html:264
+#: templates/hist-stock-product.html:261
 msgid "Erreur lors de la vérification de l'usage de ce stock"
 msgstr "Error when verifying the use of this stock"
 
@@ -2469,7 +2480,7 @@ msgstr "An alert is present in the stock management"
 
 #: templates/contributors.html:19 templates/contributors.html:21
 #: templates/initialization.html:4 templates/initialization.html:20
-#: templates/list-msg-analyzer.html:125 templates/list-msg-analyzer.html:127
+#: templates/list-msg-analyzer.html:122 templates/list-msg-analyzer.html:124
 #: templates/login.html:4 templates/login.html:20 templates/login.html:22
 #: templates/skeleton.html:7 templates/skeleton.html:35
 msgid "LabBook"
@@ -2584,7 +2595,7 @@ msgid "Veuillez saisir un nom de dictionnaire."
 msgstr "Please enter a dictionary name."
 
 #: templates/list-laboratory.html:265 templates/setting-det-dict.html:247
-#: templates/setting-functionnal-units.html:223
+#: templates/setting-functionnal-units.html:222
 #: templates/setting-manual.html:170
 #: templates/setting-requesting-services.html:170
 #: templates/setting-stock.html:208
@@ -2643,22 +2654,22 @@ msgstr "Closing date"
 msgid "Ajouter une non-conformité"
 msgstr "Add a non conformity"
 
-#: templates/list-nonconformities.html:226 templates/non-conformity.html:660
+#: templates/list-nonconformities.html:225 templates/non-conformity.html:660
 #: templates/non-conformity.html:677
 msgid "Faible"
 msgstr "Weak"
 
-#: templates/list-nonconformities.html:228 templates/non-conformity.html:663
+#: templates/list-nonconformities.html:227 templates/non-conformity.html:663
 #: templates/non-conformity.html:680
 msgid "Important"
 msgstr "Important"
 
-#: templates/list-nonconformities.html:230 templates/non-conformity.html:666
+#: templates/list-nonconformities.html:229 templates/non-conformity.html:666
 #: templates/non-conformity.html:683
 msgid "Grave"
 msgstr "Serious"
 
-#: templates/list-nonconformities.html:232 templates/non-conformity.html:669
+#: templates/list-nonconformities.html:231 templates/non-conformity.html:669
 #: templates/non-conformity.html:686
 msgid "Aucun"
 msgstr "None"
@@ -2697,15 +2708,15 @@ msgstr "Limit"
 msgid "Réf. fournisseur"
 msgstr "Supplier ref."
 
-#: templates/list-products.html:104 templates/list-stock.html:227
+#: templates/list-products.html:104 templates/list-stock.html:226
 msgid "Editer la fiche produit"
 msgstr "Edit the product sheet"
 
-#: templates/list-products.html:107 templates/list-stock.html:237
+#: templates/list-products.html:107 templates/list-stock.html:236
 msgid "Supprimer la fiche produit"
 msgstr "Delete the product sheet"
 
-#: templates/list-products.html:136 templates/list-stock.html:318
+#: templates/list-products.html:136 templates/list-stock.html:316
 msgid "Merci de confirmer la suppression du produit"
 msgstr "Please confirm the deletion of the product"
 
@@ -2753,18 +2764,18 @@ msgstr "Record creation"
 msgid "Code patient"
 msgstr "Patient code"
 
-#: templates/list-records.html:257 templates/list-works.html:223
+#: templates/list-records.html:256 templates/list-works.html:222
 msgid "Une erreur est survenue lors de la récupération de la liste des dossiers"
 msgstr "An error occurred while retrieving the list of records"
 
-#: templates/enter-result.html:379 templates/list-records.html:306
-#: templates/list-results.html:408 templates/list-works.html:278
+#: templates/enter-result.html:380 templates/list-records.html:305
+#: templates/list-results.html:408 templates/list-works.html:277
 #: templates/technical-validation.html:2 templates/technical-validation.html:16
-#: templates/technical-validation.html:183
+#: templates/technical-validation.html:184
 msgid "Validation technique"
 msgstr "Technical validation"
 
-#: templates/list-records.html:380 templates/list-works.html:340
+#: templates/list-records.html:381 templates/list-works.html:341
 msgid "Erreur lors de la suppression d'un dossier"
 msgstr "Error while deleting a record"
 
@@ -2786,13 +2797,13 @@ msgid "Réinitialiser"
 msgstr "Reset"
 
 #: templates/det-aliquot.html:18 templates/list-aliquot.html:29
-#: templates/list-results.html:548 templates/list-samples.html:43
+#: templates/list-results.html:551 templates/list-samples.html:43
 #: templates/pivot-table.html:30 templates/report-tat.html:78
-#: templates/report-tat.html:321
+#: templates/report-tat.html:322
 msgid "Patient"
 msgstr "Patient"
 
-#: templates/list-results.html:940
+#: templates/list-results.html:942
 msgid "Une erreur est survenue lors de la récupération des résultats"
 msgstr "An error occurred while retrieving the results."
 
@@ -2882,28 +2893,28 @@ msgstr "Product catalog"
 msgid "Nouveau produit"
 msgstr "New product"
 
-#: templates/list-stock.html:220
+#: templates/list-stock.html:219
 msgid "Détails du stock"
 msgstr "Stock details"
 
-#: templates/list-stock.html:223
+#: templates/list-stock.html:222
 msgid "Historique de ce produit"
 msgstr "History of this product"
 
-#: templates/list-stock.html:233
+#: templates/list-stock.html:232
 msgid "Enlever cette ligne"
 msgstr "Remove this line"
 
-#: templates/list-stock.html:252 templates/list-stock.html:254
+#: templates/list-stock.html:251 templates/list-stock.html:253
 msgid "Seuil de"
 msgstr "Threshold of"
 
-#: templates/list-stock.html:281
+#: templates/list-stock.html:280
 msgid "Merci de confirmer la désactivation de cette ligne"
 msgstr "Please confirm the deactivation of this line"
 
-#: templates/list-stock.html:422 templates/list-stock.html:465
-#: templates/list-stock.html:508 templates/list-stock.html:551
+#: templates/list-stock.html:418 templates/list-stock.html:460
+#: templates/list-stock.html:502 templates/list-stock.html:544
 msgid "Aucun stock à exporter !"
 msgstr "No stock to export!"
 
@@ -2941,10 +2952,10 @@ msgstr "Default"
 msgid "Ajouter un modèle"
 msgstr "Add a template"
 
-#: templates/connect-management.html:42 templates/det-analyzer.html:38
+#: templates/connect-management.html:44 templates/det-analyzer.html:38
 #: templates/list-template.html:110 templates/report-dhis2.html:98
-#: templates/setting-sending-method.html:128
-#: templates/setting-sending-method.html:258
+#: templates/setting-sending-method.html:125
+#: templates/setting-sending-method.html:254
 msgid "Tester"
 msgstr "Test"
 
@@ -3023,13 +3034,13 @@ msgstr "Password"
 
 #: templates/det-job.html:208 templates/macros.html:87
 #: templates/report-dhis2.html:66 templates/report-register.html:10
-#: templates/report-statistic.html:320
+#: templates/report-statistic.html:319
 msgid "Externe"
 msgstr "External"
 
 #: templates/det-job.html:209 templates/macros.html:88
 #: templates/report-dhis2.html:67 templates/report-register.html:12
-#: templates/report-statistic.html:319
+#: templates/report-statistic.html:318
 msgid "Interne"
 msgstr "Internal"
 
@@ -3071,23 +3082,23 @@ msgstr "Modify the patient form"
 msgid "Fusionner"
 msgstr "Combine"
 
-#: templates/manage-pat-records.html:266
+#: templates/manage-pat-records.html:263
 msgid "Vous devez sélectionner 2 fiches patients différentes pour effectuer une fusion."
 msgstr "Please select 2 different patient records to perform a merge."
 
-#: templates/manage-pat-records.html:272
+#: templates/manage-pat-records.html:269
 msgid "Les fiches patients sont les mêmes dans la base de données."
 msgstr "The patient records are the same in the database."
 
-#: templates/manage-pat-records.html:278
+#: templates/manage-pat-records.html:275
 msgid "Il manque une fiche patient pour effectuer la fusion de dossier."
 msgstr "A patient form is missing to perform the file merge."
 
-#: templates/manage-pat-records.html:282
+#: templates/manage-pat-records.html:279
 msgid "Les dossiers du patient A SUPPRIMER vont être rattachés\\nau patient A CONSERVER.\\nVous confirmez cette fusion ?\\n(Cette action est irréversible)"
 msgstr "The patient files TO BE DELETED will be attached\\nto the patient TO BE KEPT.\\nPlease confirm this merger?\\n(This action is irreversible)"
 
-#: templates/manage-pat-records.html:304
+#: templates/manage-pat-records.html:300
 msgid "Une erreur est survenue lors de la fusion"
 msgstr "An error occurred during the merger"
 
@@ -3687,11 +3698,11 @@ msgstr "CLOSURE OF NON-CONFORMITY"
 msgid "Validé par"
 msgstr "Validated by"
 
-#: templates/non-conformity.html:1237
+#: templates/non-conformity.html:1231
 msgid "Veuillez saisir un nom pour cette non-conformité."
 msgstr "Please enter a name for this non-conformity."
 
-#: templates/non-conformity.html:1240
+#: templates/non-conformity.html:1234
 msgid "Veuillez sélectionner un rapporteur."
 msgstr "Please select a reporter."
 
@@ -3708,7 +3719,7 @@ msgid "Chargement"
 msgstr "Loading"
 
 #: templates/pivot-table.html:100 templates/report-dhis2.html:137
-#: templates/report-dhis2.html:208 templates/report-dhis2.html:406
+#: templates/report-dhis2.html:207 templates/report-dhis2.html:404
 msgid "Veuillez saisir des dates"
 msgstr "Please enter dates"
 
@@ -3764,58 +3775,58 @@ msgstr "Export by group age"
 msgid "Télécharger le rapport"
 msgstr "Download the report"
 
-#: templates/report-activity.html:188
+#: templates/report-activity.html:187
 msgid "Externes"
 msgstr "External"
 
-#: templates/report-activity.html:189
+#: templates/report-activity.html:188
 msgid "Hospitalisés"
 msgstr "Inpatient"
 
-#: templates/report-activity.html:190
+#: templates/report-activity.html:189
 msgid "Gardes"
 msgstr "On-call"
 
-#: templates/report-activity.html:191 templates/report-activity.html:560
+#: templates/report-activity.html:190 templates/report-activity.html:559
 #: templates/report-statistic.html:110 templates/report-statistic.html:121
-#: templates/report-statistic.html:321 templates/report-statistic.html:346
-#: templates/report-statistic.html:387 templates/report-statistic.html:415
-#: templates/report-statistic.html:443
+#: templates/report-statistic.html:320 templates/report-statistic.html:345
+#: templates/report-statistic.html:386 templates/report-statistic.html:414
+#: templates/report-statistic.html:442
 msgid "Total"
 msgstr "Total"
 
-#: templates/report-activity.html:192 templates/report-activity.html:194
-#: templates/report-activity.html:196 templates/report-activity.html:197
-#: templates/report-activity.html:428 templates/report-statistic.html:107
+#: templates/report-activity.html:191 templates/report-activity.html:193
+#: templates/report-activity.html:195 templates/report-activity.html:196
+#: templates/report-activity.html:427 templates/report-statistic.html:107
 #: templates/report-statistic.html:118
 msgid "H"
 msgstr "M"
 
-#: templates/report-activity.html:193 templates/report-activity.html:195
-#: templates/report-activity.html:196 templates/report-activity.html:198
-#: templates/report-activity.html:428 templates/report-statistic.html:108
+#: templates/report-activity.html:192 templates/report-activity.html:194
+#: templates/report-activity.html:195 templates/report-activity.html:197
+#: templates/report-activity.html:427 templates/report-statistic.html:108
 #: templates/report-statistic.html:119
 msgid "F"
 msgstr "F"
 
-#: templates/report-activity.html:194 templates/report-activity.html:195
-#: templates/report-activity.html:197 templates/report-activity.html:198
-#: templates/report-activity.html:428 templates/report-statistic.html:109
+#: templates/report-activity.html:193 templates/report-activity.html:194
+#: templates/report-activity.html:196 templates/report-activity.html:197
+#: templates/report-activity.html:427 templates/report-statistic.html:109
 #: templates/report-statistic.html:120
 msgid "I"
 msgstr "U"
 
-#: templates/report-activity.html:532 templates/report-activity.html:540
-#: templates/report-activity.html:548 templates/report-statistic.html:329
-#: templates/report-statistic.html:331 templates/report-statistic.html:333
+#: templates/report-activity.html:531 templates/report-activity.html:539
+#: templates/report-activity.html:547 templates/report-statistic.html:328
+#: templates/report-statistic.html:330 templates/report-statistic.html:332
 msgid "ans"
 msgstr "years"
 
-#: templates/report-activity.html:540 templates/report-statistic.html:331
+#: templates/report-activity.html:539 templates/report-statistic.html:330
 msgid "Plus de"
 msgstr "Greater than"
 
-#: templates/report-activity.html:548 templates/report-statistic.html:333
+#: templates/report-activity.html:547 templates/report-statistic.html:332
 msgid "à"
 msgstr "to"
 
@@ -3852,7 +3863,7 @@ msgstr "Weekly"
 msgid "Feuille de calcul"
 msgstr "Spreadsheet"
 
-#: templates/report-dhis2.html:135 templates/report-dhis2.html:205
+#: templates/report-dhis2.html:135 templates/report-dhis2.html:204
 msgid "Veuillez sélectionner une feuille de calcul."
 msgstr "Please select a spreadsheet."
 
@@ -3896,40 +3907,40 @@ msgstr "Sample collectors"
 msgid "Prélèvements"
 msgstr "Samples"
 
-#: templates/report-statistic.html:345 templates/report-statistic.html:381
-#: templates/report-statistic.html:409 templates/report-statistic.html:437
+#: templates/report-statistic.html:344 templates/report-statistic.html:380
+#: templates/report-statistic.html:408 templates/report-statistic.html:436
 msgid "Non renseigné"
 msgstr "No information"
 
-#: templates/report-statistic.html:495
+#: templates/report-statistic.html:494
 msgid "Nombre de patients externes"
 msgstr "Number of outpatients"
 
-#: templates/report-statistic.html:500
+#: templates/report-statistic.html:499
 msgid "Nombre de patients hospitalisés"
 msgstr "Number of hospitalized patients"
 
-#: templates/report-statistic.html:505
+#: templates/report-statistic.html:504
 msgid "Nombre de patients de garde"
 msgstr "Number of on-call patients"
 
-#: templates/report-statistic.html:510
+#: templates/report-statistic.html:509
 msgid "Nombre de patients"
 msgstr "Number of patients"
 
-#: templates/report-statistic.html:567
+#: templates/report-statistic.html:566
 msgid "Nombre d'analyses externes"
 msgstr "Number of analyses external"
 
-#: templates/report-statistic.html:572
+#: templates/report-statistic.html:571
 msgid "Nombre d'analyses hospitalisées"
 msgstr "Number of analyses internal"
 
-#: templates/report-statistic.html:577
+#: templates/report-statistic.html:576
 msgid "Nombre d'analyses de garde"
 msgstr "Number of analyses on-call"
 
-#: templates/report-statistic.html:584
+#: templates/report-statistic.html:583
 msgid "Nombre d'analyses"
 msgstr "Number of analyses"
 
@@ -3937,7 +3948,7 @@ msgstr "Number of analyses"
 msgid "Famille"
 msgstr "Family"
 
-#: templates/js/display_histo.js:45 templates/report-today.html:84
+#: templates/js/display_histo.js:44 templates/report-today.html:84
 msgid "Validation"
 msgstr "Validation"
 
@@ -4042,42 +4053,42 @@ msgstr "Save the list"
 msgid "Ajouter une analyse"
 msgstr "Add an analysis"
 
-#: templates/setting-analyzes.html:216 templates/setting-det-role.html:65
+#: templates/setting-analyzes.html:215 templates/setting-det-role.html:65
 #: templates/setting-user-rights.html:21
 msgid "Activer"
 msgstr "Enable"
 
-#: templates/setting-analyzes.html:218
+#: templates/setting-analyzes.html:217
 msgid "Désactiver"
 msgstr "Disable"
 
-#: templates/setting-analyzes.html:225 templates/setting-det-user.html:88
-#: templates/setting-users.html:56 templates/setting-users.html:251
+#: templates/setting-analyzes.html:224 templates/setting-det-user.html:88
+#: templates/setting-users.html:56 templates/setting-users.html:250
 msgid "Activé"
 msgstr "Activated"
 
-#: templates/setting-analyzes.html:228 templates/setting-det-user.html:91
-#: templates/setting-users.html:57 templates/setting-users.html:254
+#: templates/setting-analyzes.html:227 templates/setting-det-user.html:91
+#: templates/setting-users.html:57 templates/setting-users.html:253
 msgid "Désactivé"
 msgstr "Disabled"
 
-#: templates/setting-analyzes.html:268
+#: templates/setting-analyzes.html:267
 msgid "Veuillez confirmer la suppression du cette analyse\\nAttention les dossiers éventuellement associés à cette analyse seront en erreurs"
 msgstr "Please confirm the deletion of this analysis\\nPlease note that the possible records associated with this analysis will be in error"
 
-#: templates/setting-analyzes.html:371
+#: templates/setting-analyzes.html:368
 msgid "Veuillez confirmer la désactivation de toutes les analyses"
 msgstr "Please confirm deactivation of all analyses"
 
-#: templates/setting-analyzes.html:374
+#: templates/setting-analyzes.html:371
 msgid "Veuillez confirmer l'activation de toutes les analyses"
 msgstr "Please confirm activation of all analyses"
 
-#: templates/setting-analyzes.html:411
+#: templates/setting-analyzes.html:407
 msgid "Veuillez confirmer la désactivation de cette analyse"
 msgstr "Please confirm the deactivation of this analysis"
 
-#: templates/setting-analyzes.html:414
+#: templates/setting-analyzes.html:410
 msgid "Veuillez confirmer l'activation de cette analyse"
 msgstr "Please confirm the activation of this analysis"
 
@@ -4126,7 +4137,7 @@ msgid "Confirmation"
 msgstr "Confirmation"
 
 #: templates/setting-backup.html:108 templates/setting-backup.html:252
-#: templates/setting-backup.html:558
+#: templates/setting-backup.html:551
 msgid "Veuillez sélectionner un média"
 msgstr "Please select the appropriate media"
 
@@ -4154,7 +4165,7 @@ msgstr "A key already exists,if a key is re-generated, the old backups will not 
 msgid "Veuillez saisir un mot de passe"
 msgstr "Please enter a password"
 
-#: templates/setting-backup.html:280 templates/setting-det-user.html:332
+#: templates/setting-backup.html:280 templates/setting-det-user.html:440
 msgid "Les mots de passe ne correspondent pas !"
 msgstr "The passwords do not match!"
 
@@ -4162,64 +4173,64 @@ msgstr "The passwords do not match!"
 msgid "Veuillez saisir une heure de sauvegarde."
 msgstr "Please enter a backup time."
 
-#: templates/setting-backup.html:381 templates/setting-backup.html:456
-#: templates/setting-backup.html:483 templates/setting-backup.html:546
+#: templates/setting-backup.html:379 templates/setting-backup.html:452
+#: templates/setting-backup.html:478 templates/setting-backup.html:539
 msgid "Une erreur est survenue lors de l'interrogation du service"
 msgstr "An error occurred while querying the service"
 
-#: templates/setting-backup.html:411
+#: templates/setting-backup.html:408
 msgid "Une erreur est survenue lors de la vérification de clé de sauvegarde"
 msgstr "An error occurred while checking the backup key"
 
-#: templates/setting-backup.html:421
+#: templates/setting-backup.html:418
 msgid "Une erreur est survenue le média choisi est incorrect"
 msgstr "An error has occurred with the chosen media"
 
-#: templates/setting-backup.html:443
+#: templates/setting-backup.html:439
 msgid "Initialisation réussie"
 msgstr "Successful initialisation"
 
-#: templates/setting-backup.html:447
+#: templates/setting-backup.html:443
 msgid "Une erreur est survenue lors de l'initialisation du média"
 msgstr "An error occurred during the initialisation of the media"
 
-#: templates/setting-backup.html:477
+#: templates/setting-backup.html:472
 msgid "Génération réussie"
 msgstr "Generation successful"
 
-#: templates/setting-backup.html:568
+#: templates/setting-backup.html:561
 msgid "Merci de confirmer le lancement immédiat de la restauration."
 msgstr "Please confirm the immediate start of the restoration process."
 
-#: templates/setting-backup.html:595
+#: templates/setting-backup.html:587
 msgid "Une erreur est survenue lors de la restauration, veuillez contacter votre administrateur pour qu'il vérifie manuellement que cette dernière est terminée."
 msgstr "An error occurred during the restore, please contact your administrator to manually verify that the restore is complete."
 
-#: templates/setting-backup.html:612
+#: templates/setting-backup.html:604
 msgid "Délai d'attente dépassé"
 msgstr "Waiting period exceeded"
 
-#: templates/setting-backup.html:762
+#: templates/setting-backup.html:753
 msgid "La restauration est terminée, LabBook va redémarrer les services de l'application"
 msgstr "The restoration is complete, LabBook will restart the application services"
 
-#: templates/setting-backup.html:777
+#: templates/setting-backup.html:767
 msgid "Redémarrage activé"
 msgstr "Restart enabled"
 
-#: templates/setting-backup.html:782
+#: templates/setting-backup.html:772
 msgid "Les services ont redémarré ou une erreur est survenue lors de la demande de redémarrage\\nveuillez recharger la page"
 msgstr "The services have restarted or an error occurred during the restart request\\nPlease reload the page"
 
-#: templates/setting-backup.html:792
+#: templates/setting-backup.html:782
 msgid "Sauvegarde réussie"
 msgstr "Backup successful"
 
-#: templates/setting-backup.html:815
+#: templates/setting-backup.html:805
 msgid "Une erreur est survenue lors de la vérification de l'état en cours, statut inconnu"
 msgstr "An error occurred while checking the current status, unknown status"
 
-#: templates/setting-backup.html:829
+#: templates/setting-backup.html:819
 msgid "Une erreur est survenue lors de la vérification de l'état en cours"
 msgstr "An error occurred while checking the current status"
 
@@ -4273,7 +4284,7 @@ msgstr "Underline"
 msgid "Formule"
 msgstr "Formula"
 
-#: templates/biological-validation.html:798 templates/enter-result.html:1054
+#: templates/biological-validation.html:797 templates/enter-result.html:1054
 #: templates/setting-det-analysis.html:181
 #: templates/setting-det-analysis.html:287
 #: templates/technical-validation.html:619
@@ -4324,32 +4335,32 @@ msgstr "Biological product"
 msgid "Chercher un produit biologique"
 msgstr "Search for an biological product"
 
-#: templates/setting-det-analysis.html:412
+#: templates/setting-det-analysis.html:410
 msgid "Variable déjà utilisée dans cette analyse"
 msgstr "Variable already used in this analysis"
 
-#: templates/js/stat_sample.js:9 templates/setting-det-analysis.html:661
+#: templates/js/stat_sample.js:9 templates/setting-det-analysis.html:657
 msgid "Modifier"
 msgstr "Modify"
 
-#: templates/setting-det-analysis.html:1001
+#: templates/setting-det-analysis.html:997
 msgid "Veuillez saisir un code."
 msgstr "Please enter a code."
 
-#: templates/setting-det-analysis.html:1004
+#: templates/setting-det-analysis.html:1000
 msgid "Veuillez saisir un nom d'analyse."
 msgstr "Please enter an analysis name."
 
-#: templates/setting-det-analysis.html:1007
+#: templates/setting-det-analysis.html:1003
 msgid "Veuillez choisir ou définir au moins une variable."
 msgstr "Please select or define at least one variable."
 
-#: templates/setting-det-analysis.html:1028
+#: templates/setting-det-analysis.html:1023
 msgid "Ce code existe déjà"
 msgstr "This code already exists"
 
-#: templates/det-patient.html:137 templates/det-req.html:1316
-#: templates/setting-det-analysis.html:1154 templates/setting-det-role.html:198
+#: templates/det-patient.html:137 templates/det-req.html:1311
+#: templates/setting-det-analysis.html:1148 templates/setting-det-role.html:196
 msgid "Une erreur est survenue lors de la vérification du code"
 msgstr "An error occurred while checking the code"
 
@@ -4405,23 +4416,23 @@ msgstr "English (UK)"
 msgid "Américain (US)"
 msgstr "English (US)"
 
-#: templates/det-lite.html:125 templates/setting-det-user.html:313
+#: templates/det-lite.html:125 templates/setting-det-user.html:421
 msgid "Veuillez saisir un identifiant."
 msgstr "Please enter a username."
 
-#: templates/det-lite.html:128 templates/setting-det-user.html:326
+#: templates/det-lite.html:128 templates/setting-det-user.html:434
 msgid "Veuillez saisir un mot de passe."
 msgstr "Please enter a password."
 
-#: templates/setting-det-user.html:329
+#: templates/setting-det-user.html:437
 msgid "Veuillez confirmer votre mot de passe."
 msgstr "Please confirm you password."
 
-#: templates/setting-det-user.html:336
+#: templates/setting-det-user.html:444
 msgid "Veuillez choisir une langue."
 msgstr "Please choose a language."
 
-#: templates/setting-det-role.html:112 templates/setting-det-user.html:339
+#: templates/setting-det-role.html:112 templates/setting-det-user.html:447
 msgid "Veuillez choisir un rôle."
 msgstr "Please choose a role."
 
@@ -4438,7 +4449,7 @@ msgstr "Upload the spreadsheet"
 msgid "Liste des dictionnaires (choix de réponses)"
 msgstr "List of dictionaries (choice of answers)"
 
-#: templates/setting-dicts.html:88 templates/setting-dicts.html:183
+#: templates/setting-dicts.html:88 templates/setting-dicts.html:182
 msgid "Exporter le dictionnaire"
 msgstr "Export dictionary"
 
@@ -4533,7 +4544,7 @@ msgstr "Width forced to 230 pixels and retains proportions"
 msgid "Le fichier doit être au format png ou jpg"
 msgstr "File must be in png or jpg format"
 
-#: templates/setting-logo.html:64
+#: templates/setting-logo.html:63
 msgid "Une erreur est survenue lors du dépot du logo"
 msgstr "An error occurred while uploading the logo"
 
@@ -4553,7 +4564,7 @@ msgstr "Manual categories"
 msgid "Liste des préférences"
 msgstr "List of preferences"
 
-#: templates/biological-validation.html:797 templates/enter-result.html:1053
+#: templates/biological-validation.html:796 templates/enter-result.html:1053
 #: templates/setting-pref.html:18 templates/technical-validation.html:618
 msgid "Valeur"
 msgstr "Value"
@@ -4759,27 +4770,27 @@ msgstr "Export of connections"
 msgid "Ajouter un utilisateur"
 msgstr "Add a user"
 
-#: templates/setting-users.html:228 templates/skeleton.html:52
+#: templates/setting-users.html:227 templates/skeleton.html:52
 msgid "Editer utilisateur"
 msgstr "Edit user"
 
-#: templates/setting-users.html:232 templates/skeleton.html:53
+#: templates/setting-users.html:231 templates/skeleton.html:53
 msgid "Editer mot de passe"
 msgstr "Edit password"
 
-#: templates/setting-users.html:237
+#: templates/setting-users.html:236
 msgid "Activer utilisateur"
 msgstr "Enable user"
 
-#: templates/setting-users.html:241
+#: templates/setting-users.html:240
 msgid "Désactiver utilisateur"
 msgstr "Disable user"
 
-#: templates/setting-users.html:281
+#: templates/setting-users.html:280
 msgid "Veuillez confirmer la modification de statut"
 msgstr "Please confirm status change"
 
-#: templates/setting-users.html:302
+#: templates/setting-users.html:300
 msgid "Erreur lors du changement de statut"
 msgstr "Error when changing status"
 
@@ -4799,7 +4810,7 @@ msgstr "Empty the database"
 msgid "Ajouter le fichier en base"
 msgstr "Add the file to the database"
 
-#: templates/setting-zipcity.html:205
+#: templates/setting-zipcity.html:202
 msgid "Erreur lors de l'import des données"
 msgstr "Error while importing data"
 
@@ -4807,7 +4818,7 @@ msgstr "Error while importing data"
 msgid "Déconnexion"
 msgstr "Disconnection"
 
-#: templates/technical-validation.html:421
+#: templates/technical-validation.html:422
 msgid "Non rempli"
 msgstr "Not filled in"
 
@@ -4819,11 +4830,11 @@ msgstr "Export user connections"
 msgid "Import utilisateurs"
 msgstr "Import users"
 
-#: templates/user-import.html:94
+#: templates/user-import.html:93
 msgid "Mettre à jour la liste des utilisateurs et ajouter ceux n'existant pas ?"
 msgstr "Update the list of users and add those that do not exist ?"
 
-#: templates/user-import.html:109
+#: templates/user-import.html:107
 msgid "Erreur lors du traitement des données"
 msgstr "Error while processing data"
 
@@ -4864,8 +4875,8 @@ msgid "Veuillez patienter"
 msgstr "Please wait"
 
 #: templates/det-analyzer.html:2 templates/det-analyzer.html:12
-#: templates/list-msg-analyzer.html:18 templates/list-msg-analyzer.html:125
-#: templates/list-msg-analyzer.html:127
+#: templates/list-msg-analyzer.html:18 templates/list-msg-analyzer.html:122
+#: templates/list-msg-analyzer.html:124
 msgid "Analyseur"
 msgstr "Analyser"
 
@@ -4878,7 +4889,7 @@ msgstr "List of analysers"
 msgid "position"
 msgstr "position"
 
-#: templates/det-analyzer.html:141
+#: templates/det-analyzer.html:140
 msgid "Veuillez saisir un nom, un identifiant unique et leurs adresses."
 msgstr "Please enter a name, a unique username and their addresses."
 
@@ -4890,11 +4901,11 @@ msgstr "Collection date"
 msgid "Produit pathologiques"
 msgstr "Pathological products"
 
-#: templates/det-req.html:1362
+#: templates/det-req.html:1357
 msgid "Veuillez sélectionner une date et heure de réception du colis"
 msgstr "Please select a date and time to receive the package"
 
-#: templates/det-sample.html:73 templates/det-sample.html:75
+#: templates/det-sample.html:74 templates/det-sample.html:76
 msgid "Analyse associée"
 msgstr "Associated analysis"
 
@@ -4908,7 +4919,7 @@ msgid "Configuration des analyseurs"
 msgstr "Analyser configuration"
 
 #: templates/list-records.html:147 templates/report-tat.html:76
-#: templates/report-tat.html:321
+#: templates/report-tat.html:322
 msgid "Réception dossier"
 msgstr "File recetion"
 
@@ -4928,7 +4939,7 @@ msgstr "LabBook is co-financed by the French Development Agency (AFD) and the M�
 msgid "Le projet PROALAB est basé à l'Organisation Ouest Africaine de la Santé (OOAS) et fait partie du Plan Stratégique des Laboratoires de l'OOAS. Le projet est financé par la Banque allemande de développement (KFW) et contribue à LabBook depuis 2024 pour améliorer le réseau de surveillance épidémiologique et les systèmes de laboratoire dans l'espace CEDEAO."
 msgstr "The PROALAB project is based at the West African Health Organization (WAHO) and is part of the WAHO Laboratory Strategic Plan. The project is funded by the German Development Bank (KFW) and contributes to LabBook since 2024 to improve the epidemiological surveillance network and laboratory systems in the ECOWAS region."
 
-#: templates/det-equipment.html:411
+#: templates/det-equipment.html:408
 msgid "Voir"
 msgstr "See"
 
@@ -4940,7 +4951,7 @@ msgstr "Equipment documentation"
 msgid "Téléchargement"
 msgstr "Download"
 
-#: templates/eqp-document.html:138 templates/eqp-document.html:184
+#: templates/eqp-document.html:137 templates/eqp-document.html:182
 msgid "Possible après enregistrement"
 msgstr "Possible after registration"
 
@@ -4956,7 +4967,7 @@ msgstr "Breakdown"
 msgid "Réparation"
 msgstr "Repair"
 
-#: templates/eqp-operation.html:256
+#: templates/eqp-operation.html:254
 msgid "Veuillez sélectionner une date"
 msgstr "Please select a date"
 
@@ -5025,15 +5036,15 @@ msgstr "Report on result rendering time"
 msgid "Le calcul du délai de rendu des résultats est basé sur la date d’enregistrement du dossier et les dates de validation des analyses du dossier"
 msgstr "The calculation of the results delivery time is based on the date of registration of the file and the dates of validation of the analyses"
 
-#: templates/report-tat.html:80 templates/report-tat.html:321
+#: templates/report-tat.html:80 templates/report-tat.html:322
 msgid "Délai de validation technique des résultats"
 msgstr "Time limit for technical validation of results"
 
-#: templates/report-tat.html:81 templates/report-tat.html:321
+#: templates/report-tat.html:81 templates/report-tat.html:322
 msgid "Délai de rendu des résultats"
 msgstr "Results delivery time"
 
-#: templates/report-tat.html:82 templates/report-tat.html:321
+#: templates/report-tat.html:82 templates/report-tat.html:322
 msgid "Délai de rendu du dossier"
 msgstr "File submission deadline"
 
@@ -5049,27 +5060,27 @@ msgstr "Average result rendering times"
 msgid "Export"
 msgstr "Export"
 
-#: templates/report-tat.html:294 templates/report-tat.html:295
-#: templates/report-tat.html:296 templates/report-tat.html:307
-#: templates/report-tat.html:308 templates/report-tat.html:309
-#: templates/report-tat.html:366 templates/report-tat.html:367
-#: templates/report-tat.html:368 templates/report-tat.html:372
+#: templates/report-tat.html:295 templates/report-tat.html:296
+#: templates/report-tat.html:297 templates/report-tat.html:308
+#: templates/report-tat.html:309 templates/report-tat.html:310
+#: templates/report-tat.html:367 templates/report-tat.html:368
+#: templates/report-tat.html:369 templates/report-tat.html:373
 msgid "j"
 msgstr "j"
 
-#: templates/report-tat.html:294 templates/report-tat.html:295
-#: templates/report-tat.html:296 templates/report-tat.html:307
-#: templates/report-tat.html:308 templates/report-tat.html:309
-#: templates/report-tat.html:366 templates/report-tat.html:367
-#: templates/report-tat.html:368 templates/report-tat.html:372
+#: templates/report-tat.html:295 templates/report-tat.html:296
+#: templates/report-tat.html:297 templates/report-tat.html:308
+#: templates/report-tat.html:309 templates/report-tat.html:310
+#: templates/report-tat.html:367 templates/report-tat.html:368
+#: templates/report-tat.html:369 templates/report-tat.html:373
 msgid "h"
 msgstr "h"
 
-#: templates/report-tat.html:294 templates/report-tat.html:295
-#: templates/report-tat.html:296 templates/report-tat.html:307
-#: templates/report-tat.html:308 templates/report-tat.html:309
-#: templates/report-tat.html:366 templates/report-tat.html:367
-#: templates/report-tat.html:368 templates/report-tat.html:372
+#: templates/report-tat.html:295 templates/report-tat.html:296
+#: templates/report-tat.html:297 templates/report-tat.html:308
+#: templates/report-tat.html:309 templates/report-tat.html:310
+#: templates/report-tat.html:367 templates/report-tat.html:368
+#: templates/report-tat.html:369 templates/report-tat.html:373
 msgid "min"
 msgstr "min"
 
@@ -5096,8 +5107,8 @@ msgstr "dhis2 platform address"
 
 #: templates/det-dhis2-api.html:47 templates/det-printer.html:39
 #: templates/det-sending-method.html:27 templates/list-printer.html:77
-#: templates/setting-sending-method.html:158
-#: templates/setting-sending-method.html:269
+#: templates/setting-sending-method.html:155
+#: templates/setting-sending-method.html:265
 msgid "Par défaut"
 msgstr "By default"
 
@@ -5109,11 +5120,11 @@ msgstr "Send data"
 msgid "Retour d'envoi"
 msgstr "Return shipment"
 
-#: templates/report-dhis2.html:207
+#: templates/report-dhis2.html:206
 msgid "Veuillez sélectionner une plateforme de destination."
 msgstr "Please select a destination platform."
 
-#: templates/report-dhis2.html:267
+#: templates/report-dhis2.html:265
 msgid "Paramétrage manquant !"
 msgstr "Missing setup!"
 
@@ -5137,7 +5148,7 @@ msgstr "Spreadsheet setup"
 msgid "Enregistrer le formulaire"
 msgstr "Save the form"
 
-#: templates/setting-form.html:280 templates/setting-form.html:300
+#: templates/setting-form.html:277 templates/setting-form.html:297
 msgid "Aperçu"
 msgstr "Preview"
 
@@ -5165,22 +5176,22 @@ msgstr "Available in stock"
 msgid "Boîte associée"
 msgstr "Associated box"
 
-#: templates/det-aliquot.html:105 templates/enter-result.html:483
-#: templates/enter-result.html:832 templates/list-aliquot.html:53
-#: templates/list-results.html:512 templates/list-results.html:852
+#: templates/det-aliquot.html:105 templates/enter-result.html:484
+#: templates/enter-result.html:833 templates/list-aliquot.html:53
+#: templates/list-results.html:512 templates/list-results.html:855
 #: templates/popup/popup_aliquot.html:11 templates/popup/popup_aliquot.html:51
 msgid "Ajouter un aliquot"
 msgstr "Add an aliquot"
 
-#: templates/det-aliquot.html:301
+#: templates/det-aliquot.html:300
 msgid "Un patient doit être sélectionné."
 msgstr "A patient must be selected."
 
-#: templates/det-aliquot.html:307
+#: templates/det-aliquot.html:306
 msgid "Le produit pathologique est obligatoire."
 msgstr "The pathological product is required."
 
-#: templates/det-aliquot.html:323 templates/js/aliquot.js:42
+#: templates/det-aliquot.html:322 templates/js/aliquot.js:42
 msgid "L'association à une boîte est obligatoire."
 msgstr "Association with a box is required."
 
@@ -5192,19 +5203,19 @@ msgstr "Please enter a LabBook Connect address and a username."
 msgid "Test en cours"
 msgstr "Test in progress"
 
-#: templates/det-analyzer.html:110
+#: templates/det-analyzer.html:109
 msgid "L'analyseur est chargé."
 msgstr "The analyser is loaded."
 
-#: templates/det-analyzer.html:114
+#: templates/det-analyzer.html:113
 msgid "Erreur : "
 msgstr "Error:"
 
-#: templates/det-analyzer.html:118
+#: templates/det-analyzer.html:117
 msgid "Réponse inattendue du serveur."
 msgstr "Unexpected server response."
 
-#: templates/det-analyzer.html:123
+#: templates/det-analyzer.html:122
 msgid "Erreur lors de la requête :"
 msgstr "Error during the request:"
 
@@ -5220,21 +5231,22 @@ msgstr "Message"
 msgid "Destinataire"
 msgstr "Recipient"
 
-#: templates/connect-management.html:55 templates/connect-management.html:65
-#: templates/connect-management.html:75 templates/det-message.html:66
+#: templates/connect-management.html:60 templates/connect-management.html:70
+#: templates/connect-management.html:129 templates/connect-management.html:139
+#: templates/connect-management.html:149 templates/det-message.html:66
 #: templates/list-printer.html:23 templates/send_report_inline.html:7
 msgid "Envoyer"
 msgstr "Send"
 
-#: templates/det-message.html:134
+#: templates/det-message.html:133
 msgid "Veuillez saisir un utilisateur."
 msgstr "Please enter a user."
 
-#: templates/det-message.html:137
+#: templates/det-message.html:136
 msgid "Veuillez saisir un titre."
 msgstr "Please enter a title."
 
-#: templates/det-message.html:140
+#: templates/det-message.html:139
 msgid "Veuillez saisir un message."
 msgstr "Please enter a message."
 
@@ -5242,11 +5254,11 @@ msgstr "Please enter a message."
 msgid "Code patient interne au laboratoire existe déjà"
 msgstr "Internal laboratory patient code already exists"
 
-#: templates/det-req.html:1305
+#: templates/det-req.html:1300
 msgid "Numéro de dossier interne au laboratoire existe déjà"
 msgstr "Internal laboratory file number already exists"
 
-#: templates/det-staff.html:193
+#: templates/det-staff.html:193 templates/setting-det-user.html:293
 msgid "Signature"
 msgstr "Signature"
 
@@ -5410,74 +5422,74 @@ msgstr "Confirm"
 msgid "Afficher _MENU_ entrées"
 msgstr "Display _MENU_ entries"
 
-#: templates/js/datatables_lang.js:7
+#: templates/js/datatables_lang.js:8
 msgid "Aucun enregistrement trouvé"
 msgstr "No records found"
 
-#: templates/js/datatables_lang.js:8
+#: templates/js/datatables_lang.js:9
 msgid "Affichage de _START_ à _END_ sur _TOTAL_ entrées"
 msgstr "Displaying _START_ to _END_ of _TOTAL_ entries"
 
-#: templates/js/datatables_lang.js:9
+#: templates/js/datatables_lang.js:10
 msgid "Aucune entrée disponible"
 msgstr "No entries available"
 
-#: templates/js/datatables_lang.js:10
+#: templates/js/datatables_lang.js:11
 msgid "(filtré de _MAX_ entrées au total)"
 msgstr "(filtered from _MAX_ entries in total)"
 
-#: templates/list-aliquot.html:177
+#: templates/list-aliquot.html:174
 msgid "Déstocker"
 msgstr "Remove from stock"
 
-#: templates/list-aliquot.html:177
+#: templates/list-aliquot.html:174
 msgid "Restocker"
 msgstr "Restock"
 
-#: templates/list-aliquot.html:197 templates/list-jobs.html:197
-#: templates/list-printer.html:143 templates/list-storage-box.html:71
-#: templates/list-storage-chamber.html:70
-#: templates/list-storage-compartment.html:71
-#: templates/list-storage-room.html:68 templates/setting-lite.html:75
-#: templates/setting-oauth-list.html:81
-#: templates/setting-sending-method.html:137
-#: templates/setting-sending-method.html:257
+#: templates/list-aliquot.html:194 templates/list-jobs.html:195
+#: templates/list-printer.html:140 templates/list-storage-box.html:68
+#: templates/list-storage-chamber.html:67
+#: templates/list-storage-compartment.html:68
+#: templates/list-storage-room.html:65 templates/setting-lite.html:72
+#: templates/setting-oauth-list.html:78
+#: templates/setting-sending-method.html:134
+#: templates/setting-sending-method.html:253
 msgid "Éditer"
 msgstr "Edit"
 
-#: templates/list-aliquot.html:331
+#: templates/list-aliquot.html:328
 msgid "Veuillez indiquer une raison de déstockage."
 msgstr "Please indicate a removal reason."
 
-#: templates/list-aliquot.html:358 templates/list-aliquot.html:363
-#: templates/list-aliquot.html:391 templates/list-aliquot.html:395
+#: templates/list-aliquot.html:354 templates/list-aliquot.html:359
+#: templates/list-aliquot.html:386 templates/list-aliquot.html:390
 msgid "Une erreur s'est produite."
 msgstr "An error occurred."
 
-#: templates/list-aliquot.html:369
+#: templates/list-aliquot.html:365
 msgid "Êtes-vous sûr de vouloir restocker ?"
 msgstr "Are you sure you want to restock?"
 
-#: templates/list-aliquot.html:476 templates/list-msg-analyzer.html:155
-#: templates/list-printer.html:176 templates/list-storage-box.html:132
-#: templates/list-storage-chamber.html:111
-#: templates/list-storage-compartment.html:125
-#: templates/list-storage-room.html:103 templates/setting-lite.html:97
-#: templates/setting-oauth-list.html:120
+#: templates/list-aliquot.html:471 templates/list-msg-analyzer.html:152
+#: templates/list-printer.html:173 templates/list-storage-box.html:129
+#: templates/list-storage-chamber.html:108
+#: templates/list-storage-compartment.html:122
+#: templates/list-storage-room.html:100 templates/setting-lite.html:94
+#: templates/setting-oauth-list.html:117
 msgid "Êtes-vous sûr de vouloir supprimer ?"
 msgstr "Are you sure you want to delete?"
 
-#: templates/list-aliquot.html:491 templates/list-aliquot.html:495
-#: templates/list-msg-analyzer.html:170 templates/list-msg-analyzer.html:174
-#: templates/list-printer.html:191 templates/list-printer.html:195
-#: templates/list-storage-box.html:147 templates/list-storage-box.html:151
-#: templates/list-storage-chamber.html:126
-#: templates/list-storage-chamber.html:130
-#: templates/list-storage-compartment.html:140
-#: templates/list-storage-compartment.html:144
-#: templates/list-storage-room.html:118 templates/list-storage-room.html:122
-#: templates/setting-lite.html:112 templates/setting-lite.html:116
-#: templates/setting-oauth-list.html:140 templates/setting-oauth-list.html:144
+#: templates/list-aliquot.html:486 templates/list-aliquot.html:490
+#: templates/list-msg-analyzer.html:167 templates/list-msg-analyzer.html:171
+#: templates/list-printer.html:188 templates/list-printer.html:192
+#: templates/list-storage-box.html:144 templates/list-storage-box.html:148
+#: templates/list-storage-chamber.html:123
+#: templates/list-storage-chamber.html:127
+#: templates/list-storage-compartment.html:137
+#: templates/list-storage-compartment.html:141
+#: templates/list-storage-room.html:115 templates/list-storage-room.html:119
+#: templates/setting-lite.html:109 templates/setting-lite.html:113
+#: templates/setting-oauth-list.html:137 templates/setting-oauth-list.html:141
 msgid "Une erreur s'est produite lors de la suppression."
 msgstr "An error occurred during deletion."
 
@@ -5524,7 +5536,7 @@ msgstr "Dimensions l,p"
 msgid "Nb. aliquot"
 msgstr "Number of Aliquots"
 
-#: templates/det-aliquot.html:403 templates/js/aliquot.js:147
+#: templates/det-aliquot.html:402 templates/js/aliquot.js:147
 #: templates/list-storage-box.html:25
 msgid "Pleine"
 msgstr "Full"
@@ -5571,9 +5583,9 @@ msgstr "Role and rights management"
 msgid "Vous n'avez pas les droits pour accéder à cette page"
 msgstr "You do not have the rights to access this page"
 
-#: templates/report-tat.html:294 templates/report-tat.html:295
-#: templates/report-tat.html:296 templates/report-tat.html:307
-#: templates/report-tat.html:308 templates/report-tat.html:309
+#: templates/report-tat.html:295 templates/report-tat.html:296
+#: templates/report-tat.html:297 templates/report-tat.html:308
+#: templates/report-tat.html:309 templates/report-tat.html:310
 msgid "s"
 msgstr "s"
 
@@ -5630,7 +5642,7 @@ msgstr "Number of profiles"
 msgid "Ajouter un rôle"
 msgstr "Add a role"
 
-#: templates/list-audits.html:324 templates/setting-roles-and-rights.html:119
+#: templates/list-audits.html:323 templates/setting-roles-and-rights.html:119
 msgid "Consulter"
 msgstr "Consult"
 
@@ -5638,7 +5650,7 @@ msgstr "Consult"
 msgid "Droits de cet utilisateur"
 msgstr "Rights of this user"
 
-#: templates/setting-users.html:246
+#: templates/setting-users.html:245
 msgid "Editer droits"
 msgstr "Edit rights"
 
@@ -5696,39 +5708,39 @@ msgstr "The expected format is a letter followed by a number"
 msgid "Stockage boîte"
 msgstr "Box storage"
 
-#: templates/det-aliquot.html:410 templates/js/aliquot.js:154
+#: templates/det-aliquot.html:409 templates/js/aliquot.js:154
 msgid "Erreur lors de la récupération"
 msgstr "Error during retrieval"
 
-#: templates/list-aliquot.html:227
+#: templates/list-aliquot.html:224
 msgid "Stocké le"
 msgstr "Stored on"
 
-#: templates/list-aliquot.html:231
+#: templates/list-aliquot.html:228
 msgid "Déstocké le"
 msgstr "Removed from stock on"
 
-#: templates/list-aliquot.html:242
+#: templates/list-aliquot.html:239
 msgid "Externalisé"
 msgstr "Externalized"
 
-#: templates/list-msg-analyzer.html:106
+#: templates/list-msg-analyzer.html:103
 msgid "En cours d'envoi"
 msgstr "Currently sending"
 
-#: templates/list-msg-analyzer.html:109
+#: templates/list-msg-analyzer.html:106
 msgid "Connexion échouée"
 msgstr "Connection failed"
 
-#: templates/list-msg-analyzer.html:112
+#: templates/list-msg-analyzer.html:109
 msgid "Message accepté sans erreur"
 msgstr "Message accepted without error"
 
-#: templates/list-msg-analyzer.html:115
+#: templates/list-msg-analyzer.html:112
 msgid "Erreur dans la requête"
 msgstr "Error in the request"
 
-#: templates/list-msg-analyzer.html:118
+#: templates/list-msg-analyzer.html:115
 msgid "Rejet complet de la commande"
 msgstr "Complete rejection of the command"
 
@@ -5745,64 +5757,64 @@ msgstr "Connect information"
 msgid "Plugins chargés"
 msgstr "Loaded Plugins"
 
-#: templates/connect-management.html:36
+#: templates/connect-management.html:38
 msgid "URL du serveur LabBook Connect"
 msgstr "LabBook Connect Server URL"
 
-#: templates/connect-management.html:50
+#: templates/connect-management.html:124
 msgid "Importer un plugin"
 msgstr "Import Plugin"
 
-#: templates/connect-management.html:60
+#: templates/connect-management.html:55 templates/connect-management.html:134
 msgid "Importer un fichier de configuration"
 msgstr "Import configuration file"
 
-#: templates/connect-management.html:70
+#: templates/connect-management.html:65 templates/connect-management.html:144
 msgid "Importer un fichier de mapping"
 msgstr "Import mapping file"
 
-#: templates/connect-management.html:84
+#: templates/connect-management.html:154
 msgid "Recharger les plugins"
 msgstr "Reload Plugins"
 
-#: templates/connect-management.html:119 templates/list-printer.html:239
+#: templates/connect-management.html:260 templates/list-printer.html:235
 msgid "Veuillez sélectionner un fichier"
 msgstr "Please select a file"
 
-#: templates/connect-management.html:166 templates/connect-management.html:194
-#: templates/connect-management.html:219
+#: templates/connect-management.html:227 templates/connect-management.html:306
+#: templates/connect-management.html:334 templates/connect-management.html:359
 msgid "Veuillez saisir une URL."
 msgstr "Please enter a URL."
 
-#: templates/connect-management.html:176
+#: templates/connect-management.html:316
 msgid "Plugins rechargés avec succès"
 msgstr "Plugins successfully reloaded"
 
-#: templates/connect-management.html:184
+#: templates/connect-management.html:324
 msgid "Erreur lors du rechargement des plugins"
 msgstr "Error reloading plugins"
 
-#: templates/connect-management.html:205
+#: templates/connect-management.html:345
 msgid "URL enregistrée avec succès"
 msgstr "URL successfully saved"
 
-#: templates/connect-management.html:209
+#: templates/connect-management.html:349
 msgid "Erreur lors de l'enregistrement de l'URL"
 msgstr "Error saving URL"
 
-#: templates/connect-management.html:228
+#: templates/connect-management.html:368
 msgid "Connexion réussie à LabBook Connect"
 msgstr "Successful connection to LabBook Connect"
 
-#: templates/connect-management.html:230
+#: templates/connect-management.html:370
 msgid "Échec de la connexion à LabBook Connect"
 msgstr "Failed to connect to LabBook Connect"
 
-#: templates/connect-management.html:235
+#: templates/connect-management.html:375
 msgid "Impossible de joindre le serveur LabBook Connect"
 msgstr "Unable to reach LabBook Connect server"
 
-#: templates/det-aliquot.html:330
+#: templates/det-aliquot.html:329
 msgid "Les coordonnées sont obligatoires."
 msgstr "Contact information is required."
 
@@ -5810,15 +5822,15 @@ msgstr "Contact information is required."
 msgid "Batch"
 msgstr "Batch"
 
-#: templates/det-analyzer.html:144
+#: templates/det-analyzer.html:143
 msgid "Veuillez sélectionner un analyseur dans la liste."
 msgstr "Please select an analyser from the list."
 
-#: templates/det-req.html:649
+#: templates/det-req.html:645
 msgid "Erreur lors de la récupération des prélèvements"
 msgstr "Error when retrieving samples"
 
-#: templates/det-req.html:690
+#: templates/det-req.html:685
 msgid "Erreur lors de la récupération des produits pathologiques"
 msgstr "Error when recovering pathological products"
 
@@ -5828,7 +5840,7 @@ msgstr "Error when recovering pathological products"
 msgid "Localisation d'accès"
 msgstr "Access location"
 
-#: templates/list-aliquot.html:122 templates/list-aliquot.html:205
+#: templates/list-aliquot.html:122 templates/list-aliquot.html:202
 msgid "Imprimer"
 msgstr "Print"
 
@@ -5877,11 +5889,11 @@ msgstr "Import a print script"
 msgid "Ajouter une imprimante"
 msgstr "Add a printer"
 
-#: templates/list-printer.html:257
+#: templates/list-printer.html:252
 msgid "Fichier uploadé avec succès"
 msgstr "File uploaded successfully"
 
-#: templates/list-printer.html:268
+#: templates/list-printer.html:263
 msgid "Une erreur est survenue lors du dépôt du fichier"
 msgstr "An error occurred while uploading the file"
 
@@ -5900,13 +5912,9 @@ msgstr "LabBook Lite configuration"
 msgid "LabBook Lite"
 msgstr "LabBook Lite"
 
-#: templates/setting-det-role.html:168
+#: templates/setting-det-role.html:167
 msgid "Ce rôle existe déjà"
 msgstr "This role already exists"
-
-#: templates/setting-lite.html:2 templates/setting-lite.html:12
-msgid "Paramétrage LabBook Lite"
-msgstr "LabBook Lite setup"
 
 #: templates/setting-lite.html:21
 msgid "Login"
@@ -5920,7 +5928,7 @@ msgstr "Number of users"
 msgid "Ajouter une configuration"
 msgstr "Add a configuration"
 
-#: templates/list-printer.html:262
+#: templates/list-printer.html:257
 msgid "Erreur lors de l'upload"
 msgstr "Error during upload"
 
@@ -5936,28 +5944,28 @@ msgstr "The password will be the internal code of the patient form."
 msgid "Choisir une imprimante"
 msgstr "Choose a printer"
 
-#: templates/det-list-stock.html:61 templates/enter-result.html:81
+#: templates/det-list-stock.html:61 templates/enter-result.html:82
 #: templates/list-aliquot.html:107 templates/list-sending.html:49
 #: templates/popup/popup_job_toast.html:11 templates/setting-backup.html:55
 #: templates/setting-backup.html:79 templates/setting-backup.html:109
-#: templates/setting-backup.html:134 templates/technical-validation.html:52
-#: templates/technical-validation.html:82
+#: templates/setting-backup.html:134 templates/technical-validation.html:53
+#: templates/technical-validation.html:83
 msgid "Fermer"
 msgstr "Close"
 
-#: templates/list-aliquot.html:132 templates/list-aliquot.html:451
+#: templates/list-aliquot.html:132 templates/list-aliquot.html:446
 msgid "Impression lancée."
 msgstr "Printing started."
 
-#: templates/list-aliquot.html:431
+#: templates/list-aliquot.html:426
 msgid "Imprimante introuvable."
 msgstr "Printer not found."
 
-#: templates/list-aliquot.html:437
+#: templates/list-aliquot.html:432
 msgid "Aucun script d'impression défini."
 msgstr "No print script defined."
 
-#: templates/list-aliquot.html:454
+#: templates/list-aliquot.html:449
 msgid "Erreur lors de l'impression."
 msgstr "Error during printing."
 
@@ -5973,7 +5981,7 @@ msgstr "Email method: please enter a valid address."
 msgid "Aucun modèle"
 msgstr "No template"
 
-#: templates/biological-validation.html:605
+#: templates/biological-validation.html:606
 msgid "Envoi indisponible (consentement/destinataire)"
 msgstr "Sending unavailable (consent/recipient)"
 
@@ -6163,19 +6171,19 @@ msgstr "Failed"
 msgid "Erreur non précisée"
 msgstr "Unspecified error"
 
-#: templates/js/datatables_lang.js:18
+#: templates/js/datatables_lang.js:19
 msgid "Chargement..."
 msgstr "Loading..."
 
-#: templates/list-sending.html:146
+#: templates/list-sending.html:133
 msgid "Ré-envoyer"
 msgstr "Resend"
 
-#: templates/list-sending.html:196
+#: templates/list-sending.html:182
 msgid "Erreur serveur"
 msgstr "Server error"
 
-#: templates/list-sending.html:201
+#: templates/list-sending.html:187
 msgid "Échec du réenvoi :"
 msgstr "Resend failed:"
 
@@ -6207,45 +6215,45 @@ msgstr "Add Mailjet"
 msgid "Ajouter WhatsApp"
 msgstr "Add WhatsApp"
 
-#: templates/administrative-record.html:301
-#: templates/administrative-record.html:311
-#: templates/administrative-record.html:321 templates/report-activity.html:78
+#: templates/administrative-record.html:302
+#: templates/administrative-record.html:312
+#: templates/administrative-record.html:322 templates/report-activity.html:78
 #: templates/report-activity.html:86 templates/report-billing.html:102
 #: templates/send_report_inline.html:3 templates/setting-sending-method.html:45
 msgid "Modèles"
 msgstr "Templates"
 
-#: templates/setting-sending-method.html:283
+#: templates/setting-sending-method.html:279
 msgid "Numéro destinataire (format E.164)"
 msgstr "Recipient number (E.164 format)"
 
-#: templates/setting-sending-method.html:173
-#: templates/setting-sending-method.html:284
+#: templates/setting-sending-method.html:170
+#: templates/setting-sending-method.html:280
 msgid "Email destinataire"
 msgstr "Recipient email"
 
-#: templates/setting-sending-method.html:193
-#: templates/setting-sending-method.html:302
+#: templates/setting-sending-method.html:190
+#: templates/setting-sending-method.html:298
 msgid "Test réussi."
 msgstr "Test successful."
 
-#: templates/setting-sending-method.html:195
-#: templates/setting-sending-method.html:303
+#: templates/setting-sending-method.html:192
+#: templates/setting-sending-method.html:299
 msgid "Échec du test."
 msgstr "Test failed."
 
-#: templates/setting-sending-method.html:198
-#: templates/setting-sending-method.html:304
+#: templates/setting-sending-method.html:195
+#: templates/setting-sending-method.html:300
 msgid "Erreur réseau lors du test."
 msgstr "Network error during test."
 
-#: templates/setting-sending-method.html:203
-#: templates/setting-sending-method.html:308
+#: templates/setting-sending-method.html:200
+#: templates/setting-sending-method.html:304
 msgid "Confirmer la suppression ?"
 msgstr "Confirm deletion?"
 
-#: templates/setting-sending-method.html:222
-#: templates/setting-sending-method.html:319
+#: templates/setting-sending-method.html:219
+#: templates/setting-sending-method.html:315
 msgid "Échec de la suppression."
 msgstr "Deletion failed."
 
@@ -6253,11 +6261,11 @@ msgstr "Deletion failed."
 msgid "Récupérer contact du praticien"
 msgstr "Retrieve practitioner contact"
 
-#: templates/js/send_report.js:329
+#: templates/js/send_report.js:328
 msgid "Récupérer les informations du praticien"
 msgstr "Retrieve practitioner information"
 
-#: templates/js/send_report.js:331
+#: templates/js/send_report.js:330
 msgid "Récupérer les informations du patient"
 msgstr "Retrieve patient information"
 
@@ -6265,15 +6273,15 @@ msgstr "Retrieve patient information"
 msgid "Aucun prescripteur"
 msgstr "No prescriber"
 
-#: templates/list-sending.html:192
+#: templates/list-sending.html:178
 msgid "Ré-envoi déclenché."
 msgstr "Resend initiated."
 
-#: templates/det-req.html:1072 templates/det-req.html:1818
+#: templates/det-req.html:1067 templates/det-req.html:1810
 msgid "Format attendu"
 msgstr "Expected format"
 
-#: templates/det-req.html:1818
+#: templates/det-req.html:1810
 msgid "Format non défini"
 msgstr "Format not defined"
 
@@ -6322,10 +6330,6 @@ msgstr "The selected days and period will be used to calculate the start date, e
 msgid "EEQ"
 msgstr "EQA"
 
-#: templates/det-job.html:192 templates/report-dhis2.html:55
-msgid "Pannes d'équipement"
-msgstr "Equipment failures"
-
 #: templates/det-job.html:194 templates/report-dhis2.html:57
 msgid "Statut du stock"
 msgstr "Inventory status"
@@ -6335,28 +6339,28 @@ msgstr "Inventory status"
 msgid "Tous"
 msgstr "All"
 
-#: templates/report-dhis2.html:136 templates/report-dhis2.html:206
-#: templates/report-dhis2.html:405
+#: templates/report-dhis2.html:136 templates/report-dhis2.html:205
+#: templates/report-dhis2.html:403
 msgid "Veuillez sélectionner une période."
 msgstr "Please select a period."
 
-#: templates/report-dhis2.html:138 templates/report-dhis2.html:209
-#: templates/report-dhis2.html:407
+#: templates/report-dhis2.html:138 templates/report-dhis2.html:208
+#: templates/report-dhis2.html:405
 msgid "Veuillez saisir des dates cohérentes"
 msgstr "Please enter consistent dates"
 
-#: templates/report-dhis2.html:142 templates/report-dhis2.html:214
-#: templates/report-dhis2.html:410
+#: templates/report-dhis2.html:142 templates/report-dhis2.html:213
+#: templates/report-dhis2.html:408
 msgid "Période invalide : impossible de calculer la période."
 msgstr "Invalid period: cannot calculate the period."
 
-#: templates/report-dhis2.html:146 templates/report-dhis2.html:218
-#: templates/report-dhis2.html:413
+#: templates/report-dhis2.html:146 templates/report-dhis2.html:217
+#: templates/report-dhis2.html:411
 msgid "Période calculée"
 msgstr "Calculated period"
 
-#: templates/report-dhis2.html:146 templates/report-dhis2.html:218
-#: templates/report-dhis2.html:414
+#: templates/report-dhis2.html:146 templates/report-dhis2.html:217
+#: templates/report-dhis2.html:412
 msgid "Séquences"
 msgstr "Sequences"
 
@@ -6396,7 +6400,7 @@ msgstr "Possible example"
 msgid "Veuillez corriger le masque du code de prélèvement"
 msgstr "Please correct the sample code mask"
 
-#: templates/administrative-record.html:42
+#: templates/administrative-record.html:43
 msgid "Modifier patient"
 msgstr "Edit patient"
 
@@ -6493,11 +6497,11 @@ msgstr "Saturday"
 msgid "Dimanche"
 msgstr "Sunday"
 
-#: templates/det-job.html:133
+#: templates/det-job.html:133 templates/det-job.html:749
 msgid "Jour du mois"
 msgstr "Day of the month"
 
-#: templates/det-job.html:143
+#: templates/det-job.html:143 templates/det-job.html:749
 msgid "1 à 31"
 msgstr "1 to 31"
 
@@ -6606,7 +6610,7 @@ msgstr "The frequency is required."
 msgid "L'heure d'exécution est obligatoire."
 msgstr "The execution time is required."
 
-#: templates/det-job.html:764 templates/det-job.html:772
+#: templates/det-job.html:772 templates/det-job.html:780
 msgid "Une erreur est survenue lors de l'enregistrement."
 msgstr "An error occurred during saving."
 
@@ -6647,7 +6651,7 @@ msgid "Auth method"
 msgstr "Auth method"
 
 #: templates/det-oauth-client.html:75 templates/list-jobs.html:74
-#: templates/list-jobs.html:237 templates/setting-oauth-list.html:23
+#: templates/list-jobs.html:235 templates/setting-oauth-list.html:23
 msgid "Actif"
 msgstr "Active"
 
@@ -6655,11 +6659,11 @@ msgstr "Active"
 msgid "Veuillez saisir un Id client."
 msgstr "Please enter a Client ID."
 
-#: templates/det-oauth-client.html:159
+#: templates/det-oauth-client.html:158
 msgid "Client protégé : enregistrement interdit."
 msgstr "Protected client: saving prohibited."
 
-#: templates/det-oauth-client.html:193
+#: templates/det-oauth-client.html:192
 msgid "Client protégé : enregistrement désactivé"
 msgstr "Protected client: saving disabled"
 
@@ -6693,7 +6697,7 @@ msgstr "Add a task"
 msgid "Action effectuée."
 msgstr "Action performed."
 
-#: templates/list-jobs.html:76 templates/list-jobs.html:238
+#: templates/list-jobs.html:76 templates/list-jobs.html:236
 msgid "Inactif"
 msgstr "Inactive"
 
@@ -6701,16 +6705,17 @@ msgstr "Inactive"
 msgid "Êtes-vous sûr de vouloir supprimer cette tâche ?"
 msgstr "Are you sure you want to delete this task?"
 
-#: templates/list-jobs.html:115
+#: templates/list-jobs.html:114
 msgid "Tâche supprimée."
 msgstr "Task deleted."
 
-#: templates/list-jobs.html:119 templates/list-jobs.html:124
-#: templates/list-printer.html:222 templates/list-printer.html:227
+#: templates/connect-management.html:210 templates/connect-management.html:215
+#: templates/list-jobs.html:118 templates/list-jobs.html:123
+#: templates/list-printer.html:218 templates/list-printer.html:223
 msgid "Erreur lors de la suppression."
 msgstr "Error during deletion."
 
-#: templates/histo-jobs.html:352 templates/list-jobs.html:214
+#: templates/histo-jobs.html:340 templates/list-jobs.html:212
 msgid "Sans libellé"
 msgstr "Unlabeled"
 
@@ -6734,15 +6739,11 @@ msgstr "Integrations"
 msgid "Configuration OAuth Client"
 msgstr "OAuth Client Configuration"
 
-#: templates/setting-oauth-list.html:2 templates/setting-oauth-list.html:12
-msgid "Paramétrage OAuth client"
-msgstr "OAuth Client Settings"
-
-#: templates/setting-oauth-list.html:92
+#: templates/setting-oauth-list.html:89
 msgid "Protégé"
 msgstr "Protected"
 
-#: templates/setting-oauth-list.html:136
+#: templates/setting-oauth-list.html:133
 msgid "Client protégé : suppression interdite."
 msgstr "Protected client: deletion forbidden."
 
@@ -6790,15 +6791,15 @@ msgstr "Timeout"
 msgid "En cours"
 msgstr "In Progress"
 
-#: templates/histo-jobs.html:339
+#: templates/histo-jobs.html:327
 msgid "Voir la tâche"
 msgstr "View Task"
 
-#: templates/report-activity.html:735
+#: templates/report-activity.html:732
 msgid "Aucun modèle de rapport d'activité défini"
 msgstr "No activity report template defined"
 
-#: templates/report-activity.html:741
+#: templates/report-activity.html:738
 msgid "Merci de sélectionner une période"
 msgstr "Please select a period"
 
@@ -6806,19 +6807,19 @@ msgstr "Please select a period"
 msgid "Formulaire historique patient"
 msgstr "Patient History Form"
 
-#: templates/det-req.html:1421
+#: templates/det-req.html:1416
 msgid "Ce code de prélèvement est déjà utilisé pour un autre prélèvement de ce dossier"
 msgstr "This sample code is already used for another sample in this record"
 
-#: templates/det-req.html:1474
+#: templates/det-req.html:1468
 msgid "Une erreur est survenue lors de la vérification des codes de prélèvement"
 msgstr "An error occurred while checking the sample codes"
 
-#: templates/det-req.html:1480
+#: templates/det-req.html:1474
 msgid "Certains codes de prélèvement existent déjà dans la base. Voulez-vous continuer l'enregistrement ?"
 msgstr "Some sample codes already exist in the database. Do you want to continue saving?"
 
-#: templates/enter-result.html:80 templates/enter-result.html:515
+#: templates/enter-result.html:81 templates/enter-result.html:516
 msgid "Résultats reçus de l'automate"
 msgstr "Results received from the analyzer"
 
@@ -6834,14 +6835,14 @@ msgstr "All users"
 msgid "Utilisateur LabBook Lite"
 msgstr "LabBook Lite User"
 
-#: templates/biological-validation.html:127
-#: templates/biological-validation.html:421
-#: templates/technical-validation.html:81
-#: templates/technical-validation.html:296
+#: templates/biological-validation.html:128
+#: templates/biological-validation.html:422
+#: templates/technical-validation.html:82
+#: templates/technical-validation.html:297
 msgid "Résultats automate"
 msgstr "Analyzer Results"
 
-#: templates/biological-validation.html:796 templates/enter-result.html:1052
+#: templates/biological-validation.html:795 templates/enter-result.html:1052
 #: templates/technical-validation.html:617
 msgid "Code mappé"
 msgstr "Mapped Code"
@@ -6868,7 +6869,7 @@ msgstr "IP Address"
 msgid "Détails"
 msgstr "Details"
 
-#: templates/det-audit.html:195
+#: templates/det-audit.html:194
 msgid "Erreur lors du chargement du journal d\\'audit."
 msgstr "Error loading audit log."
 
@@ -6913,15 +6914,15 @@ msgstr "Filter"
 msgid "Exporter"
 msgstr "Export"
 
-#: templates/administrative-record.html:435
+#: templates/administrative-record.html:436
 msgid "Suppression analyse"
 msgstr "Analysis Deletion"
 
-#: templates/js/send_report.js:274
+#: templates/js/send_report.js:273
 msgid "Rapport envoyé"
 msgstr "Report Sent"
 
-#: templates/administrative-record.html:694
+#: templates/administrative-record.html:695
 msgid "Réédition de rapport"
 msgstr "Report Reissue"
 
@@ -6950,19 +6951,19 @@ msgstr "Patient Record Modification"
 msgid "Enregistrement de fiche patient"
 msgstr "Saving Patient Record"
 
-#: templates/det-req.html:1294 templates/det-req.html:1525
-#: templates/det-req.html:1586 templates/det-req.html:1630
-#: templates/det-req.html:1646 templates/det-req.html:1661
+#: templates/det-req.html:1289 templates/det-req.html:1519
+#: templates/det-req.html:1580 templates/det-req.html:1624
+#: templates/det-req.html:1640 templates/det-req.html:1655
 msgid "Enregistrement de dossier externe"
 msgstr "Saving External Case File"
 
-#: templates/det-req.html:1294 templates/det-req.html:1525
-#: templates/det-req.html:1586 templates/det-req.html:1630
-#: templates/det-req.html:1646 templates/det-req.html:1661
+#: templates/det-req.html:1289 templates/det-req.html:1519
+#: templates/det-req.html:1580 templates/det-req.html:1624
+#: templates/det-req.html:1640 templates/det-req.html:1655
 msgid "Enregistrement de dossier hospitalisé"
 msgstr "Saving Inpatient Case File"
 
-#: templates/enter-result.html:192 templates/list-results.html:228
+#: templates/enter-result.html:193 templates/list-results.html:228
 msgid "Enregistrement de résultat"
 msgstr "Result Saving"
 
@@ -6978,7 +6979,7 @@ msgstr "Aliquot Saving"
 msgid "Liste des archives d'audit"
 msgstr "Audit Archive List"
 
-#: templates/list-audit-archives.html:58
+#: templates/connect-management.html:103 templates/list-audit-archives.html:58
 msgid "Aucun fichier"
 msgstr "No file"
 
@@ -7002,35 +7003,35 @@ msgstr "Archive"
 msgid "Archiver + purger"
 msgstr "Archive + Purge"
 
-#: templates/list-audits.html:378
+#: templates/list-audits.html:377
 msgid "Confirmer l’archivage avec purge définitive ?"
 msgstr "Confirm archiving with permanent purge?"
 
-#: templates/list-audits.html:392
+#: templates/list-audits.html:391
 msgid "Archivage audit"
 msgstr "Audit Archiving"
 
-#: templates/list-audits.html:394
+#: templates/list-audits.html:393
 msgid "Archivage audit + purge"
 msgstr "Audit Archiving + Purge"
 
-#: templates/list-audits.html:411
+#: templates/list-audits.html:410
 msgid "Archivage terminé mais aucun fichier retourné."
 msgstr "Archiving complete but no files returned."
 
-#: templates/list-audits.html:472
+#: templates/list-audits.html:470
 msgid "Date de début (YYYY-MM-DD)"
 msgstr "Start Date (YYYY-MM-DD)"
 
-#: templates/list-audits.html:477
+#: templates/list-audits.html:475
 msgid "Date de fin (YYYY-MM-DD)"
 msgstr "End Date (YYYY-MM-DD)"
 
-#: templates/list-audits.html:487
+#: templates/list-audits.html:485
 msgid "Export audit"
 msgstr "Audit Export"
 
-#: templates/list-results.html:959
+#: templates/list-results.html:961
 msgid "Téléchargement feuille de paillasse"
 msgstr "Bench Sheet Download"
 
@@ -7038,7 +7039,7 @@ msgstr "Bench Sheet Download"
 msgid "Ancienneté de conservations des audits avant archivage et purge (en mois)"
 msgstr "Audit retention period before archiving and purging (in months)"
 
-#: templates/manage-pat-records.html:194
+#: templates/manage-pat-records.html:192
 msgid "Vous devez sélectionner un patient à conserver"
 msgstr "You must select a patient to keep"
 
@@ -7070,7 +7071,7 @@ msgstr "Uploaded scripts"
 msgid "Taille"
 msgstr "Size"
 
-#: templates/list-printer.html:36
+#: templates/connect-management.html:80 templates/list-printer.html:36
 msgid "Déposé le"
 msgstr "Uploaded on"
 
@@ -7078,11 +7079,11 @@ msgstr "Uploaded on"
 msgid "Aucun script déposé."
 msgstr "No scripts uploaded."
 
-#: templates/list-printer.html:205
+#: templates/list-printer.html:202
 msgid "Supprimer ce script ?"
 msgstr "Delete this script?"
 
-#: templates/list-printer.html:215
+#: templates/list-printer.html:211
 msgid "Script utilisé par"
 msgstr "Script used by"
 
@@ -7160,7 +7161,7 @@ msgstr "Please specify the period"
 msgid "Afficher le mot de passe"
 msgstr "Show password"
 
-#: templates/connect-management.html:21
+#: templates/connect-management.html:21 templates/connect-management.html:50
 msgid "Façade FHIR"
 msgstr "FHIR facade"
 
@@ -7168,15 +7169,11 @@ msgstr "FHIR facade"
 msgid "prête"
 msgstr "ready"
 
-#: templates/connect-management.html:25
-msgid "non paramétrée, fichier connect.toml absent dans Connect"
-msgstr "not configured, connect.toml file missing in Connect"
-
 #: templates/connect-management.html:27
 msgid "LabBook ne délivre pas de jeton, voir le journal de Connect"
 msgstr "LabBook is not issuing a token, see the Connect log"
 
-#: templates/connect-management.html:29
+#: templates/connect-management.html:31
 msgid "Connect ne répond pas"
 msgstr "Connect is not responding"
 
@@ -7196,7 +7193,86 @@ msgstr "Display and exchanges"
 msgid "Ancien mot de passe"
 msgstr "Old password"
 
-#: templates/setting-pwd-user.html:98
+#: templates/setting-pwd-user.html:97
 msgid "Ancien mot de passe incorrect"
 msgstr "Incorrect old password"
+
+#: templates/det-job.html:192 templates/report-dhis2.html:55
+msgid "Pannes d'équipement"
+msgstr "Equipment failures"
+
+#: templates/setting-lite.html:2 templates/setting-lite.html:12
+msgid "Paramétrage LabBook Lite"
+msgstr "LabBook Lite setup"
+
+#: templates/setting-oauth-list.html:2 templates/setting-oauth-list.html:12
+msgid "Paramétrage OAuth client"
+msgstr "OAuth Client Settings"
+
+#: templates/connect-management.html:25
+msgid "non paramétrée, fichier connect.toml absent dans Connect"
+msgstr "not configured, connect.toml file missing in Connect"
+
+#: templates/administrative-record.html:22
+#: templates/biological-validation.html:29 templates/det-hist-analysis.html:116
+#: templates/det-hist-patient.html:152 templates/det-sample.html:20
+#: templates/enter-result.html:23 templates/homepage.html:106
+#: templates/list-records.html:334 templates/list-results.html:544
+#: templates/list-samples.html:122 templates/list-works.html:301
+#: templates/report-billing.html:254 templates/report-tat.html:263
+#: templates/report-today.html:213 templates/technical-validation.html:23
+msgid "Demande reçue de"
+msgstr "Request received from"
+
+#: templates/connect-management.html:74
+msgid "Fichiers en place"
+msgstr "Files in place"
+
+#: templates/connect-management.html:79
+msgid "Logiciel"
+msgstr "Software"
+
+#: templates/connect-management.html:110
+msgid "Le dépôt du connect.toml ne prend effet qu'au redémarrage de Connect."
+msgstr "Uploading connect.toml only takes effect after Connect is restarted."
+
+#: templates/connect-management.html:111
+msgid "Le fichier de mapping dépend de la langue de votre référentiel."
+msgstr "The mapping file depends on the language of your reference catalog."
+
+#: templates/connect-management.html:113
+msgid "Recharger les mappings"
+msgstr "Reload mappings"
+
+#: templates/connect-management.html:120
+msgid "Plugins analyseurs"
+msgstr "Analyzer plugins"
+
+#: templates/connect-management.html:188
+msgid "Le fichier doit porter l'extension .toml"
+msgstr "The file must have the .toml extension"
+
+#: templates/connect-management.html:189
+msgid "Fichier TOML illisible"
+msgstr "Unreadable TOML file"
+
+#: templates/connect-management.html:190
+msgid "Le nom du fichier ne désigne aucun logiciel déclaré dans connect.toml"
+msgstr "The file name does not match any software declared in connect.toml"
+
+#: templates/connect-management.html:191
+msgid "Un fichier de mapping est déjà en place pour ce logiciel"
+msgstr "A mapping file is already in place for this software"
+
+#: templates/connect-management.html:200
+msgid "Supprimer ce fichier ?"
+msgstr "Delete this file?"
+
+#: templates/connect-management.html:234
+msgid "Mappings rechargés avec succès"
+msgstr "Mappings reloaded successfully"
+
+#: templates/connect-management.html:241
+msgid "Erreur lors du rechargement des mappings"
+msgstr "Error while reloading mappings"
 

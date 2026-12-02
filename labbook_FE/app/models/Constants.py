@@ -28,6 +28,9 @@ class Constants:
 
     cst_path_tmp  = '/home/apps/labbook_BE/labbook_BE/tmp/'
 
+    # Files the FHIR facade reads, connect.toml and one mapping file per calling software
+    cst_connect_root    = '/storage/resource/connect'
+
     cst_connect_mapping = '/storage/resource/connect/analyzer/mapping'
     cst_connect_plugin  = '/storage/resource/connect/analyzer/plugin'
     cst_connect_setting = '/storage/resource/connect/analyzer/setting'

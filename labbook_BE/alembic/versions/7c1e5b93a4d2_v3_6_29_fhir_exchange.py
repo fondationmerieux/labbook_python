@@ -72,7 +72,7 @@ def upgrade():
                 " oacl_token_endpoint_auth_method, oacl_is_active) VALUES ("
                 " 'labbook-connect-fhir', :secret, 'LabBook Connect FHIR', 0,"
                 " '', 'external/analysis external/patient external/record external/result',"
-                " 'client_credentials', 'code', 'client_secret_post', 'Y')"),
+                " 'client_credentials', 'code', 'client_secret_basic', 'Y')"),
                 {"secret": secrets.token_urlsafe(32)})
     except Exception as err:
         print("ERROR insert oauth2_client (connect fhir),\n\terr=" + str(err))

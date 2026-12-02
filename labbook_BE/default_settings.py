@@ -1,6 +1,6 @@
 # -*- coding:utf-8 -*-
 
-APP_VERSION = '3.6.33'
+APP_VERSION = '3.6.34'
 
 # ######################################
 #  Database parameters
