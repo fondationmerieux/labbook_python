@@ -1034,25 +1034,27 @@ def upload_connect_fhir(type, file, filename):
     @param filename Its name as it was sent.
     @return The answer of the upload route.
     """
-    if not filename.lower().endswith('.toml'):
-        log.info(Logs.fileline() + ' : upload-connect not a toml file, name=%s', filename)
+    # The name as it was sent never reaches the log, it could carry a line break and forge a line
+    safe_name = secure_filename(filename)
+
+    if not safe_name.lower().endswith('.toml'):
+        log.info(Logs.fileline() + ' : upload-connect not a toml file, name=%s', safe_name)
         return json.dumps({'success': False, 'error': 'extension'}), 415, {'ContentType': 'application/json'}
 
     try:
         content = file.read()
         tomllib.loads(content.decode('utf-8'))
     except (UnicodeDecodeError, tomllib.TOMLDecodeError):
-        log.info(Logs.fileline() + ' : upload-connect unreadable toml, name=%s', filename)
+        log.info(Logs.fileline() + ' : upload-connect unreadable toml, name=%s', safe_name)
         return json.dumps({'success': False, 'error': 'toml'}), 415, {'ContentType': 'application/json'}
     except Exception:
-        log.exception(Logs.fileline() + ' : upload-connect failed to read file, name=%s', filename)
+        log.exception(Logs.fileline() + ' : upload-connect failed to read file, name=%s', safe_name)
         return json.dumps({'success': False}), 500, {'ContentType': 'application/json'}
 
     if type == 'fhir_setting':
         safe_name = 'connect.toml'
     else:
-        safe_name = secure_filename(filename)
-        software  = connect_fhir_software(safe_name, connect_fhir_callers())
+        software = connect_fhir_software(safe_name, connect_fhir_callers())
 
         if not software:
             log.info(Logs.fileline() + ' : upload-connect mapping names no caller, name=%s', safe_name)
