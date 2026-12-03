@@ -191,7 +191,7 @@ function load_audit_detail() {
         },
         error: function () {
             $("#audit-messages").html(
-                '<div class="alert alert-danger">{{ _("Erreur lors du chargement du journal d\\'audit.") }}</div>'
+                '<div class="alert alert-danger">{{ _("Erreur lors du chargement du journal d\\'audit.")|tojson }}</div>'
             );
             $("#audit-form")[0].reset && $("#audit-form")[0].reset();
         }

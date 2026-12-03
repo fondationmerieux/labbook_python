@@ -7,7 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Use `code_var` instead of `id_data` for `sigl_07_data` (variable of analysis)
 - clean async process for import analysis repository
 
-## [3.6.34] - 2026-12-01
+## [3.6.34] - 2026-12-03
 ### Added
 - LabBook Connect served in HTTPS on /connect, its FHIR facade included
 - Connect page: the connect.toml and the mapping files of the FHIR facade dropped from the screen
