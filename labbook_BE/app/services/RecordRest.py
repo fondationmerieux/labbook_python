@@ -878,6 +878,20 @@ class RecordDetFromExt(Resource):
                 # generate a code
                 patient['pat_code'] = Patient.newPatientCode()
 
+                # a birth date without an age: the age is computed here, the screens show the stored one
+                if patient['pat_birth'] and not int(patient['pat_age'] or 0):
+                    try:
+                        born = datetime.strptime(str(patient['pat_birth'])[:10], Constants.cst_isodate).date()
+                    except ValueError:
+                        born = None
+
+                    if born:
+                        age, unit = Patient.computeAge(born)
+
+                        if age is not None:
+                            patient['pat_age']      = age
+                            patient['pat_age_unit'] = unit
+
                 # only an age given: store an estimated birth date flagged as approximate
                 if not patient['pat_birth']:
                     patient['pat_birth'] = Patient.estimateBirth(patient['pat_age'], patient['pat_age_unit'])

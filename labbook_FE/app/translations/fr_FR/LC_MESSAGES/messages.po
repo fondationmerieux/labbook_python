@@ -4305,11 +4305,11 @@ msgstr "Position affichage"
 
 #: templates/setting-det-analysis.html:248
 msgid "Résultat obligatoire"
-msgstr "Position affichage"
+msgstr "Résultat obligatoire"
 
 #: templates/setting-det-analysis.html:262
 msgid "Générer un code QR"
-msgstr "Résultat obligatoire"
+msgstr "Générer un code QR"
 
 #: templates/setting-det-analysis.html:288
 msgid "Min"
@@ -5702,7 +5702,7 @@ msgstr "Nature"
 
 #: templates/det-aliquot.html:69
 msgid "Le format attendu est une lettre suivie d'un nombre"
-msgstr "Rejet complet de la commande"
+msgstr "Le format attendu est une lettre suivie d'un nombre"
 
 #: templates/det-aliquot.html:90 templates/popup/popup_aliquot.html:41
 msgid "Stockage boîte"

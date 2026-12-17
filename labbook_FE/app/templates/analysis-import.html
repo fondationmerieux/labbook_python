@@ -131,18 +131,16 @@ var param = '{ "id_user":{{ session["user_id"] }}, ' +
             {
                 $("#dial-wait").modal("hide") ;
 
-            tempAlert("{{ _("Traitement réussi") }}", "import-analysis") ;
-
-                if ( mode_test == "N" ) 
-                setTimeout(function(){location.href="{{ session['server_ext'] }}/setting-analyzes"}, 2400) ;
-                else
-                {
-                check_stat_db() ;
-                $("#import-analysis").prop('disabled', false) ;
-                }
+            import_analysis_ok(mode_test) ;
             },
             error: function(ret)
             {
+                if ( ret.status == 502 )
+                {
+                    wait_import_end("ANA", function(ok) { if (ok) import_analysis_ok(mode_test) ; }) ;
+                    return ;
+                }
+
                 $("#dial-wait").modal("hide") ;
 
             check_stat_db() ;
@@ -155,6 +153,46 @@ var param = '{ "id_user":{{ session["user_id"] }}, ' +
     else
     return false ;
 }
+
+function import_analysis_ok(mode_test)
+{
+tempAlert("{{ _("Traitement réussi") }}", "import-analysis") ;
+
+    if ( mode_test == "N" )
+    setTimeout(function(){location.href="{{ session['server_ext'] }}/setting-analyzes"}, 2400) ;
+    else
+    {
+    check_stat_db() ;
+    $("#import-analysis").prop('disabled', false) ;
+    }
+}
+
+// The FE gives up after 60 s while the BE goes on: wait for a new status date
+function wait_import_end(stat_type, on_end)
+{
+let timer = setInterval(function()
+{
+    $.ajax(
+    {
+        type: "GET",
+        url: "{{ session['server_ext'] }}/ajax/db/stat/last/" + stat_type,
+        success: function(ret)
+        {
+        let data = ret.split(";") ;
+
+            if ( data[0] != last_stat_date )
+            {
+            clearInterval(timer) ;
+            $("#dial-wait").modal("hide") ;
+            check_stat_db() ;
+            on_end(data[1] == "OK") ;
+            }
+        }
+    } ) ;
+}, 5000) ;
+}
+
+var last_stat_date = '' ;
 
 function check_stat_db()
 {
@@ -169,6 +207,7 @@ function check_stat_db()
             if ( data.length > 0 )
             {
             statut = data[0] ;
+            last_stat_date = data[0] ;
 
                 if (data[1] == "ERR")
                 {

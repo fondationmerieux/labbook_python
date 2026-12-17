@@ -1,3 +1,3 @@
 # -*- coding:utf-8 -*-
 
-APP_VERSION = '3.6.34'
+APP_VERSION = '3.6.35'

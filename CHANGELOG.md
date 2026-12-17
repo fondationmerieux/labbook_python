@@ -5,7 +5,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 - Use `code_var` instead of `id_data` for `sigl_07_data` (variable of analysis)
-- clean async process for import analysis repository
+
+## [3.6.35] - 2026-12-17
+### Added
+- Sampler and API accounts in the demo dataset
+
+### Fixed
+- Age of a patient received from an outside system computed from its birth date, it stayed at 0
+- Dictionary import: waiting popup shown again
+- Dictionary and analysis import: no more error shown when the import lasts over 60 s
+- Three French labels of the analysis and aliquot screens showed the text of another field
 
 ## [3.6.34] - 2026-12-03
 ### Added

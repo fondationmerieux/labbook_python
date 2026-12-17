@@ -106,18 +106,22 @@ var type = $("input:radio[name=type_import]:checked").val() ;
         $.ajax( 
         {
             type: "GET",
-            async: false,
             timeout: 6000000,
             url: "{{ session['server_ext'] }}/ajax/dict/import/" + filename + "/{{ session['user_id'] }}",
             success: function(ret)
             {
                 $("#dial-wait").modal("hide") ;
 
-            tempAlert("{{ _("Traitement réussi") }}", "import-dict") ;
-            setTimeout(function(){location.href="{{ session['server_ext'] }}/setting-dicts"}, 2400) ;
+            import_dict_ok() ;
             },
             error: function(ret)
             {
+                if ( ret.status == 502 )
+                {
+                    wait_import_end("DIC", function(ok) { if (ok) import_dict_ok() ; }) ;
+                    return ;
+                }
+
                 $("#dial-wait").modal("hide") ;
 
             console.log("ERROR import dict") ;
@@ -128,6 +132,39 @@ var type = $("input:radio[name=type_import]:checked").val() ;
     else
     return false ;
 }
+
+function import_dict_ok()
+{
+tempAlert("{{ _("Traitement réussi") }}", "import-dict") ;
+setTimeout(function(){location.href="{{ session['server_ext'] }}/setting-dicts"}, 2400) ;
+}
+
+// The FE gives up after 60 s while the BE goes on: wait for a new status date
+function wait_import_end(stat_type, on_end)
+{
+let timer = setInterval(function()
+{
+    $.ajax(
+    {
+        type: "GET",
+        url: "{{ session['server_ext'] }}/ajax/db/stat/last/" + stat_type,
+        success: function(ret)
+        {
+        let data = ret.split(";") ;
+
+            if ( data[0] != last_stat_date )
+            {
+            clearInterval(timer) ;
+            $("#dial-wait").modal("hide") ;
+            check_stat_db() ;
+            on_end(data[1] == "OK") ;
+            }
+        }
+    } ) ;
+}, 5000) ;
+}
+
+var last_stat_date = '' ;
 
 function check_stat_db()
 {
@@ -142,6 +179,7 @@ function check_stat_db()
             if ( data.length > 0 )
             {
             statut = data[0] ;
+            last_stat_date = data[0] ;
 
                 if (data[1] == "ERR")
                 {

@@ -637,88 +637,91 @@ class DictImport(Resource):
             i = i + 1
 
         i = 1
-        for row in l_rows:
-            i = i + 1
-            self.log.info(Logs.fileline() + ' : DEBUG-TRACE IMPORT LINE ' + str(i) + ' #############')
-            self.log.info(Logs.fileline() + ' : DEBUG-TRACE IMPORT row=' + str(row))
-            if row:
-                id_data            = row[1]
-                id_owner           = row[2]
-                dico_name          = row[3]
-                label              = row[4][:255]  # size of sigl_dico_data.label
-                short_label        = row[5]
-                position           = row[6]
-                code               = row[7]
-                dico_descr         = row[8]
-                dict_formatting    = row[9]
+        row = []
+        # log the faulty line only when the import crashes
+        try:
+            for row in l_rows:
+                i = i + 1
+                if row:
+                    id_data            = row[1]
+                    id_owner           = row[2]
+                    dico_name          = row[3]
+                    label              = row[4][:255]  # size of sigl_dico_data.label
+                    short_label        = row[5]
+                    position           = row[6]
+                    code               = row[7]
+                    dico_descr         = row[8]
+                    dict_formatting    = row[9]
 
-                # id from another base: keep it only for the same value here, same dictionary and same label or code
-                if id_data and int(id_data) > 0:
-                    l_value = Dict.getDictValue(id_data)
-                    if (not l_value or l_value[0]['dico_name'] != dico_name or
-                            (l_value[0]['label'] != label and l_value[0]['code'] != code)):
-                        id_data = 0
+                    # id from another base: keep it only for the same value here, same dictionary and same label or code
+                    if id_data and int(id_data) > 0:
+                        l_value = Dict.getDictValue(id_data)
+                        if (not l_value or l_value[0]['dico_name'] != dico_name or
+                                (l_value[0]['label'] != label and l_value[0]['code'] != code)):
+                            id_data = 0
 
-                # reuse an existing value with the same label and code to avoid duplicates
-                if not id_data or int(id_data) == 0:
-                    id_data = Dict.getDictValueIdByLabelAndCode(dico_name, label, code)
+                    # reuse an existing value with the same label and code to avoid duplicates
+                    if not id_data or int(id_data) == 0:
+                        id_data = Dict.getDictValueIdByLabelAndCode(dico_name, label, code)
 
-                # insert dict
-                if not id_data or int(id_data) == 0:
-                    self.log.info(Logs.fileline() + ' : DEBUG-TRACE IMPORT insert dict dico_name=' + dico_name)
-                    ret = Dict.insertDict(id_owner=id_owner,
-                                          dico_name=dico_name,
-                                          label=label,
-                                          short_label=short_label,
-                                          position=position,
-                                          code=code,
-                                          dict_formatting=dict_formatting)
+                    # insert dict
+                    if not id_data or int(id_data) == 0:
+                        ret = Dict.insertDict(id_owner=id_owner,
+                                              dico_name=dico_name,
+                                              label=label,
+                                              short_label=short_label,
+                                              position=position,
+                                              code=code,
+                                              dict_formatting=dict_formatting)
 
-                    if ret <= 0:
-                        self.log.info(Logs.fileline() + ' : TRACE DictImport ERROR insert dict dico_name ' + str(dico_name) + ' | csv_line=' + str(i))
-                        DB.insertDbStatus(stat='ERR;DictImport ERROR insert dict dico_name: ' + str(dico_name), type='DIC')
+                        if ret <= 0:
+                            self.log.info(Logs.fileline() + ' : TRACE DictImport ERROR insert dict dico_name ' + str(dico_name) + ' | csv_line=' + str(i))
+                            DB.insertDbStatus(stat='ERR;DictImport ERROR insert dict dico_name: ' + str(dico_name), type='DIC')
+                            try:
+                                details = {"reason": "INSERT_FAILED", "filename": str(filename), "id_user": int(id_user),
+                                           "dico_name": str(dico_name), "csv_line": int(i)}
+                                Audit.insertAudit(audit_user, "DictImport", "DICT", None, "ERROR", details, "R")
+                            except Exception:
+                                self.log.exception(Logs.fileline() + ' : DictImport ERROR')
+                            return compose_ret('', Constants.cst_content_type_json, 500)
+
+                    # update dict
+                    elif int(id_data) > 0:
+                        ret = Dict.updateDict(id_data=id_data,
+                                              label=label,
+                                              short_label=short_label,
+                                              position=position,
+                                              code=code,
+                                              dict_formatting=dict_formatting)
+
+                        if ret is False:
+                            self.log.info(Logs.fileline() + ' : TRACE DictImport ERROR update dict id_data ' + str(id_data) + ' | csv_line=' + str(i))
+                            DB.insertDbStatus(stat='ERR;DictImport ERROR update dict id_data=' + str(id_data) + ' dico_name: ' + str(dico_name), type='DIC')
+                            try:
+                                details = {"reason": "UPDATE_FAILED", "filename": str(filename), "id_user": int(id_user),
+                                           "id_data": int(id_data), "dico_name": str(dico_name), "csv_line": int(i)}
+                                Audit.insertAudit(audit_user, "DictImport", "DICT", None, "ERROR", details, "R")
+                            except Exception:
+                                self.log.exception(Logs.fileline() + ' : DictImport ERROR')
+                            return compose_ret('', Constants.cst_content_type_json, 500)
+
+                    # update dict descr
+                    ret = Dict.updateDescr(dict_name=dico_name, dico_descr=dico_descr)
+
+                    if ret is False:
+                        self.log.info(Logs.fileline() + ' : TRACE DictDescr ERROR update dico_descr')
+                        DB.insertDbStatus(stat='ERR;DictImport ERROR insert dict descr: ' + str(dico_descr), type='DIC')
                         try:
-                            details = {"reason": "INSERT_FAILED", "filename": str(filename), "id_user": int(id_user),
+                            details = {"reason": "UPDATE_DESCR_FAILED", "filename": str(filename), "id_user": int(id_user),
                                        "dico_name": str(dico_name), "csv_line": int(i)}
                             Audit.insertAudit(audit_user, "DictImport", "DICT", None, "ERROR", details, "R")
                         except Exception:
                             self.log.exception(Logs.fileline() + ' : DictImport ERROR')
                         return compose_ret('', Constants.cst_content_type_json, 500)
-
-                # update dict
-                elif int(id_data) > 0:
-                    self.log.info(Logs.fileline() + ' : DEBUG-TRACE IMPORT update dict id_data=' + str(id_data))
-                    ret = Dict.updateDict(id_data=id_data,
-                                          label=label,
-                                          short_label=short_label,
-                                          position=position,
-                                          code=code,
-                                          dict_formatting=dict_formatting)
-
-                    if ret is False:
-                        self.log.info(Logs.fileline() + ' : TRACE DictImport ERROR update dict id_data ' + str(id_data) + ' | csv_line=' + str(i))
-                        DB.insertDbStatus(stat='ERR;DictImport ERROR update dict id_data=' + str(id_data) + ' dico_name: ' + str(dico_name), type='DIC')
-                        try:
-                            details = {"reason": "UPDATE_FAILED", "filename": str(filename), "id_user": int(id_user),
-                                       "id_data": int(id_data), "dico_name": str(dico_name), "csv_line": int(i)}
-                            Audit.insertAudit(audit_user, "DictImport", "DICT", None, "ERROR", details, "R")
-                        except Exception:
-                            self.log.exception(Logs.fileline() + ' : DictImport ERROR')
-                        return compose_ret('', Constants.cst_content_type_json, 500)
-
-                # update dict descr
-                ret = Dict.updateDescr(dict_name=dico_name, dico_descr=dico_descr)
-
-                if ret is False:
-                    self.log.info(Logs.fileline() + ' : TRACE DictDescr ERROR update dico_descr')
-                    DB.insertDbStatus(stat='ERR;DictImport ERROR insert dict descr: ' + str(dico_descr), type='DIC')
-                    try:
-                        details = {"reason": "UPDATE_DESCR_FAILED", "filename": str(filename), "id_user": int(id_user),
-                                   "dico_name": str(dico_name), "csv_line": int(i)}
-                        Audit.insertAudit(audit_user, "DictImport", "DICT", None, "ERROR", details, "R")
-                    except Exception:
-                        self.log.exception(Logs.fileline() + ' : DictImport ERROR')
-                    return compose_ret('', Constants.cst_content_type_json, 500)
+        except Exception:
+            self.log.exception(Logs.fileline() + ' : TRACE DictImport ERROR csv_line=' + str(i) + ' row=' + str(row))
+            DB.insertDbStatus(stat='ERR;DictImport ERROR csv_line ' + str(i), type='DIC')
+            return compose_ret('', Constants.cst_content_type_json, 500)
 
         self.log.info(Logs.fileline() + ' : TRACE DictImport')
         DB.insertDbStatus(stat='OK;DictImport ended OK', type='DIC')
